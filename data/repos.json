@@ -1,336 +1,336 @@
 {
-  "generated_at": "2026-11-29T08:21:21Z",
+  "generated_at": "2026-11-30T09:30:17Z",
   "query": "topic:awesome-list",
   "count": 300,
   "items": [
     {
       "name": "codecrafters-io/build-your-own-x",
       "desc": "Master programming by recreating your favorite technologies from scratch.",
-      "stars": 566272,
+      "stars": 566473,
       "lang": "Markdown",
       "url": "https://github.com/codecrafters-io/build-your-own-x",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/58904235?v=4"
     },
     {
       "name": "sindresorhus/awesome",
       "desc": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
-      "stars": 544601,
+      "stars": 545149,
       "lang": "",
       "url": "https://github.com/sindresorhus/awesome",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/170270?v=4"
     },
     {
       "name": "awesome-selfhosted/awesome-selfhosted",
       "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
-      "stars": 341514,
+      "stars": 341838,
       "lang": "",
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/24270415?v=4"
     },
     {
       "name": "vinta/awesome-python",
       "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-      "stars": 337819,
+      "stars": 338057,
       "lang": "Python",
       "url": "https://github.com/vinta/awesome-python",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/652070?v=4"
     },
     {
       "name": "trimstray/the-book-of-secret-knowledge",
       "desc": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
-      "stars": 262220,
+      "stars": 262479,
       "lang": "",
       "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/31127917?v=4"
     },
     {
       "name": "ossu/computer-science",
       "desc": "🎓 Path to a free self-taught education in Computer Science!",
-      "stars": 211665,
+      "stars": 211691,
       "lang": "HTML",
       "url": "https://github.com/ossu/computer-science",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/14957346?v=4"
     },
     {
       "name": "avelino/awesome-go",
       "desc": "A curated list of awesome Go frameworks, libraries and software",
-      "stars": 196598,
+      "stars": 196802,
       "lang": "Go",
       "url": "https://github.com/avelino/awesome-go",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/31996?v=4"
     },
     {
       "name": "f/prompts.chat",
       "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "stars": 178822,
+      "stars": 178913,
       "lang": "MDX",
       "url": "https://github.com/f/prompts.chat",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/196477?v=4"
     },
     {
       "name": "ripienaar/free-for-dev",
       "desc": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
-      "stars": 144351,
+      "stars": 144479,
       "lang": "HTML",
       "url": "https://github.com/ripienaar/free-for-dev",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/82342?v=4"
     },
     {
       "name": "VoltAgent/awesome-design-md",
       "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "stars": 129669,
+      "stars": 129861,
       "lang": "",
       "url": "https://github.com/VoltAgent/awesome-design-md",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/201282378?v=4"
     },
     {
       "name": "Chalarangelo/30-seconds-of-code",
       "desc": "Coding articles to level up your development skills",
-      "stars": 129636,
+      "stars": 129641,
       "lang": "JavaScript",
       "url": "https://github.com/Chalarangelo/30-seconds-of-code",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/8281875?v=4"
     },
     {
       "name": "jaywcjlove/awesome-mac",
       "desc": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
-      "stars": 119801,
+      "stars": 119880,
       "lang": "Swift",
       "url": "https://github.com/jaywcjlove/awesome-mac",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1680273?v=4"
     },
     {
       "name": "iluwatar/java-design-patterns",
       "desc": "Design patterns implemented in Java",
-      "stars": 94915,
+      "stars": 94909,
       "lang": "Java",
       "url": "https://github.com/iluwatar/java-design-patterns",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/582346?v=4"
     },
     {
       "name": "MunGell/awesome-for-beginners",
       "desc": "A list of awesome beginners-friendly projects.",
-      "stars": 91893,
+      "stars": 91930,
       "lang": "",
       "url": "https://github.com/MunGell/awesome-for-beginners",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/812976?v=4"
     },
     {
       "name": "DopplerHQ/awesome-interview-questions",
       "desc": ":octocat: A curated awesome list of lists of interview questions. Feel free to contribute! :mortar_board:",
-      "stars": 85811,
+      "stars": 85825,
       "lang": "",
       "url": "https://github.com/DopplerHQ/awesome-interview-questions",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/34022344?v=4"
     },
     {
       "name": "binhnguyennus/awesome-scalability",
       "desc": "The Patterns of Scalable, Reliable, and Performant Large-Scale Systems",
-      "stars": 76106,
+      "stars": 76126,
       "lang": "",
       "url": "https://github.com/binhnguyennus/awesome-scalability",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/15001306?v=4"
     },
     {
       "name": "enaqx/awesome-react",
       "desc": "A collection of awesome things regarding React ecosystem",
-      "stars": 75434,
+      "stars": 75447,
       "lang": "",
       "url": "https://github.com/enaqx/awesome-react",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/182219?v=4"
     },
     {
       "name": "fffaraz/awesome-cpp",
       "desc": "A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.",
-      "stars": 74679,
+      "stars": 74699,
       "lang": "",
       "url": "https://github.com/fffaraz/awesome-cpp",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/895678?v=4"
     },
     {
       "name": "prakhar1989/awesome-courses",
       "desc": ":books: List of awesome university courses for learning Computer Science!",
-      "stars": 73243,
+      "stars": 73267,
       "lang": "",
       "url": "https://github.com/prakhar1989/awesome-courses",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/649249?v=4"
     },
     {
       "name": "sindresorhus/awesome-nodejs",
       "desc": ":zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY]",
-      "stars": 67669,
+      "stars": 67674,
       "lang": "",
       "url": "https://github.com/sindresorhus/awesome-nodejs",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/170270?v=4"
     },
     {
       "name": "Solido/awesome-flutter",
       "desc": "An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more.",
-      "stars": 62066,
+      "stars": 62076,
       "lang": "Dart",
       "url": "https://github.com/Solido/awesome-flutter",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1295961?v=4"
     },
     {
       "name": "tiimgreen/github-cheat-sheet",
       "desc": "A list of cool features of Git and GitHub.",
-      "stars": 60667,
+      "stars": 60690,
       "lang": "",
       "url": "https://github.com/tiimgreen/github-cheat-sheet",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/4130574?v=4"
     },
     {
       "name": "hesreallyhim/awesome-claude-code",
       "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
-      "stars": 59025,
+      "stars": 59079,
       "lang": "Python",
       "url": "https://github.com/hesreallyhim/awesome-claude-code",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/172150522?v=4"
     },
     {
       "name": "VoltAgent/awesome-openclaw-skills",
       "desc": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
-      "stars": 54040,
+      "stars": 54054,
       "lang": "",
       "url": "https://github.com/VoltAgent/awesome-openclaw-skills",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/201282378?v=4"
     },
     {
       "name": "serhii-londar/open-source-mac-os-apps",
-      "desc": "🚀 Awesome list of open source applications for macOS. https://t.me/s/opensourcemacosapps",
-      "stars": 51600,
+      "desc": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
+      "stars": 51616,
       "lang": "",
       "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/15808174?v=4"
     },
     {
       "name": "lukasz-madon/awesome-remote-job",
       "desc": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-      "stars": 51322,
+      "stars": 51350,
       "lang": "",
       "url": "https://github.com/lukasz-madon/awesome-remote-job",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1547923?v=4"
     },
     {
       "name": "DovAmir/awesome-design-patterns",
       "desc": "A curated list of software and architecture related design patterns.",
-      "stars": 49935,
+      "stars": 49953,
       "lang": "",
       "url": "https://github.com/DovAmir/awesome-design-patterns",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/2938156?v=4"
     },
     {
       "name": "akullpp/awesome-java",
       "desc": "A curated list of awesome frameworks, libraries and software for the Java programming language.",
-      "stars": 49670,
+      "stars": 49674,
       "lang": "",
       "url": "https://github.com/akullpp/awesome-java",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/4538351?v=4"
     },
     {
       "name": "brillout/awesome-react-components",
       "desc": "Curated List of React Components & Libraries.",
-      "stars": 48988,
+      "stars": 48999,
       "lang": "",
       "url": "https://github.com/brillout/awesome-react-components",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1005638?v=4"
     },
     {
       "name": "dypsilon/frontend-dev-bookmarks",
       "desc": "Manually curated collection of resources for frontend web developers.",
-      "stars": 47934,
+      "stars": 47944,
       "lang": "",
       "url": "https://github.com/dypsilon/frontend-dev-bookmarks",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/425735?v=4"
     },
     {
       "name": "docker/awesome-compose",
       "desc": "Awesome Docker Compose samples",
-      "stars": 46788,
+      "stars": 46793,
       "lang": "HTML",
       "url": "https://github.com/docker/awesome-compose",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/5429470?v=4"
     },
     {
       "name": "goabstract/Awesome-Design-Tools",
       "desc": "The best design tools and plugins for everything 👉",
-      "stars": 42061,
+      "stars": 42074,
       "lang": "JavaScript",
       "url": "https://github.com/goabstract/Awesome-Design-Tools",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/18014107?v=4"
     },
     {
       "name": "PatrickJS/awesome-cursorrules",
       "desc": "📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors",
-      "stars": 41203,
+      "stars": 41201,
       "lang": "JavaScript",
       "url": "https://github.com/PatrickJS/awesome-cursorrules",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1016365?v=4"
     },
     {
       "name": "alebcay/awesome-shell",
       "desc": "A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php.",
-      "stars": 38040,
+      "stars": 38046,
       "lang": "",
       "url": "https://github.com/alebcay/awesome-shell",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/3536482?v=4"
     },
     {
       "name": "VoltAgent/awesome-agent-skills",
       "desc": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
-      "stars": 37620,
+      "stars": 37657,
       "lang": "",
       "url": "https://github.com/VoltAgent/awesome-agent-skills",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/201282378?v=4"
     },
     {
       "name": "veggiemonk/awesome-docker",
       "desc": ":whale: A curated list of Docker resources and projects",
-      "stars": 37313,
+      "stars": 37315,
       "lang": "",
       "url": "https://github.com/veggiemonk/awesome-docker",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/5487021?v=4"
     },
     {
       "name": "awesome-foss/awesome-sysadmin",
       "desc": "A curated list of amazingly awesome open-source sysadmin resources.",
-      "stars": 35860,
+      "stars": 35864,
       "lang": "",
       "url": "https://github.com/awesome-foss/awesome-sysadmin",
       "updated": "2026-11-29",
@@ -339,28 +339,28 @@
     {
       "name": "kuchin/awesome-cto",
       "desc": "A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups",
-      "stars": 35809,
+      "stars": 35813,
       "lang": "",
       "url": "https://github.com/kuchin/awesome-cto",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/87963?v=4"
     },
     {
       "name": "jondot/awesome-react-native",
       "desc": "Awesome React Native components, news, tools, and learning material!",
-      "stars": 35716,
+      "stars": 35719,
       "lang": "",
       "url": "https://github.com/jondot/awesome-react-native",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/83390?v=4"
     },
     {
       "name": "abhisheknaiidu/awesome-github-profile-readme",
       "desc": "😎 A curated list of awesome GitHub Profile which updates in real time",
-      "stars": 31700,
+      "stars": 31701,
       "lang": "",
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/55599878?v=4"
     },
     {
@@ -369,103 +369,103 @@
       "stars": 31639,
       "lang": "",
       "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/41022652?v=4"
     },
     {
       "name": "jivoi/awesome-osint",
       "desc": ":scream: A curated list of amazingly awesome OSINT",
-      "stars": 31432,
+      "stars": 31455,
       "lang": "",
       "url": "https://github.com/jivoi/awesome-osint",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/740995?v=4"
     },
     {
       "name": "herrbischoff/awesome-macos-command-line",
       "desc": "Use your macOS terminal shell to do awesome things.",
-      "stars": 31145,
+      "stars": 31147,
       "lang": "",
       "url": "https://github.com/herrbischoff/awesome-macos-command-line",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/8957346?v=4"
     },
     {
       "name": "wilsonfreitas/awesome-quant",
       "desc": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
-      "stars": 30973,
+      "stars": 30998,
       "lang": "Python",
       "url": "https://github.com/wilsonfreitas/awesome-quant",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1583922?v=4"
     },
     {
       "name": "aishwaryanr/awesome-generative-ai-guide",
       "desc": "A one stop repository for generative AI research updates, interview resources, notebooks and much more!",
-      "stars": 30434,
+      "stars": 30445,
       "lang": "HTML",
       "url": "https://github.com/aishwaryanr/awesome-generative-ai-guide",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/12550285?v=4"
     },
     {
       "name": "The-Art-of-Hacking/h4cker",
       "desc": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
-      "stars": 30422,
+      "stars": 30441,
       "lang": "Jupyter Notebook",
       "url": "https://github.com/The-Art-of-Hacking/h4cker",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/29549806?v=4"
     },
     {
       "name": "academic/awesome-datascience",
       "desc": ":memo: An awesome Data Science repository to learn and apply for real world problems.",
-      "stars": 30379,
+      "stars": 30383,
       "lang": "",
       "url": "https://github.com/academic/awesome-datascience",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/17519607?v=4"
     },
     {
       "name": "AllThingsSmitty/css-protips",
       "desc": "A collection of tips to help take your CSS skills pro. 🕹",
-      "stars": 30310,
+      "stars": 30308,
       "lang": "",
       "url": "https://github.com/AllThingsSmitty/css-protips",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1682367?v=4"
     },
     {
       "name": "viatsko/awesome-vscode",
       "desc": "🎨 A curated list of delightful VS Code packages and resources.",
-      "stars": 29279,
+      "stars": 29283,
       "lang": "JavaScript",
       "url": "https://github.com/viatsko/awesome-vscode",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/376065?v=4"
     },
     {
       "name": "ChristosChristofidis/awesome-deep-learning",
       "desc": "A curated list of awesome Deep Learning tutorials, projects and communities.",
-      "stars": 29242,
+      "stars": 29246,
       "lang": "",
       "url": "https://github.com/ChristosChristofidis/awesome-deep-learning",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/7767579?v=4"
     },
     {
       "name": "sdras/awesome-actions",
       "desc": "A curated list of awesome actions to use on GitHub",
-      "stars": 28472,
+      "stars": 28477,
       "lang": "",
       "url": "https://github.com/sdras/awesome-actions",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/2281088?v=4"
     },
     {
       "name": "kdeldycke/awesome-falsehood",
       "desc": "😱 Falsehoods Programmers Believe in",
-      "stars": 27901,
+      "stars": 27906,
       "lang": "",
       "url": "https://github.com/kdeldycke/awesome-falsehood",
       "updated": "2026-11-29",
@@ -474,10 +474,10 @@
     {
       "name": "enaqx/awesome-pentest",
       "desc": "A collection of awesome penetration testing resources and tools",
-      "stars": 27876,
+      "stars": 27880,
       "lang": "",
       "url": "https://github.com/enaqx/awesome-pentest",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/182219?v=4"
     },
     {
@@ -501,97 +501,97 @@
     {
       "name": "VoltAgent/awesome-claude-code-subagents",
       "desc": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
-      "stars": 26832,
+      "stars": 26860,
       "lang": "Shell",
       "url": "https://github.com/VoltAgent/awesome-claude-code-subagents",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/201282378?v=4"
     },
     {
       "name": "enescingoz/awesome-n8n-templates",
       "desc": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection.",
-      "stars": 26625,
+      "stars": 26645,
       "lang": "",
       "url": "https://github.com/enescingoz/awesome-n8n-templates",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/60349121?v=4"
     },
     {
       "name": "alexpate/awesome-design-systems",
       "desc": "💅🏻 ⚒ A collection of awesome design systems",
-      "stars": 26465,
+      "stars": 26472,
       "lang": "",
       "url": "https://github.com/alexpate/awesome-design-systems",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/3749759?v=4"
     },
     {
       "name": "matteocrippa/awesome-swift",
       "desc": "A collaborative list of awesome Swift libraries and resources. Feel free to contribute!",
-      "stars": 26407,
+      "stars": 26408,
       "lang": "Ruby",
       "url": "https://github.com/matteocrippa/awesome-swift",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/475463?v=4"
     },
     {
       "name": "awesome-dsh-plugin/awesome-dsh-plugin",
       "desc": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表",
-      "stars": 25839,
+      "stars": 25909,
       "lang": "JavaScript",
       "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/316603077?v=4"
     },
     {
       "name": "luong-komorebi/Awesome-Linux-Software",
       "desc": "🐧 A list of awesome Linux softwares",
-      "stars": 25673,
+      "stars": 25674,
       "lang": "HTML",
       "url": "https://github.com/luong-komorebi/Awesome-Linux-Software",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/15828926?v=4"
     },
     {
       "name": "djsime1/awesome-flipperzero",
       "desc": "🐬 A collection of awesome resources for the Flipper Zero device.",
-      "stars": 24776,
+      "stars": 24786,
       "lang": "",
       "url": "https://github.com/djsime1/awesome-flipperzero",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/8518150?v=4"
     },
     {
       "name": "mikeroyal/Self-Hosting-Guide",
       "desc": "Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.",
-      "stars": 23689,
+      "stars": 23698,
       "lang": "Dockerfile",
       "url": "https://github.com/mikeroyal/Self-Hosting-Guide",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/45159366?v=4"
     },
     {
       "name": "lissy93/personal-security-checklist",
       "desc": "🔒 A compiled checklist of 300+ tips for protecting digital security and privacy in 2026",
-      "stars": 22909,
+      "stars": 22919,
       "lang": "TypeScript",
       "url": "https://github.com/lissy93/personal-security-checklist",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1862727?v=4"
     },
     {
       "name": "matiassingers/awesome-readme",
       "desc": "A curated list of awesome READMEs",
-      "stars": 21784,
+      "stars": 21787,
       "lang": "",
       "url": "https://github.com/matiassingers/awesome-readme",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/938453?v=4"
     },
     {
       "name": "quozd/awesome-dotnet",
       "desc": "A collection of awesome .NET libraries, tools, frameworks and software",
-      "stars": 21741,
+      "stars": 21744,
       "lang": "",
       "url": "https://github.com/quozd/awesome-dotnet",
       "updated": "2026-11-29",
@@ -600,34 +600,34 @@
     {
       "name": "rockerBOO/awesome-neovim",
       "desc": "Collections of awesome neovim plugins.",
-      "stars": 21617,
+      "stars": 21620,
       "lang": "Shell",
       "url": "https://github.com/rockerBOO/awesome-neovim",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/15027?v=4"
     },
     {
       "name": "thangchung/awesome-dotnet-core",
       "desc": ":honeybee: A collection of awesome .NET core libraries, tools, frameworks and software",
-      "stars": 21468,
+      "stars": 21470,
       "lang": "C#",
       "url": "https://github.com/thangchung/awesome-dotnet-core",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/422341?v=4"
     },
     {
       "name": "LiLittleCat/awesome-free-chatgpt",
       "desc": "🆓免费的 ChatGPT 镜像网站列表，持续更新。List of free ChatGPT mirror sites, continuously updated.",
-      "stars": 21390,
+      "stars": 21397,
       "lang": "Python",
       "url": "https://github.com/LiLittleCat/awesome-free-chatgpt",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/40536573?v=4"
     },
     {
       "name": "EthicalML/awesome-production-machine-learning",
       "desc": "A curated list of awesome open source libraries to deploy, monitor, version and scale your machine learning",
-      "stars": 21128,
+      "stars": 21129,
       "lang": "",
       "url": "https://github.com/EthicalML/awesome-production-machine-learning",
       "updated": "2026-11-29",
@@ -636,127 +636,127 @@
     {
       "name": "Universidade-Livre/ciencia-da-computacao",
       "desc": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-      "stars": 21095,
+      "stars": 21097,
       "lang": "",
       "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/86568132?v=4"
     },
     {
       "name": "birobirobiro/awesome-shadcn-ui",
       "desc": "A curated list of awesome things related to shadcn/ui.",
-      "stars": 20888,
+      "stars": 20889,
       "lang": "TypeScript",
       "url": "https://github.com/birobirobiro/awesome-shadcn-ui",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/22185823?v=4"
     },
     {
       "name": "agarrharr/awesome-cli-apps",
       "desc": "🖥 📊 🕹 🛠 A curated list of command line apps",
-      "stars": 20665,
+      "stars": 20668,
       "lang": "Shell",
       "url": "https://github.com/agarrharr/awesome-cli-apps",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/3266363?v=4"
     },
     {
       "name": "pluja/awesome-privacy",
       "desc": "Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.",
-      "stars": 20387,
+      "stars": 20392,
       "lang": "TypeScript",
       "url": "https://github.com/pluja/awesome-privacy",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/64632615?v=4"
     },
     {
       "name": "RunaCapital/awesome-oss-alternatives",
       "desc": "Awesome list of open-source startup alternatives to well-known SaaS products 🚀",
-      "stars": 19910,
+      "stars": 19915,
       "lang": "Python",
       "url": "https://github.com/RunaCapital/awesome-oss-alternatives",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/16305757?v=4"
     },
     {
       "name": "dariubs/GoBooks",
       "desc": "List of Golang books",
-      "stars": 19807,
+      "stars": 19811,
       "lang": "Go",
       "url": "https://github.com/dariubs/GoBooks",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/3078072?v=4"
     },
     {
       "name": "iCHAIT/awesome-macOS",
       "desc": " A curated list of awesome applications, softwares, tools and shiny things for macOS.",
-      "stars": 19551,
+      "stars": 19558,
       "lang": "",
       "url": "https://github.com/iCHAIT/awesome-macOS",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/8472314?v=4"
     },
     {
       "name": "keon/awesome-nlp",
       "desc": ":book: A curated list of resources dedicated to Natural Language Processing (NLP)",
-      "stars": 19189,
+      "stars": 19193,
       "lang": "",
       "url": "https://github.com/keon/awesome-nlp",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/10793962?v=4"
-    },
-    {
-      "name": "hemanth/functional-programming-jargon",
-      "desc": "Jargon from the functional programming world in simple terms!",
-      "stars": 18747,
-      "lang": "JavaScript",
-      "url": "https://github.com/hemanth/functional-programming-jargon",
-      "updated": "2026-11-28",
-      "avatar": "https://avatars.githubusercontent.com/u/18315?v=4"
     },
     {
       "name": "bobeff/open-source-games",
       "desc": "A list of open source games.",
-      "stars": 18747,
+      "stars": 18779,
       "lang": "Python",
       "url": "https://github.com/bobeff/open-source-games",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/675506?v=4"
+    },
+    {
+      "name": "hemanth/functional-programming-jargon",
+      "desc": "Jargon from the functional programming world in simple terms!",
+      "stars": 18746,
+      "lang": "JavaScript",
+      "url": "https://github.com/hemanth/functional-programming-jargon",
+      "updated": "2026-11-30",
+      "avatar": "https://avatars.githubusercontent.com/u/18315?v=4"
     },
     {
       "name": "ujjwalkarn/Machine-Learning-Tutorials",
       "desc": "machine learning and deep learning tutorials, articles and other resources",
-      "stars": 18393,
+      "stars": 18396,
       "lang": "",
       "url": "https://github.com/ujjwalkarn/Machine-Learning-Tutorials",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/5948390?v=4"
     },
     {
       "name": "unixorn/awesome-zsh-plugins",
       "desc": "A collection of ZSH frameworks, plugins, themes and tutorials.",
-      "stars": 18159,
+      "stars": 18160,
       "lang": "Shell",
       "url": "https://github.com/unixorn/awesome-zsh-plugins",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/23920?v=4"
     },
     {
       "name": "mhinz/vim-galore",
       "desc": ":mortar_board: All things Vim!",
-      "stars": 18071,
+      "stars": 18072,
       "lang": "Vim script",
       "url": "https://github.com/mhinz/vim-galore",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/972014?v=4"
     },
     {
       "name": "ellisonleao/magictools",
       "desc": ":video_game: :pencil: A list of Game Development resources to make magic happen.",
-      "stars": 17897,
+      "stars": 17906,
       "lang": "Markdown",
       "url": "https://github.com/ellisonleao/magictools",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/178641?v=4"
     },
     {
@@ -765,112 +765,112 @@
       "stars": 17433,
       "lang": "Python",
       "url": "https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/299075835?v=4"
     },
     {
       "name": "vitejs/awesome-vite",
       "desc": "⚡️ A curated list of awesome things related to Vite.js",
-      "stars": 17299,
+      "stars": 17300,
       "lang": "JavaScript",
       "url": "https://github.com/vitejs/awesome-vite",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/65625612?v=4"
     },
     {
       "name": "thibmaek/awesome-raspberry-pi",
       "desc": "📝 A curated list of awesome Raspberry Pi tools, projects, images and resources",
-      "stars": 17192,
+      "stars": 17197,
       "lang": "Shell",
       "url": "https://github.com/thibmaek/awesome-raspberry-pi",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/6213695?v=4"
-    },
-    {
-      "name": "rossant/awesome-math",
-      "desc": "A curated list of awesome mathematics resources",
-      "stars": 17015,
-      "lang": "Python",
-      "url": "https://github.com/rossant/awesome-math",
-      "updated": "2026-11-29",
-      "avatar": "https://avatars.githubusercontent.com/u/1942359?v=4"
     },
     {
       "name": "laoma528/awesome-zhuiju-free",
       "desc": "免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。",
-      "stars": 16924,
+      "stars": 17026,
       "lang": "JavaScript",
       "url": "https://github.com/laoma528/awesome-zhuiju-free",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/169715751?v=4"
     },
     {
-      "name": "bharathgs/Awesome-pytorch-list",
-      "desc": "A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.",
-      "stars": 16772,
-      "lang": "",
-      "url": "https://github.com/bharathgs/Awesome-pytorch-list",
-      "updated": "2026-11-29",
-      "avatar": "https://avatars.githubusercontent.com/u/4470378?v=4"
+      "name": "rossant/awesome-math",
+      "desc": "A curated list of awesome mathematics resources",
+      "stars": 17025,
+      "lang": "Python",
+      "url": "https://github.com/rossant/awesome-math",
+      "updated": "2026-11-30",
+      "avatar": "https://avatars.githubusercontent.com/u/1942359?v=4"
     },
     {
       "name": "yihui-dev/awesome-opus5-5-videos",
       "desc": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
-      "stars": 16739,
+      "stars": 16845,
       "lang": "",
       "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/26054274?v=4"
+    },
+    {
+      "name": "bharathgs/Awesome-pytorch-list",
+      "desc": "A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.",
+      "stars": 16774,
+      "lang": "",
+      "url": "https://github.com/bharathgs/Awesome-pytorch-list",
+      "updated": "2026-11-30",
+      "avatar": "https://avatars.githubusercontent.com/u/4470378?v=4"
     },
     {
       "name": "public-api-lists/public-api-lists",
       "desc": "A curated list of free public APIs — searchable, community-maintained, with a free JSON API.",
-      "stars": 16487,
+      "stars": 16492,
       "lang": "",
       "url": "https://github.com/public-api-lists/public-api-lists",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/59540994?v=4"
     },
     {
       "name": "travisvn/awesome-claude-skills",
       "desc": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code",
-      "stars": 15969,
+      "stars": 15977,
       "lang": "",
       "url": "https://github.com/travisvn/awesome-claude-skills",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/2686415?v=4"
     },
     {
       "name": "paperswithbacktest/awesome-systematic-trading",
       "desc": "A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.",
-      "stars": 15946,
+      "stars": 15966,
       "lang": "Python",
       "url": "https://github.com/paperswithbacktest/awesome-systematic-trading",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/154981318?v=4"
     },
     {
       "name": "terkelg/awesome-creative-coding",
       "desc": "Creative Coding: Generative Art, Data visualization, Interaction Design, Resources.",
-      "stars": 15668,
+      "stars": 15675,
       "lang": "HTML",
       "url": "https://github.com/terkelg/awesome-creative-coding",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/2302254?v=4"
     },
     {
       "name": "aniftyco/awesome-tailwindcss",
       "desc": "😎 Awesome things related to Tailwind CSS",
-      "stars": 15237,
+      "stars": 15240,
       "lang": "",
       "url": "https://github.com/aniftyco/awesome-tailwindcss",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/18599486?v=4"
     },
     {
       "name": "sbilly/awesome-security",
       "desc": "A collection of awesome software, libraries, documents, books, resources and cools stuffs about security.",
-      "stars": 15184,
+      "stars": 15188,
       "lang": "",
       "url": "https://github.com/sbilly/awesome-security",
       "updated": "2026-11-29",
@@ -879,74 +879,74 @@
     {
       "name": "chentsulin/awesome-graphql",
       "desc": "Awesome list of GraphQL",
-      "stars": 15178,
+      "stars": 15177,
       "lang": "",
       "url": "https://github.com/chentsulin/awesome-graphql",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/3382565?v=4"
     },
     {
       "name": "analysis-tools-dev/static-analysis",
       "desc": "⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.",
-      "stars": 14929,
+      "stars": 14935,
       "lang": "Rust",
       "url": "https://github.com/analysis-tools-dev/static-analysis",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/62759712?v=4"
     },
     {
       "name": "neutraltone/awesome-stock-resources",
       "desc": ":city_sunrise: A collection of links for free stock photography, video and Illustration websites",
-      "stars": 14893,
+      "stars": 14895,
       "lang": "Ruby",
       "url": "https://github.com/neutraltone/awesome-stock-resources",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1080928?v=4"
     },
     {
       "name": "oxnr/awesome-bigdata",
       "desc": "A curated list of awesome big data frameworks, ressources and other awesomeness.",
-      "stars": 14750,
+      "stars": 14753,
       "lang": "",
       "url": "https://github.com/oxnr/awesome-bigdata",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1712926?v=4"
     },
     {
       "name": "hackerkid/Mind-Expanding-Books",
       "desc": ":books: Find your next book to read!",
-      "stars": 14627,
+      "stars": 14631,
       "lang": "JavaScript",
       "url": "https://github.com/hackerkid/Mind-Expanding-Books",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/7190633?v=4"
     },
     {
       "name": "rshipp/awesome-malware-analysis",
       "desc": "Defund the Police.",
-      "stars": 14476,
+      "stars": 14479,
       "lang": "",
       "url": "https://github.com/rshipp/awesome-malware-analysis",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1382374?v=4"
-    },
-    {
-      "name": "lnishan/awesome-competitive-programming",
-      "desc": ":gem: A curated list of awesome Competitive Programming, Algorithm and Data Structure resources",
-      "stars": 14425,
-      "lang": "",
-      "url": "https://github.com/lnishan/awesome-competitive-programming",
-      "updated": "2026-11-29",
-      "avatar": "https://avatars.githubusercontent.com/u/6169473?v=4"
     },
     {
       "name": "mnfst/awesome-free-llm-apis",
       "desc": "List of Permanent Free LLM API  (API Keys)",
-      "stars": 14417,
+      "stars": 14465,
       "lang": "JavaScript",
       "url": "https://github.com/mnfst/awesome-free-llm-apis",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/8403534?v=4"
+    },
+    {
+      "name": "lnishan/awesome-competitive-programming",
+      "desc": ":gem: A curated list of awesome Competitive Programming, Algorithm and Data Structure resources",
+      "stars": 14427,
+      "lang": "",
+      "url": "https://github.com/lnishan/awesome-competitive-programming",
+      "updated": "2026-11-29",
+      "avatar": "https://avatars.githubusercontent.com/u/6169473?v=4"
     },
     {
       "name": "markets/awesome-ruby",
@@ -960,29 +960,29 @@
     {
       "name": "qazbnm456/awesome-web-security",
       "desc": "🐶 A curated list of Web Security materials and resources.",
-      "stars": 14115,
+      "stars": 14120,
       "lang": "Python",
       "url": "https://github.com/qazbnm456/awesome-web-security",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/6451933?v=4"
-    },
-    {
-      "name": "YouMind-OpenLab/awesome-nano-banana-pro-prompts",
-      "desc": "🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.",
-      "stars": 13902,
-      "lang": "TypeScript",
-      "url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
-      "updated": "2026-11-29",
-      "avatar": "https://avatars.githubusercontent.com/u/245655810?v=4"
     },
     {
       "name": "HKUSTDial/Supervisor-Skills",
       "desc": "将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。",
-      "stars": 13835,
+      "stars": 13919,
       "lang": "Python",
       "url": "https://github.com/HKUSTDial/Supervisor-Skills",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/176130785?v=4"
+    },
+    {
+      "name": "YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "desc": "🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.",
+      "stars": 13911,
+      "lang": "TypeScript",
+      "url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "updated": "2026-11-30",
+      "avatar": "https://avatars.githubusercontent.com/u/245655810?v=4"
     },
     {
       "name": "dastergon/awesome-sre",
@@ -990,58 +990,58 @@
       "stars": 13801,
       "lang": "",
       "url": "https://github.com/dastergon/awesome-sre",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1192342?v=4"
     },
     {
       "name": "bolshchikov/js-must-watch",
       "desc": "Must-watch videos about javascript",
-      "stars": 13658,
+      "stars": 13659,
       "lang": "",
       "url": "https://github.com/bolshchikov/js-must-watch",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/1206121?v=4"
     },
     {
       "name": "alexandresanlim/Badges4-README.md-Profile",
       "desc": ":octocat: Improve your README.md profile with these amazing badges.",
-      "stars": 13617,
+      "stars": 13621,
       "lang": "Markdown",
       "url": "https://github.com/alexandresanlim/Badges4-README.md-Profile",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/5353685?v=4"
     },
     {
       "name": "goabstract/Marketing-for-Engineers",
       "desc": "A curated collection of marketing articles & tools to grow your product.",
-      "stars": 13273,
+      "stars": 13275,
       "lang": "",
       "url": "https://github.com/goabstract/Marketing-for-Engineers",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/18014107?v=4"
     },
     {
       "name": "nestjs/awesome-nestjs",
       "desc": "A curated list of awesome things related to NestJS 😎",
-      "stars": 13210,
+      "stars": 13213,
       "lang": "",
       "url": "https://github.com/nestjs/awesome-nestjs",
-      "updated": "2026-11-27",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/28507035?v=4"
     },
     {
       "name": "phanan/htaccess",
       "desc": "✂A collection of useful .htaccess snippets.",
-      "stars": 13204,
+      "stars": 13206,
       "lang": "",
       "url": "https://github.com/phanan/htaccess",
-      "updated": "2026-11-27",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/8056274?v=4"
     },
     {
       "name": "rShetty/awesome-podcasts",
       "desc": "Collection of awesome podcasts",
-      "stars": 13165,
+      "stars": 13166,
       "lang": "",
       "url": "https://github.com/rShetty/awesome-podcasts",
       "updated": "2026-11-29",
@@ -1050,10 +1050,10 @@
     {
       "name": "steven2358/awesome-generative-ai",
       "desc": "A curated list of modern Generative Artificial Intelligence projects and services",
-      "stars": 12872,
+      "stars": 12876,
       "lang": "",
       "url": "https://github.com/steven2358/awesome-generative-ai",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/164072?v=4"
     },
     {
@@ -1062,13 +1062,13 @@
       "stars": 12814,
       "lang": "",
       "url": "https://github.com/humiaozuzu/awesome-flask",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/300016?v=4"
     },
     {
       "name": "JStumpp/awesome-android",
       "desc": "A curated list of awesome Android packages and resources.",
-      "stars": 12493,
+      "stars": 12496,
       "lang": "",
       "url": "https://github.com/JStumpp/awesome-android",
       "updated": "2026-11-29",
@@ -1077,16 +1077,25 @@
     {
       "name": "heynickc/awesome-ddd",
       "desc": "A curated list of Domain-Driven Design (DDD), Command Query Responsibility Segregation (CQRS), Event Sourcing, and Event Storming resources",
-      "stars": 12431,
+      "stars": 12434,
       "lang": "",
       "url": "https://github.com/heynickc/awesome-ddd",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1671359?v=4"
+    },
+    {
+      "name": "gamedev-skills/awesome-gamedev-agent-skills",
+      "desc": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
+      "stars": 12395,
+      "lang": "Python",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "updated": "2026-11-30",
+      "avatar": "https://avatars.githubusercontent.com/u/297345382?v=4"
     },
     {
       "name": "xgrommx/awesome-redux",
       "desc": "Awesome list of Redux examples and middlewares",
-      "stars": 12304,
+      "stars": 12305,
       "lang": "",
       "url": "https://github.com/xgrommx/awesome-redux",
       "updated": "2026-11-29",
@@ -1098,88 +1107,79 @@
       "stars": 12116,
       "lang": "JavaScript",
       "url": "https://github.com/Chalarangelo/30-seconds-of-interviews",
-      "updated": "2026-11-28",
-      "avatar": "https://avatars.githubusercontent.com/u/8281875?v=4"
-    },
-    {
-      "name": "gamedev-skills/awesome-gamedev-agent-skills",
-      "desc": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
-      "stars": 12112,
-      "lang": "Python",
-      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "updated": "2026-11-29",
-      "avatar": "https://avatars.githubusercontent.com/u/297345382?v=4"
+      "avatar": "https://avatars.githubusercontent.com/u/8281875?v=4"
     },
     {
       "name": "k4m4/movies-for-hackers",
       "desc": "🎬 A curated list of movies every hacker & cyberpunk must watch.",
-      "stars": 12030,
+      "stars": 12033,
       "lang": "Shell",
       "url": "https://github.com/k4m4/movies-for-hackers",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/8945656?v=4"
     },
     {
       "name": "mezod/awesome-indie",
       "desc": "Resources for independent developers to make money",
-      "stars": 12016,
+      "stars": 12022,
       "lang": "",
       "url": "https://github.com/mezod/awesome-indie",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1230963?v=4"
     },
     {
       "name": "EmbraceAGI/awesome-chatgpt-zh",
       "desc": "ChatGPT 中文指南🔥，ChatGPT 中文调教指南，指令指南，应用开发指南，精选资源清单，更好的使用 chatGPT 让你的生产力 up up up! 🚀",
-      "stars": 11886,
+      "stars": 11891,
       "lang": "Python",
       "url": "https://github.com/EmbraceAGI/awesome-chatgpt-zh",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/132356036?v=4"
     },
     {
       "name": "mehdihadeli/awesome-software-architecture",
       "desc": "📚 A curated list of awesome articles, videos, and other resources to learn and practice software architecture, patterns, and principles.",
-      "stars": 11848,
+      "stars": 11850,
       "lang": "TypeScript",
       "url": "https://github.com/mehdihadeli/awesome-software-architecture",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/3678399?v=4"
     },
     {
       "name": "mjhea0/awesome-fastapi",
       "desc": "A curated list of awesome things related to FastAPI",
-      "stars": 11798,
+      "stars": 11801,
       "lang": "",
       "url": "https://github.com/mjhea0/awesome-fastapi",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/2018167?v=4"
     },
     {
       "name": "oz123/awesome-c",
       "desc": "A curated list of awesome C frameworks, libraries, resources and other shiny things. Inspired by all the other awesome-... projects out there.",
-      "stars": 11721,
+      "stars": 11722,
       "lang": "",
       "url": "https://github.com/oz123/awesome-c",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1083045?v=4"
     },
     {
       "name": "jnv/lists",
       "desc": "The definitive list of lists (of lists) curated on GitHub and elsewhere",
-      "stars": 11687,
+      "stars": 11689,
       "lang": "",
       "url": "https://github.com/jnv/lists",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/616767?v=4"
     },
     {
       "name": "edoardottt/awesome-hacker-search-engines",
       "desc": "A curated list of awesome search engines useful during Penetration testing, Vulnerability assessments, Red/Blue Team operations, Bug Bounty and more",
-      "stars": 11578,
+      "stars": 11584,
       "lang": "Shell",
       "url": "https://github.com/edoardottt/awesome-hacker-search-engines",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/35783570?v=4"
     },
     {
@@ -1188,31 +1188,31 @@
       "stars": 11454,
       "lang": "",
       "url": "https://github.com/mhadidg/software-architecture-books",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/11995027?v=4"
     },
     {
       "name": "wsvincent/awesome-django",
       "desc": "A curated list of awesome things related to Django",
-      "stars": 11312,
+      "stars": 11314,
       "lang": "Python",
       "url": "https://github.com/wsvincent/awesome-django",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/766418?v=4"
     },
     {
       "name": "Kristories/awesome-guidelines",
       "desc": "Programming style, best practices, and coding conventions.",
-      "stars": 11294,
+      "stars": 11298,
       "lang": "",
       "url": "https://github.com/Kristories/awesome-guidelines",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/774338?v=4"
     },
     {
       "name": "pingcap/awesome-database-learning",
       "desc": "A list of learning materials to understand databases internals",
-      "stars": 11274,
+      "stars": 11275,
       "lang": "",
       "url": "https://github.com/pingcap/awesome-database-learning",
       "updated": "2026-11-29",
@@ -1221,25 +1221,25 @@
     {
       "name": "YSGStudyHards/DotNetGuide",
       "desc": "🌈【C#/.NET/.NET Core学习、工作、面试指南】记录、收集和总结C#/.NET/.NET Core基础知识、学习路线、开发实战、编程技巧练习、学习视频、文章、书籍、项目框架、社区组织、开发必备工具、技术前沿周刊、常见面试题、面试须知、简历模板、人才招聘、以及自己在学习和工作中的一些微薄见解。希望能和大家一起学习，共同进步。如果本知识库能为您提供帮助，别忘了给予支持哦(关注、点赞、分享)💖。",
-      "stars": 11169,
+      "stars": 11173,
       "lang": "C#",
       "url": "https://github.com/YSGStudyHards/DotNetGuide",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/35737263?v=4"
     },
     {
       "name": "unicodeveloper/awesome-nextjs",
       "desc": ":notebook_with_decorative_cover: :books: A curated list of awesome resources : books, videos, articles about using Next.js (A minimalistic framework for universal server-rendered React applications)",
-      "stars": 11107,
+      "stars": 11105,
       "lang": "",
       "url": "https://github.com/unicodeveloper/awesome-nextjs",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/2946769?v=4"
     },
     {
       "name": "Calinou/awesome-godot",
       "desc": "A curated list of free/libre plugins, scripts and add-ons for Godot",
-      "stars": 11047,
+      "stars": 11050,
       "lang": "",
       "url": "https://github.com/Calinou/awesome-godot",
       "updated": "2026-11-29",
@@ -1248,28 +1248,28 @@
     {
       "name": "bnb/awesome-hyper",
       "desc": "🖥 Delightful Hyper plugins, themes, and resources",
-      "stars": 11028,
+      "stars": 11029,
       "lang": "",
       "url": "https://github.com/bnb/awesome-hyper",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/502396?v=4"
     },
     {
       "name": "webpro/awesome-dotfiles",
       "desc": "A curated list of dotfiles resources.",
-      "stars": 10952,
+      "stars": 10953,
       "lang": "",
       "url": "https://github.com/webpro/awesome-dotfiles",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/456426?v=4"
     },
     {
       "name": "hslatman/awesome-threat-intelligence",
       "desc": "A curated list of Awesome Threat Intelligence resources",
-      "stars": 10906,
+      "stars": 10910,
       "lang": "",
       "url": "https://github.com/hslatman/awesome-threat-intelligence",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1219780?v=4"
     },
     {
@@ -1278,13 +1278,13 @@
       "stars": 10900,
       "lang": "Python",
       "url": "https://github.com/OffcierCia/DeFi-Developer-Road-Map",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/85769282?v=4"
     },
     {
       "name": "paralax/awesome-honeypots",
       "desc": "an awesome list of honeypot resources",
-      "stars": 10697,
+      "stars": 10698,
       "lang": "Python",
       "url": "https://github.com/paralax/awesome-honeypots",
       "updated": "2026-11-29",
@@ -1293,19 +1293,19 @@
     {
       "name": "LAMDA-NeSy/Research-Starter-Kit",
       "desc": "从0开始，掌握做科研、写论文的基本流程。",
-      "stars": 10590,
+      "stars": 10614,
       "lang": "",
       "url": "https://github.com/LAMDA-NeSy/Research-Starter-Kit",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/185795540?v=4"
     },
     {
       "name": "rothgar/awesome-tmux",
       "desc": "A list of awesome resources for tmux",
-      "stars": 10486,
+      "stars": 10489,
       "lang": "",
       "url": "https://github.com/rothgar/awesome-tmux",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/371796?v=4"
     },
     {
@@ -1327,57 +1327,57 @@
       "avatar": "https://avatars.githubusercontent.com/u/44476557?v=4"
     },
     {
-      "name": "awesome-lists/awesome-bash",
-      "desc": "A curated list of delightful Bash scripts and resources.",
-      "stars": 10226,
-      "lang": "Shell",
-      "url": "https://github.com/awesome-lists/awesome-bash",
-      "updated": "2026-11-29",
-      "avatar": "https://avatars.githubusercontent.com/u/8136974?v=4"
-    },
-    {
       "name": "Atarity/deploy-your-own-saas",
       "desc": "List of \"only yours\" cloud services for everyday needs :black_flag:",
-      "stars": 10225,
+      "stars": 10231,
       "lang": "Python",
       "url": "https://github.com/Atarity/deploy-your-own-saas",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/502382?v=4"
+    },
+    {
+      "name": "awesome-lists/awesome-bash",
+      "desc": "A curated list of delightful Bash scripts and resources.",
+      "stars": 10227,
+      "lang": "Shell",
+      "url": "https://github.com/awesome-lists/awesome-bash",
+      "updated": "2026-11-30",
+      "avatar": "https://avatars.githubusercontent.com/u/8136974?v=4"
     },
     {
       "name": "lissy93/awesome-privacy",
       "desc": "🦄  A curated list of privacy & security-focused software and services",
-      "stars": 10143,
+      "stars": 10146,
       "lang": "Astro",
       "url": "https://github.com/lissy93/awesome-privacy",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1862727?v=4"
     },
     {
       "name": "PatrickJS/awesome-angular",
       "desc": ":page_facing_up: A curated list of awesome Angular resources",
-      "stars": 10101,
+      "stars": 10099,
       "lang": "HTML",
       "url": "https://github.com/PatrickJS/awesome-angular",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/1016365?v=4"
     },
     {
       "name": "awesome-jellyfin/awesome-jellyfin",
       "desc": "A Collection of Awesome Jellyfin Plugins, Themes, Guides and More!",
-      "stars": 9997,
+      "stars": 10007,
       "lang": "Go Template",
       "url": "https://github.com/awesome-jellyfin/awesome-jellyfin",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/113468489?v=4"
     },
     {
       "name": "aalhour/awesome-compilers",
       "desc": ":sunglasses: Curated list of awesome resources on Compilers, Interpreters and Runtimes",
-      "stars": 9978,
+      "stars": 9975,
       "lang": "",
       "url": "https://github.com/aalhour/awesome-compilers",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1282375?v=4"
     },
     {
@@ -1386,34 +1386,34 @@
       "stars": 9926,
       "lang": "",
       "url": "https://github.com/friuns2/BlackFriday-GPTs-Prompts",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/16543239?v=4"
     },
     {
       "name": "ashishb/android-security-awesome",
       "desc": "A collection of android security related resources",
-      "stars": 9866,
+      "stars": 9869,
       "lang": "Makefile",
       "url": "https://github.com/ashishb/android-security-awesome",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/389236?v=4"
     },
     {
       "name": "marcelscruz/public-apis",
       "desc": "A collaborative list of public APIs for developers",
-      "stars": 9790,
+      "stars": 9796,
       "lang": "JavaScript",
       "url": "https://github.com/marcelscruz/public-apis",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/12413903?v=4"
     },
     {
       "name": "swyxio/spark-joy",
       "desc": "Archived — Spark Joy now lives on Forge.",
-      "stars": 9774,
+      "stars": 9772,
       "lang": "",
       "url": "https://github.com/swyxio/spark-joy",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/6764957?v=4"
     },
     {
@@ -1422,25 +1422,25 @@
       "stars": 9694,
       "lang": "",
       "url": "https://github.com/mbasso/awesome-wasm",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/5837614?v=4"
     },
     {
       "name": "meirwah/awesome-incident-response",
       "desc": "A curated list of tools for incident response",
-      "stars": 9617,
+      "stars": 9622,
       "lang": "",
       "url": "https://github.com/meirwah/awesome-incident-response",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/6059211?v=4"
     },
     {
       "name": "kyrolabs/awesome-langchain",
       "desc": "😎 Awesome list of tools and projects with the awesome LangChain framework",
-      "stars": 9608,
+      "stars": 9607,
       "lang": "",
       "url": "https://github.com/kyrolabs/awesome-langchain",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/126075767?v=4"
     },
     {
@@ -1455,16 +1455,16 @@
     {
       "name": "CodingDocs/awesome-java",
       "desc": "Collection of awesome Java project on Github(非常棒的 Java 开源项目集合).",
-      "stars": 9604,
+      "stars": 9603,
       "lang": "",
       "url": "https://github.com/CodingDocs/awesome-java",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/80885507?v=4"
     },
     {
       "name": "jivoi/awesome-ml-for-cybersecurity",
       "desc": ":octocat: Machine Learning for Cyber Security",
-      "stars": 9593,
+      "stars": 9594,
       "lang": "",
       "url": "https://github.com/jivoi/awesome-ml-for-cybersecurity",
       "updated": "2026-11-29",
@@ -1482,10 +1482,10 @@
     {
       "name": "yzhao062/anomaly-detection-resources",
       "desc": "Anomaly detection related books, papers, videos, and toolboxes. Last update late 2025 for LLM and VLM works!",
-      "stars": 9463,
+      "stars": 9462,
       "lang": "Python",
       "url": "https://github.com/yzhao062/anomaly-detection-resources",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/15079146?v=4"
     },
     {
@@ -1509,7 +1509,7 @@
     {
       "name": "NirantK/awesome-project-ideas",
       "desc": "Curated list of Machine Learning, NLP, Vision, Recommender Systems Project Ideas",
-      "stars": 9395,
+      "stars": 9396,
       "lang": "",
       "url": "https://github.com/NirantK/awesome-project-ideas",
       "updated": "2026-11-29",
@@ -1518,37 +1518,37 @@
     {
       "name": "ai-boost/awesome-prompts",
       "desc": "Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.",
-      "stars": 9340,
+      "stars": 9343,
       "lang": "Python",
       "url": "https://github.com/ai-boost/awesome-prompts",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/70333750?v=4"
     },
     {
       "name": "igorbarinov/awesome-data-engineering",
       "desc": "A curated list of data engineering tools for software developers",
-      "stars": 9301,
+      "stars": 9303,
       "lang": "",
       "url": "https://github.com/igorbarinov/awesome-data-engineering",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/424628?v=4"
     },
     {
       "name": "ai-collection/ai-collection",
       "desc": "The Generative AI Landscape - A Collection of Awesome Generative AI Applications",
-      "stars": 9296,
+      "stars": 9298,
       "lang": "",
       "url": "https://github.com/ai-collection/ai-collection",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/121847954?v=4"
     },
     {
       "name": "cipher387/osint_stuff_tool_collection",
       "desc": "A collection of several hundred online tools for OSINT",
-      "stars": 9289,
+      "stars": 9296,
       "lang": "",
       "url": "https://github.com/cipher387/osint_stuff_tool_collection",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/66636466?v=4"
     },
     {
@@ -1572,52 +1572,52 @@
     {
       "name": "davidsonfellipe/awesome-wpo",
       "desc": "A curated list of Web Performance Optimization.",
-      "stars": 9205,
+      "stars": 9207,
       "lang": "",
       "url": "https://github.com/davidsonfellipe/awesome-wpo",
-      "updated": "2026-11-27",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/381179?v=4"
     },
     {
       "name": "WangRongsheng/awesome-LLM-resources",
       "desc": "🧑‍🚀 全世界最好的LLM资料总结（多模态生成、Agent、辅助编程、AI审稿、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） | Summary of the world's best LLM resources.",
-      "stars": 9112,
+      "stars": 9115,
       "lang": "",
       "url": "https://github.com/WangRongsheng/awesome-LLM-resources",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/55651568?v=4"
     },
     {
       "name": "WenyuChiou/awesome-agentic-ai-zh",
       "desc": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。",
-      "stars": 8963,
+      "stars": 8971,
       "lang": "Python",
       "url": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/162016108?v=4"
     },
     {
       "name": "frenck/awesome-home-assistant",
       "desc": "A curated list of amazingly awesome Home Assistant resources.",
-      "stars": 8724,
+      "stars": 8726,
       "lang": "Python",
       "url": "https://github.com/frenck/awesome-home-assistant",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/195327?v=4"
     },
     {
       "name": "mmccaff/PlacesToPostYourStartup",
       "desc": "Compiled list of links from \"Ask HN: Where can I post my startup to get beta users?\"",
-      "stars": 8535,
+      "stars": 8537,
       "lang": "",
       "url": "https://github.com/mmccaff/PlacesToPostYourStartup",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1039597?v=4"
     },
     {
       "name": "cporter202/API-mega-list",
       "desc": "This GitHub repo is a powerhouse collection of APIs you can start using immediately to build everything from simple automations to full-scale applications. One of the most valuable API lists on GitHub—period. 💪",
-      "stars": 8464,
+      "stars": 8470,
       "lang": "JavaScript",
       "url": "https://github.com/cporter202/API-mega-list",
       "updated": "2026-11-29",
@@ -1629,13 +1629,13 @@
       "stars": 8382,
       "lang": "",
       "url": "https://github.com/grpc-ecosystem/awesome-grpc",
-      "updated": "2026-11-24",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/19352526?v=4"
     },
     {
       "name": "rust-embedded/awesome-embedded-rust",
       "desc": "Curated list of resources for Embedded and Low-level development in the Rust programming language",
-      "stars": 8217,
+      "stars": 8218,
       "lang": "",
       "url": "https://github.com/rust-embedded/awesome-embedded-rust",
       "updated": "2026-11-29",
@@ -1644,7 +1644,7 @@
     {
       "name": "tauri-apps/awesome-tauri",
       "desc": "🚀 Awesome Tauri Apps, Plugins and Resources",
-      "stars": 8198,
+      "stars": 8199,
       "lang": "",
       "url": "https://github.com/tauri-apps/awesome-tauri",
       "updated": "2026-11-29",
@@ -1653,7 +1653,7 @@
     {
       "name": "jamez-bondos/awesome-gpt4o-images",
       "desc": "Awesome curated collection of images and prompts generated by GPT-4o and gpt-image-1. Explore AI generated visuals created with ChatGPT and Sora, showcasing OpenAI’s advanced image generation capabilities.",
-      "stars": 8179,
+      "stars": 8180,
       "lang": "JavaScript",
       "url": "https://github.com/jamez-bondos/awesome-gpt4o-images",
       "updated": "2026-11-29",
@@ -1662,10 +1662,10 @@
     {
       "name": "Axorax/awesome-free-apps",
       "desc": "Curated list of the best free apps for PC and mobile",
-      "stars": 8126,
+      "stars": 8127,
       "lang": "JavaScript",
       "url": "https://github.com/Axorax/awesome-free-apps",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/78349410?v=4"
     },
     {
@@ -1680,7 +1680,7 @@
     {
       "name": "JoseDeFreitas/awesome-youtubers",
       "desc": "An awesome list of awesome YouTubers that teach about technology. Tutorials about web development, computer science, machine learning, game development, cybersecurity, and more.",
-      "stars": 7966,
+      "stars": 7967,
       "lang": "Markdown",
       "url": "https://github.com/JoseDeFreitas/awesome-youtubers",
       "updated": "2026-11-29",
@@ -1689,19 +1689,19 @@
     {
       "name": "jakejarvis/awesome-shodan-queries",
       "desc": "🔍 A collection of interesting, funny, and depressing search queries to plug into shodan.io 👩‍💻",
-      "stars": 7877,
+      "stars": 7881,
       "lang": "",
       "url": "https://github.com/jakejarvis/awesome-shodan-queries",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1703673?v=4"
     },
     {
       "name": "reHackable/awesome-reMarkable",
       "desc": "A curated list of projects related to the reMarkable tablet",
-      "stars": 7831,
+      "stars": 7834,
       "lang": "",
       "url": "https://github.com/reHackable/awesome-reMarkable",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/33721415?v=4"
     },
     {
@@ -1716,10 +1716,10 @@
     {
       "name": "agmmnn/awesome-blender",
       "desc": "🪐 A curated list of awesome Blender add-ons, AI/MCP tools, tutorials, and 3D resources.",
-      "stars": 7783,
+      "stars": 7793,
       "lang": "TypeScript",
       "url": "https://github.com/agmmnn/awesome-blender",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/16024979?v=4"
     },
     {
@@ -1734,10 +1734,10 @@
     {
       "name": "liuchong/awesome-roadmaps",
       "desc": "A curated list of roadmaps.",
-      "stars": 7516,
+      "stars": 7518,
       "lang": "",
       "url": "https://github.com/liuchong/awesome-roadmaps",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/236058?v=4"
     },
     {
@@ -1761,25 +1761,25 @@
     {
       "name": "EdoStra/Marketing-for-Founders",
       "desc": "Practical marketing resources to get the first 10 / 100 / 1000 users for your SaaS / App / Startup",
-      "stars": 7303,
+      "stars": 7307,
       "lang": "",
       "url": "https://github.com/EdoStra/Marketing-for-Founders",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/90309378?v=4"
     },
     {
       "name": "ChromeDevTools/awesome-chrome-devtools",
       "desc": "Awesome tooling and resources in the Chrome DevTools & DevTools Protocol ecosystem",
-      "stars": 7243,
+      "stars": 7242,
       "lang": "",
       "url": "https://github.com/ChromeDevTools/awesome-chrome-devtools",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/11260967?v=4"
     },
     {
       "name": "atinfo/awesome-test-automation",
       "desc": "A curated list of awesome test automation frameworks, tools, libraries, and software for different programming languages. Sponsored by https://zapple.tech and https://automated-testing.info",
-      "stars": 7236,
+      "stars": 7235,
       "lang": "",
       "url": "https://github.com/atinfo/awesome-test-automation",
       "updated": "2026-11-29",
@@ -1788,10 +1788,10 @@
     {
       "name": "sobolevn/awesome-cryptography",
       "desc": "A curated list of cryptography resources and links.",
-      "stars": 7223,
+      "stars": 7225,
       "lang": "",
       "url": "https://github.com/sobolevn/awesome-cryptography",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/4660275?v=4"
     },
     {
@@ -1813,48 +1813,48 @@
       "avatar": "https://avatars.githubusercontent.com/u/794694?v=4"
     },
     {
+      "name": "likedan/Awesome-CoreML-Models",
+      "desc": "Largest list of models for Core ML (for iOS 11+)",
+      "stars": 7081,
+      "lang": "Python",
+      "url": "https://github.com/likedan/Awesome-CoreML-Models",
+      "updated": "2026-11-30",
+      "avatar": "https://avatars.githubusercontent.com/u/8799955?v=4"
+    },
+    {
       "name": "bkrem/awesome-solidity",
       "desc": "⟠ A curated list of awesome Solidity resources, libraries, tools and more",
       "stars": 7080,
       "lang": "",
       "url": "https://github.com/bkrem/awesome-solidity",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/8663099?v=4"
-    },
-    {
-      "name": "likedan/Awesome-CoreML-Models",
-      "desc": "Largest list of models for Core ML (for iOS 11+)",
-      "stars": 7080,
-      "lang": "Python",
-      "url": "https://github.com/likedan/Awesome-CoreML-Models",
-      "updated": "2026-11-28",
-      "avatar": "https://avatars.githubusercontent.com/u/8799955?v=4"
     },
     {
       "name": "sottlmarek/DevSecOps",
       "desc": "Ultimate DevSecOps library",
-      "stars": 6974,
+      "stars": 6976,
       "lang": "",
       "url": "https://github.com/sottlmarek/DevSecOps",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/40571887?v=4"
     },
     {
       "name": "piotrkulpinski/open-source-alternatives",
       "desc": "Curated list of open source alternatives to proprietary software.",
-      "stars": 6946,
+      "stars": 6950,
       "lang": "",
       "url": "https://github.com/piotrkulpinski/open-source-alternatives",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/358412?v=4"
     },
     {
       "name": "georgezouq/awesome-ai-in-finance",
       "desc": "🔬 A curated list of awesome LLMs & deep learning strategies & tools in financial market.",
-      "stars": 6790,
+      "stars": 6791,
       "lang": "",
       "url": "https://github.com/georgezouq/awesome-ai-in-finance",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/5990860?v=4"
     },
     {
@@ -1869,46 +1869,46 @@
     {
       "name": "shuaibiyy/awesome-tf",
       "desc": "Curated list of resources on HashiCorp's Terraform and OpenTofu",
-      "stars": 6690,
+      "stars": 6689,
       "lang": "",
       "url": "https://github.com/shuaibiyy/awesome-tf",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1766965?v=4"
     },
     {
       "name": "src-d/awesome-machine-learning-on-source-code",
       "desc": "Cool links & research papers related to Machine Learning applied to source code (MLonCode)",
-      "stars": 6682,
+      "stars": 6683,
       "lang": "",
       "url": "https://github.com/src-d/awesome-machine-learning-on-source-code",
-      "updated": "2026-11-27",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/15128793?v=4"
     },
     {
       "name": "mahseema/awesome-ai-tools",
       "desc": "A curated list of Artificial Intelligence Top Tools",
-      "stars": 6653,
+      "stars": 6662,
       "lang": "",
       "url": "https://github.com/mahseema/awesome-ai-tools",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/143227828?v=4"
     },
     {
       "name": "facundoolano/software-papers",
       "desc": "📚 A curated list of papers for Software Engineers",
-      "stars": 6637,
+      "stars": 6636,
       "lang": "Python",
       "url": "https://github.com/facundoolano/software-papers",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/1040941?v=4"
     },
     {
       "name": "pditommaso/awesome-pipeline",
       "desc": "A curated list of awesome pipeline toolkits inspired by Awesome Sysadmin",
-      "stars": 6635,
+      "stars": 6636,
       "lang": "",
       "url": "https://github.com/pditommaso/awesome-pipeline",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/816968?v=4"
     },
     {
@@ -1941,16 +1941,16 @@
     {
       "name": "faridrashidi/kaggle-solutions",
       "desc": "🏅 Collection of Kaggle Solutions and Ideas 🏅",
-      "stars": 6560,
+      "stars": 6559,
       "lang": "Astro",
       "url": "https://github.com/faridrashidi/kaggle-solutions",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/2772503?v=4"
     },
     {
       "name": "chrissimpkins/codeface",
       "desc": "Typefaces for source code beautification",
-      "stars": 6552,
+      "stars": 6550,
       "lang": "Python",
       "url": "https://github.com/chrissimpkins/codeface",
       "updated": "2026-11-29",
@@ -1968,16 +1968,16 @@
     {
       "name": "VoltAgent/awesome-codex-subagents",
       "desc": "A collection of 130+ specialized Codex subagents covering a wide range of development use cases.",
-      "stars": 6540,
+      "stars": 6542,
       "lang": "",
       "url": "https://github.com/VoltAgent/awesome-codex-subagents",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/201282378?v=4"
     },
     {
       "name": "sindresorhus/awesome-chatgpt",
       "desc": "🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI [SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE OF TOO MANY LOW QUALITY SUBMISSIONS]",
-      "stars": 6514,
+      "stars": 6515,
       "lang": "",
       "url": "https://github.com/sindresorhus/awesome-chatgpt",
       "updated": "2026-11-29",
@@ -1986,7 +1986,7 @@
     {
       "name": "vavkamil/awesome-bugbounty-tools",
       "desc": "A curated list of various bug bounty tools",
-      "stars": 6510,
+      "stars": 6514,
       "lang": "",
       "url": "https://github.com/vavkamil/awesome-bugbounty-tools",
       "updated": "2026-11-29",
@@ -2004,7 +2004,7 @@
     {
       "name": "heilcheng/awesome-agent-skills",
       "desc": "Tutorials, Guides and Agent Skills Directories",
-      "stars": 6443,
+      "stars": 6445,
       "lang": "TypeScript",
       "url": "https://github.com/heilcheng/awesome-agent-skills",
       "updated": "2026-11-29",
@@ -2013,28 +2013,28 @@
     {
       "name": "ikaijua/Awesome-AITools",
       "desc": "This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!",
-      "stars": 6391,
+      "stars": 6392,
       "lang": "Python",
       "url": "https://github.com/ikaijua/Awesome-AITools",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/126046795?v=4"
     },
     {
       "name": "awesome-android-root/awesome-android-root",
       "desc": "Discover best root apps, Magisk, KernelSu & LSPosed(xposed) modules & rooting guides",
-      "stars": 6364,
+      "stars": 6375,
       "lang": "TypeScript",
       "url": "https://github.com/awesome-android-root/awesome-android-root",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/215769802?v=4"
     },
     {
       "name": "ebertti/awesome-telegram",
       "desc": "Collection great groups, channels, bots and libraries for Telegram",
-      "stars": 6294,
+      "stars": 6302,
       "lang": "",
       "url": "https://github.com/ebertti/awesome-telegram",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/140394?v=4"
     },
     {
@@ -2043,61 +2043,61 @@
       "stars": 6217,
       "lang": "Java",
       "url": "https://github.com/Vedenin/useful-java-links",
-      "updated": "2026-11-23",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/9007838?v=4"
     },
     {
       "name": "0xNyk/awesome-hermes-agent",
       "desc": "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.",
-      "stars": 6087,
+      "stars": 6091,
       "lang": "",
       "url": "https://github.com/0xNyk/awesome-hermes-agent",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/93952610?v=4"
     },
     {
       "name": "EwingYangs/awesome-open-gpt",
       "desc": "Collection of Open Source Projects Related to GPT，GPT相关开源项目合集🚀、精选🔥🔥",
-      "stars": 6077,
+      "stars": 6076,
       "lang": "Python",
       "url": "https://github.com/EwingYangs/awesome-open-gpt",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/24787600?v=4"
     },
     {
       "name": "PanXProject/awesome-certificates",
       "desc": "Curated list of 20,000+ hours and 200+ free courses with certificates in IT, CS, Design and Business.",
-      "stars": 6033,
+      "stars": 6036,
       "lang": "HTML",
       "url": "https://github.com/PanXProject/awesome-certificates",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/19953752?v=4"
     },
     {
       "name": "tensorchord/Awesome-LLMOps",
       "desc": "An awesome & curated list of best LLMOps tools for developers",
-      "stars": 5983,
+      "stars": 5985,
       "lang": "Shell",
       "url": "https://github.com/tensorchord/Awesome-LLMOps",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/100543303?v=4"
     },
     {
       "name": "secfigo/Awesome-Fuzzing",
       "desc": "A curated list of fuzzing resources ( Books, courses - free and paid, videos, tools, tutorials and vulnerable applications to practice on ) for learning Fuzzing and initial phases of Exploit Development like root cause analysis.",
-      "stars": 5959,
+      "stars": 5958,
       "lang": "",
       "url": "https://github.com/secfigo/Awesome-Fuzzing",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/11695998?v=4"
     },
     {
       "name": "Wolg/awesome-swift",
       "desc": "A curated list of awesome Swift frameworks, libraries and software.",
-      "stars": 5908,
+      "stars": 5909,
       "lang": "",
       "url": "https://github.com/Wolg/awesome-swift",
-      "updated": "2026-11-23",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/538630?v=4"
     },
     {
@@ -2112,10 +2112,10 @@
     {
       "name": "micromata/awesome-javascript-learning",
       "desc": "A tiny list limited to the best JavaScript Learning Resources",
-      "stars": 5886,
+      "stars": 5887,
       "lang": "",
       "url": "https://github.com/micromata/awesome-javascript-learning",
-      "updated": "2026-11-26",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/1773167?v=4"
     },
     {
@@ -2139,7 +2139,7 @@
     {
       "name": "fabacab/awesome-cybersecurity-blueteam",
       "desc": ":computer:🛡️ A curated collection of awesome resources, tools, and other shiny things for cybersecurity blue teams.",
-      "stars": 5685,
+      "stars": 5687,
       "lang": "",
       "url": "https://github.com/fabacab/awesome-cybersecurity-blueteam",
       "updated": "2026-11-29",
@@ -2151,13 +2151,13 @@
       "stars": 5674,
       "lang": "",
       "url": "https://github.com/awesome-css-group/awesome-css",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/38369791?v=4"
     },
     {
       "name": "nix-community/awesome-nix",
       "desc": "😎 A curated list of the best resources in the Nix community [maintainer=@cyntheticfox]",
-      "stars": 5568,
+      "stars": 5566,
       "lang": "",
       "url": "https://github.com/nix-community/awesome-nix",
       "updated": "2026-11-29",
@@ -2175,10 +2175,10 @@
     {
       "name": "filipecalegario/awesome-vibe-coding",
       "desc": "A curated list of vibe coding references, collaborating with AI to write code.",
-      "stars": 5463,
+      "stars": 5464,
       "lang": "",
       "url": "https://github.com/filipecalegario/awesome-vibe-coding",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/299057?v=4"
     },
     {
@@ -2200,6 +2200,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/4648169?v=4"
     },
     {
+      "name": "wangzhe3224/awesome-systematic-trading",
+      "desc": "A curated list of insanely awesome libraries, packages and resources for systematic trading. Crypto, Stock, Futures, Options, CFDs, FX, and more | 量化交易 | 量化投资",
+      "stars": 5432,
+      "lang": "HTML",
+      "url": "https://github.com/wangzhe3224/awesome-systematic-trading",
+      "updated": "2026-11-30",
+      "avatar": "https://avatars.githubusercontent.com/u/8540575?v=4"
+    },
+    {
       "name": "janikvonrotz/awesome-powershell",
       "desc": "This repository has been moved to https://codeberg.org/janikvonrotz/awesome-powershell. Please visit the new location for the latest updates.",
       "stars": 5426,
@@ -2209,36 +2218,27 @@
       "avatar": "https://avatars.githubusercontent.com/u/1370421?v=4"
     },
     {
-      "name": "wangzhe3224/awesome-systematic-trading",
-      "desc": "A curated list of insanely awesome libraries, packages and resources for systematic trading. Crypto, Stock, Futures, Options, CFDs, FX, and more | 量化交易 | 量化投资",
-      "stars": 5425,
-      "lang": "HTML",
-      "url": "https://github.com/wangzhe3224/awesome-systematic-trading",
-      "updated": "2026-11-28",
-      "avatar": "https://avatars.githubusercontent.com/u/8540575?v=4"
-    },
-    {
       "name": "hyprland-community/awesome-hyprland",
       "desc": "Awesome list for Hyprland [maintainer=@yavko]",
       "stars": 5418,
       "lang": "",
       "url": "https://github.com/hyprland-community/awesome-hyprland",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/120158726?v=4"
     },
     {
       "name": "sacridini/Awesome-Geospatial",
       "desc": "Long list of geospatial tools and resources",
-      "stars": 5400,
+      "stars": 5402,
       "lang": "",
       "url": "https://github.com/sacridini/Awesome-Geospatial",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/7756611?v=4"
     },
     {
       "name": "mgramin/awesome-db-tools",
       "desc": "Everything that makes working with databases easier",
-      "stars": 5373,
+      "stars": 5375,
       "lang": "",
       "url": "https://github.com/mgramin/awesome-db-tools",
       "updated": "2026-11-29",
@@ -2247,11 +2247,20 @@
     {
       "name": "nyas1/Material-You-app-list",
       "desc": "🍦 A well organized & frequently updated collection of apps that support material you design.",
-      "stars": 5308,
+      "stars": 5310,
       "lang": "",
       "url": "https://github.com/nyas1/Material-You-app-list",
       "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/85426900?v=4"
+    },
+    {
+      "name": "brycewang-stanford/Auto-Empirical-Research-Skills",
+      "desc": "🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究。CoPaper.AI 20分钟完成一篇可复现的规范实证论文，并支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP.",
+      "stars": 5299,
+      "lang": "Stata",
+      "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+      "updated": "2026-11-30",
+      "avatar": "https://avatars.githubusercontent.com/u/199214463?v=4"
     },
     {
       "name": "cheatsnake/backend-cheats",
@@ -2259,13 +2268,13 @@
       "stars": 5299,
       "lang": "",
       "url": "https://github.com/cheatsnake/backend-cheats",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/72691412?v=4"
     },
     {
       "name": "rajnandan1/kener",
       "desc": "Stunning status pages, batteries included!",
-      "stars": 5270,
+      "stars": 5273,
       "lang": "TypeScript",
       "url": "https://github.com/rajnandan1/kener",
       "updated": "2026-11-29",
@@ -2274,19 +2283,19 @@
     {
       "name": "ai-boost/awesome-harness-engineering",
       "desc": "Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration.",
-      "stars": 5263,
+      "stars": 5270,
       "lang": "Python",
       "url": "https://github.com/ai-boost/awesome-harness-engineering",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/70333750?v=4"
     },
     {
       "name": "yinggaozhen/awesome-go-cn",
       "desc": "一个很棒的Go框架、库和软件的中文收录大全。:alarm_clock:脚本定期与英文文档同步，包含了各工程star数/最近更新时间，助您快速发现优质项目。Awesome Go~",
-      "stars": 5240,
+      "stars": 5239,
       "lang": "",
       "url": "https://github.com/yinggaozhen/awesome-go-cn",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/13899619?v=4"
     },
     {
@@ -2317,6 +2326,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/4092?v=4"
     },
     {
+      "name": "hahwul/WebHackersWeapons",
+      "desc": "⚔️ Web Hacker's Weapons / A collection of cool tools used by Web hackers. Happy hacking , Happy bug-hunting",
+      "stars": 5199,
+      "lang": "Ruby",
+      "url": "https://github.com/hahwul/WebHackersWeapons",
+      "updated": "2026-11-30",
+      "avatar": "https://avatars.githubusercontent.com/u/13212227?v=4"
+    },
+    {
       "name": "lerrua/remote-jobs-brazil",
       "desc": "Lista de empresas com trabalho remoto no Brasil",
       "stars": 5198,
@@ -2324,24 +2342,6 @@
       "url": "https://github.com/lerrua/remote-jobs-brazil",
       "updated": "2026-11-28",
       "avatar": "https://avatars.githubusercontent.com/u/154603?v=4"
-    },
-    {
-      "name": "hahwul/WebHackersWeapons",
-      "desc": "⚔️ Web Hacker's Weapons / A collection of cool tools used by Web hackers. Happy hacking , Happy bug-hunting",
-      "stars": 5195,
-      "lang": "Ruby",
-      "url": "https://github.com/hahwul/WebHackersWeapons",
-      "updated": "2026-11-29",
-      "avatar": "https://avatars.githubusercontent.com/u/13212227?v=4"
-    },
-    {
-      "name": "brycewang-stanford/Auto-Empirical-Research-Skills",
-      "desc": "🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究。CoPaper.AI 20分钟完成一篇可复现的规范实证论文，并支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP.",
-      "stars": 5194,
-      "lang": "Stata",
-      "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
-      "updated": "2026-11-29",
-      "avatar": "https://avatars.githubusercontent.com/u/199214463?v=4"
     },
     {
       "name": "sindresorhus/promise-fun",
@@ -2364,7 +2364,7 @@
     {
       "name": "timofurrer/awesome-asyncio",
       "desc": "A curated list of awesome Python asyncio frameworks, libraries, software and resources",
-      "stars": 5168,
+      "stars": 5171,
       "lang": "",
       "url": "https://github.com/timofurrer/awesome-asyncio",
       "updated": "2026-11-29",
@@ -2373,55 +2373,64 @@
     {
       "name": "alvinreal/awesome-opensource-ai",
       "desc": "Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.",
-      "stars": 5079,
+      "stars": 5081,
       "lang": "Python",
       "url": "https://github.com/alvinreal/awesome-opensource-ai",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/262747402?v=4"
     },
     {
       "name": "cmhungsteve/Awesome-Transformer-Attention",
       "desc": "An ultimately comprehensive paper list of Vision Transformer/Attention, including papers, codes, and related websites",
-      "stars": 5047,
+      "stars": 5048,
       "lang": "",
       "url": "https://github.com/cmhungsteve/Awesome-Transformer-Attention",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/17039429?v=4"
     },
     {
       "name": "yvoronoy/awesome-english",
       "desc": "A collection of awesome study resources for learners of English.",
-      "stars": 4976,
+      "stars": 4979,
       "lang": "HTML",
       "url": "https://github.com/yvoronoy/awesome-english",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/8588929?v=4"
     },
     {
       "name": "may215/awesome-termux-hacking",
       "desc": "⚡️An awesome list of the best Termux hacking tools",
-      "stars": 4975,
+      "stars": 4978,
       "lang": "",
       "url": "https://github.com/may215/awesome-termux-hacking",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/1849258?v=4"
     },
     {
       "name": "hemanth/awesome-pwa",
       "desc": "A curated list of Progressive Web Apps, resources, tools and articles",
-      "stars": 4956,
+      "stars": 4958,
       "lang": "JavaScript",
       "url": "https://github.com/hemanth/awesome-pwa",
       "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/18315?v=4"
     },
     {
+      "name": "joe-shenouda/awesome-cyber-skills",
+      "desc": "Free and legal hacking environments, labs and training material for practicing cybersecurity skills",
+      "stars": 4826,
+      "lang": "",
+      "url": "https://github.com/joe-shenouda/awesome-cyber-skills",
+      "updated": "2026-11-30",
+      "avatar": "https://avatars.githubusercontent.com/u/24913656?v=4"
+    },
+    {
       "name": "walkinglabs/awesome-harness-engineering",
       "desc": "🛠️ Awesome tools & guides for harness engineering.",
-      "stars": 4822,
+      "stars": 4825,
       "lang": "",
       "url": "https://github.com/walkinglabs/awesome-harness-engineering",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/271878417?v=4"
     },
     {
@@ -2436,10 +2445,10 @@
     {
       "name": "0x4D31/awesome-threat-detection",
       "desc": "✨ A curated list of awesome threat detection and hunting resources 🕵️‍♂️",
-      "stars": 4812,
+      "stars": 4813,
       "lang": "",
       "url": "https://github.com/0x4D31/awesome-threat-detection",
-      "updated": "2026-11-25",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/11577776?v=4"
     },
     {
@@ -2454,7 +2463,7 @@
     {
       "name": "jaredthecoder/awesome-vehicle-security",
       "desc": "🚗  A curated list of resources for learning about vehicle security and car hacking.",
-      "stars": 4806,
+      "stars": 4805,
       "lang": "",
       "url": "https://github.com/jaredthecoder/awesome-vehicle-security",
       "updated": "2026-11-29",
@@ -2470,21 +2479,21 @@
       "avatar": "https://avatars.githubusercontent.com/u/2449282?v=4"
     },
     {
-      "name": "asdfasdfasdfdsa/bnjd",
+      "name": "htrftygbyun/ftgu",
       "desc": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives",
-      "stars": 4768,
+      "stars": 4769,
       "lang": "JavaScript",
-      "url": "https://github.com/asdfasdfasdfdsa/bnjd",
-      "updated": "2026-11-29",
+      "url": "https://github.com/htrftygbyun/ftgu",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/360798806?v=4"
     },
     {
       "name": "sindresorhus/awesome-npm",
       "desc": "Awesome npm resources and tips",
-      "stars": 4763,
+      "stars": 4762,
       "lang": "",
       "url": "https://github.com/sindresorhus/awesome-npm",
-      "updated": "2026-11-25",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/170270?v=4"
     },
     {
@@ -2499,19 +2508,19 @@
     {
       "name": "Astrosp/Awesome-OSINT-List",
       "desc": "📡 Comprehensive collection of OSINT tools for cybersecurity professionals, researchers, and bug bounty hunters. Topics: information gathering, reverse search, red team, trust & safety, AI.",
-      "stars": 4723,
+      "stars": 4729,
       "lang": "Shell",
       "url": "https://github.com/Astrosp/Awesome-OSINT-List",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/43451156?v=4"
     },
     {
       "name": "markusschanta/awesome-jupyter",
       "desc": "A curated list of awesome Jupyter projects, libraries and resources",
-      "stars": 4703,
+      "stars": 4704,
       "lang": "",
       "url": "https://github.com/markusschanta/awesome-jupyter",
-      "updated": "2026-11-26",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/254488?v=4"
     },
     {
@@ -2535,19 +2544,19 @@
     {
       "name": "willianjusten/awesome-svg",
       "desc": "A curated list of SVG.",
-      "stars": 4665,
+      "stars": 4666,
       "lang": "Shell",
       "url": "https://github.com/willianjusten/awesome-svg",
-      "updated": "2026-11-26",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/3991845?v=4"
     },
     {
       "name": "lukasmasuch/best-of-python",
       "desc": "🏆 A ranked list of awesome Python open-source libraries and tools. Updated weekly.",
-      "stars": 4664,
+      "stars": 4665,
       "lang": "",
       "url": "https://github.com/lukasmasuch/best-of-python",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/2852129?v=4"
     },
     {
@@ -2562,7 +2571,7 @@
     {
       "name": "ipfs/awesome-ipfs",
       "desc": "Community list of awesome projects, apps, tools, pinning services and more related to IPFS.",
-      "stars": 4633,
+      "stars": 4634,
       "lang": "JavaScript",
       "url": "https://github.com/ipfs/awesome-ipfs",
       "updated": "2026-11-29",
@@ -2580,28 +2589,28 @@
     {
       "name": "xianyu110/awesome-openclaw-tutorial",
       "desc": "OpenClaw 中文教程（4500+ Star · 已出版纸质书）：安装、配置、Skills、飞书接入与避坑｜作者的 GPT-6 / Codex / Claude Code 新项目见 README 顶部",
-      "stars": 4592,
+      "stars": 4591,
       "lang": "Shell",
       "url": "https://github.com/xianyu110/awesome-openclaw-tutorial",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/53889513?v=4"
     },
     {
       "name": "HQarroum/awesome-iot",
       "desc": "🤖 A curated list of awesome Internet of Things projects and resources.",
-      "stars": 4580,
+      "stars": 4581,
       "lang": "",
       "url": "https://github.com/HQarroum/awesome-iot",
-      "updated": "2026-11-26",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/1384633?v=4"
     },
     {
       "name": "love2d-community/awesome-love2d",
       "desc": "A curated list of amazingly awesome LÖVE libraries, resources and shiny things.",
-      "stars": 4576,
+      "stars": 4575,
       "lang": "PowerShell",
       "url": "https://github.com/love2d-community/awesome-love2d",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/17165675?v=4"
     },
     {
@@ -2616,28 +2625,28 @@
     {
       "name": "Ravencentric/awesome-arr",
       "desc": "A collection of *arrs and related stuff.",
-      "stars": 4523,
+      "stars": 4525,
       "lang": "",
       "url": "https://github.com/Ravencentric/awesome-arr",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/78981416?v=4"
     },
     {
       "name": "zudochkin/awesome-newsletters",
       "desc": "A list of amazing Newsletters",
-      "stars": 4513,
+      "stars": 4514,
       "lang": "",
       "url": "https://github.com/zudochkin/awesome-newsletters",
-      "updated": "2026-11-26",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/283295?v=4"
     },
     {
       "name": "tortuvshin/open-apps",
       "desc": "A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn from production apps and find projects worth contributing to.",
-      "stars": 4510,
+      "stars": 4513,
       "lang": "Astro",
       "url": "https://github.com/tortuvshin/open-apps",
-      "updated": "2026-11-27",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/9257227?v=4"
     },
     {
@@ -2655,22 +2664,22 @@
       "stars": 4478,
       "lang": "JavaScript",
       "url": "https://github.com/wmariuss/awesome-devops",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/6131115?v=4"
     },
     {
       "name": "hal9ai/awesome-dataviz",
       "desc": "A curated list of awesome data visualization libraries and resources.",
-      "stars": 4472,
+      "stars": 4474,
       "lang": "JavaScript",
       "url": "https://github.com/hal9ai/awesome-dataviz",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/7671979?v=4"
     },
     {
       "name": "AlexAnys/awesome-openclaw-usecases-zh",
       "desc": "🇨🇳 OpenClaw中文用例大全 | 50个真实场景 | 国内特色 + 海外案例的国内适配 | 自动化办公·内容创作·运维·AI助理·知识管理 | 新手友好",
-      "stars": 4459,
+      "stars": 4461,
       "lang": "",
       "url": "https://github.com/AlexAnys/awesome-openclaw-usecases-zh",
       "updated": "2026-11-29",
@@ -2679,10 +2688,10 @@
     {
       "name": "HumanSignal/awesome-data-labeling",
       "desc": "A curated list of awesome data labeling tools",
-      "stars": 4450,
+      "stars": 4451,
       "lang": "",
       "url": "https://github.com/HumanSignal/awesome-data-labeling",
-      "updated": "2026-11-22",
+      "updated": "2026-11-30",
       "avatar": "https://avatars.githubusercontent.com/u/48309720?v=4"
     },
     {
@@ -2693,15 +2702,6 @@
       "url": "https://github.com/openMVG/awesome_3DReconstruction_list",
       "updated": "2026-11-29",
       "avatar": "https://avatars.githubusercontent.com/u/3512104?v=4"
-    },
-    {
-      "name": "agarrharr/awesome-macos-screensavers",
-      "desc": "🍎 🖥 🎆 A curated list of screensavers for Mac OS X",
-      "stars": 4434,
-      "lang": "",
-      "url": "https://github.com/agarrharr/awesome-macos-screensavers",
-      "updated": "2026-11-29",
-      "avatar": "https://avatars.githubusercontent.com/u/3266363?v=4"
     }
   ]
 }
