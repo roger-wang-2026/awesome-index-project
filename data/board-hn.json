@@ -1,0 +1,245 @@
+{
+  "generated_at": "2026-12-02T08:09:13.281729+00:00",
+  "items": [
+    {
+      "name": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "discussion": "https://news.ycombinator.com/item?id=50718402",
+      "comments": 560,
+      "desc": "mtw14",
+      "metric": "1388 分"
+    },
+    {
+      "name": "TinyGo 0.45.0 Released",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "discussion": "https://news.ycombinator.com/item?id=50724771",
+      "comments": 13,
+      "desc": "iaaan",
+      "metric": "113 分"
+    },
+    {
+      "name": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "discussion": "https://news.ycombinator.com/item?id=50724017",
+      "comments": 93,
+      "desc": "gmays",
+      "metric": "150 分"
+    },
+    {
+      "name": "OpenMono: The open-source mono font",
+      "url": "https://openmono.com/",
+      "discussion": "https://news.ycombinator.com/item?id=50724381",
+      "comments": 38,
+      "desc": "hn-aarvin",
+      "metric": "130 分"
+    },
+    {
+      "name": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "discussion": "https://news.ycombinator.com/item?id=50698717",
+      "comments": 566,
+      "desc": "saisundar",
+      "metric": "507 分"
+    },
+    {
+      "name": "Paprika Powers This Village in Serbia",
+      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+      "discussion": "https://news.ycombinator.com/item?id=50690049",
+      "comments": 0,
+      "desc": "mooreds",
+      "metric": "18 分"
+    },
+    {
+      "name": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "discussion": "https://news.ycombinator.com/item?id=50720734",
+      "comments": 82,
+      "desc": "gmays",
+      "metric": "240 分"
+    },
+    {
+      "name": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "discussion": "https://news.ycombinator.com/item?id=50717444",
+      "comments": 131,
+      "desc": "burntsushi",
+      "metric": "565 分"
+    },
+    {
+      "name": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "discussion": "https://news.ycombinator.com/item?id=50718594",
+      "comments": 110,
+      "desc": "ivell",
+      "metric": "176 分"
+    },
+    {
+      "name": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "discussion": "https://news.ycombinator.com/item?id=50719485",
+      "comments": 135,
+      "desc": "pfraze",
+      "metric": "313 分"
+    },
+    {
+      "name": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+      "url": "https://www.microcontroland.org/en/projet.html",
+      "discussion": "https://news.ycombinator.com/item?id=50721509",
+      "comments": 10,
+      "desc": "dverlaeckt80",
+      "metric": "47 分"
+    },
+    {
+      "name": "Repository Is Maintained by the New Official Heretic Community",
+      "url": "https://github.com/Vinay-Umrethe/heretic",
+      "discussion": "https://news.ycombinator.com/item?id=50724245",
+      "comments": 13,
+      "desc": "jacquesm",
+      "metric": "136 分"
+    },
+    {
+      "name": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "discussion": "https://news.ycombinator.com/item?id=50716305",
+      "comments": 310,
+      "desc": "_delirium",
+      "metric": "583 分"
+    },
+    {
+      "name": "Finding your ISP router's credentials",
+      "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "discussion": "https://news.ycombinator.com/item?id=50723105",
+      "comments": 33,
+      "desc": "8organicbits",
+      "metric": "88 分"
+    },
+    {
+      "name": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "discussion": "https://news.ycombinator.com/item?id=50721160",
+      "comments": 16,
+      "desc": "cobychapple",
+      "metric": "121 分"
+    },
+    {
+      "name": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "discussion": "https://news.ycombinator.com/item?id=50723511",
+      "comments": 164,
+      "desc": "infosecau",
+      "metric": "240 分"
+    },
+    {
+      "name": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "discussion": "https://news.ycombinator.com/item?id=50717614",
+      "comments": 70,
+      "desc": "carlesonielfa",
+      "metric": "232 分"
+    },
+    {
+      "name": "Show HN: Gully Cricket",
+      "url": "https://varun.ca/gully-cricket/",
+      "discussion": "https://news.ycombinator.com/item?id=50693207",
+      "comments": 19,
+      "desc": "winkerVSbecks",
+      "metric": "79 分"
+    },
+    {
+      "name": "Cognitive Surrender – Addyosmani.com",
+      "url": "https://addyosmani.com/blog/cognitive-surrender/",
+      "discussion": "https://news.ycombinator.com/item?id=50724820",
+      "comments": 56,
+      "desc": "JohnBerryman",
+      "metric": "87 分"
+    },
+    {
+      "name": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "discussion": "https://news.ycombinator.com/item?id=50722317",
+      "comments": 638,
+      "desc": "United857",
+      "metric": "1694 分"
+    },
+    {
+      "name": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "discussion": "https://news.ycombinator.com/item?id=50715275",
+      "comments": 182,
+      "desc": "montenegrohugo",
+      "metric": "350 分"
+    },
+    {
+      "name": "The cost of a story, and how it’s gone since we removed the paywall",
+      "url": "https://www.sltrib.com/annual-report-2026/",
+      "discussion": "https://news.ycombinator.com/item?id=50721097",
+      "comments": 37,
+      "desc": "danso",
+      "metric": "111 分"
+    },
+    {
+      "name": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "discussion": "https://news.ycombinator.com/item?id=50717029",
+      "comments": 171,
+      "desc": "danvdb",
+      "metric": "381 分"
+    },
+    {
+      "name": "TCP/IP over the air with LinHT",
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+      "discussion": "https://news.ycombinator.com/item?id=50687515",
+      "comments": 21,
+      "desc": "otto-mate",
+      "metric": "155 分"
+    },
+    {
+      "name": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "discussion": "https://news.ycombinator.com/item?id=50695740",
+      "comments": 45,
+      "desc": "dabinat",
+      "metric": "199 分"
+    },
+    {
+      "name": "Cyclospora Forever?",
+      "url": "https://ambrook.com/offrange/crops/cyclospora-forever",
+      "discussion": "https://news.ycombinator.com/item?id=50698860",
+      "comments": 1,
+      "desc": "surprisetalk",
+      "metric": "17 分"
+    },
+    {
+      "name": "Show HN: Learn Japanese kanji by understanding their parts",
+      "url": "https://p.migdal.pl/kanly/",
+      "discussion": "https://news.ycombinator.com/item?id=50690132",
+      "comments": 29,
+      "desc": "stared",
+      "metric": "68 分"
+    },
+    {
+      "name": "Unnatural Maths",
+      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+      "discussion": "https://news.ycombinator.com/item?id=50720969",
+      "comments": 50,
+      "desc": "themgt",
+      "metric": "113 分"
+    },
+    {
+      "name": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "discussion": "https://news.ycombinator.com/item?id=50720630",
+      "comments": 35,
+      "desc": "hasheddan",
+      "metric": "108 分"
+    },
+    {
+      "name": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "discussion": "https://news.ycombinator.com/item?id=50713342",
+      "comments": 185,
+      "desc": "adamci",
+      "metric": "474 分"
+    }
+  ]
+}

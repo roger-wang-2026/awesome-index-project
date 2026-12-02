@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>GitHub Awesome 精选榜 — The Awesome Index</title>
+<title>开发者发现榜 — The Awesome Index</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -145,6 +145,25 @@
     .kicker span { display: block; margin-top: 4px; }
   }
 
+  .board-nav { max-width: 936px; margin: 0 auto; padding: 16px 28px; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
+  .board-nav a { display: grid; place-items: center; min-height: 44px; padding: 6px; border: 1px solid var(--rule); border-radius: 4px; color: var(--ink-dim); text-align: center; text-decoration: none; font-size: 13px; }
+  .board-nav a:hover { background: var(--surface-hover); }
+  .board-nav a[aria-current="page"] { border-color: var(--brass); color: var(--ink); background: var(--surface); box-shadow: inset 0 -2px var(--brass); }
+  .board-intro { display: flex; align-items: baseline; justify-content: space-between; gap: 8px 20px; flex-wrap: wrap; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+  .board-intro h2 { margin: 0 0 5px; font: 600 25px var(--serif); }
+  .board-intro p { margin: 0; color: var(--ink-dim); font-size: 13px; line-height: 1.5; }
+  .board-intro a, .board-entry a, .status-state a { color: var(--ink); text-underline-offset: 3px; }
+  .board-entry .repo-name { overflow-wrap: anywhere; }
+  .board-entry .repo-meta { color: var(--brass); font: 500 13px var(--mono); }
+  .board-entry .discussion { display: inline-flex; align-items: center; min-height: 32px; font-size: 13px; color: var(--ink-dim); }
+  .periods { display: flex; gap: 6px; }
+  .periods a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; }
+  .periods a[aria-current="page"] { color: var(--ink); border-color: var(--brass); }
+  [hidden] { display: none !important; }
+  @media (max-width: 560px) {
+    .board-nav { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 12px 18px; }
+    .search-wrap input { font-size: 16px; }
+  }
   :focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
 </style>
 </head>
@@ -155,20 +174,29 @@
 <header class="masthead">
   <div class="masthead-inner">
     <p class="kicker">THE AWESOME INDEX <span>· 每日自动更新</span></p>
-    <h1>GitHub Awesome 精选榜</h1>
-    <p class="lede">GitHub 上带有 <code style="font-family:var(--mono)">awesome-list</code> 话题标签的仓库，按当前 Star 数从高到低排列。这些仓库本身就是某个领域内资源的<em>人工精选合集</em>——一份索引之索引。数据由 GitHub Actions 每日自动刷新。</p>
+    <h1>开发者发现榜</h1>
+    <p class="lede">找开源项目、读技术讨论、追踪热门模型和官方发布。</p>
     <div class="stats-row">
-      <div class="stat"><div class="num" id="statTotal">—</div><div class="label">收录条目</div></div>
-      <div class="stat"><div class="num" id="statSum">—</div><div class="label">合计 Star</div></div>
-      <div class="stat"><div class="num" id="statDate">—</div><div class="label">数据更新时间</div></div>
+      <div class="stat"><div class="num" id="statTotal">—</div><div class="label">Awesome 收录条目</div></div>
+      <div class="stat"><div class="num" id="statSum">—</div><div class="label">Awesome 合计 Star</div></div>
+      <div class="stat"><div class="num" id="statDate">—</div><div class="label">Awesome 更新日期</div></div>
     </div>
   </div>
 </header>
 
+<nav class="board-nav" aria-label="发现榜单">
+  <a href="#awesome" aria-current="page">Awesome 精选</a>
+  <a href="#daily" data-trending>GitHub 热榜</a>
+  <a href="#hn">HN 热门</a>
+  <a href="#show">Show HN</a>
+  <a href="#models">热门模型</a>
+  <a href="#updates">官方更新</a>
+</nav>
+
 <div class="controls-bar">
   <div class="controls-inner">
     <div class="search-wrap">
-      <input type="text" id="searchInput" placeholder="按名称或简介搜索…" autocomplete="off">
+      <input type="search" id="searchInput" aria-label="搜索当前榜单" placeholder="搜索当前榜单…" autocomplete="off">
     </div>
     <div class="sort-group" id="sortGroup">
       <button class="sort-btn active" data-sort="stars">Star 数</button>
@@ -181,16 +209,26 @@
 <main class="list-wrap" id="listWrap">
   <div class="status-state" id="loadingState">正在加载数据…</div>
 </main>
+<section class="list-wrap" id="discovery" aria-labelledby="boardTitle" hidden>
+  <div class="board-intro">
+    <div><h2 id="boardTitle"></h2><p id="boardHint"></p></div>
+    <div class="periods" id="periods" aria-label="GitHub 热榜周期" hidden>
+      <a class="sort-btn" href="#daily">日榜</a>
+      <a class="sort-btn" href="#weekly">周榜</a>
+    </div>
+  </div>
+  <div id="boardRows"></div>
+</section>
 
 <footer>
   <div class="footer-inner">
     <p class="footer-status">
-      <strong><span id="footerTotal">—</span> 个精选项目</strong><br>
-      每日 09:00（北京时间）更新 · 数据更新于 <span id="footerDate">—</span>
+      <strong>Awesome 榜收录 <span id="footerTotal">—</span> 个项目</strong><br>
+      数据更新于 <span id="footerDate">—</span>
     </p>
     <nav class="footer-links" aria-label="页脚导航">
       <a href="#top">回到顶部</a>
-      <a href="data/repos.json">下载数据</a>
+      <a href="data/repos.json" download>下载 Awesome 数据</a>
       <a href="https://github.com/roger-wang-2026/awesome-index-project" target="_blank" rel="noopener">项目源码</a>
       <a href="https://github.com/roger-wang-2026/awesome-index-project/issues" target="_blank" rel="noopener">反馈问题</a>
     </nav>
@@ -292,5 +330,6 @@
 
   load();
 </script>
+<script src="boards.js" defer></script>
 </body>
 </html>
