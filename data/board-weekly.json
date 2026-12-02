@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:18:46.819203+00:00",
+  "generated_at": "2026-12-02T22:25:57.585501+00:00",
   "items": [
     {
       "name": "backnotprop/plannotator",
@@ -88,7 +88,7 @@
     {
       "name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "desc": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "metric": "+2,804 ★"
     }
   ]

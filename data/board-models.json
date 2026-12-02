@@ -1,185 +1,185 @@
 {
-  "generated_at": "2026-12-02T08:18:46.819971+00:00",
+  "generated_at": "2026-12-02T22:25:57.586472+00:00",
   "items": [
-    {
-      "name": "thinkingmachines/Inkling-2-Mini",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "desc": "image-text-to-text",
-      "metric": "7,193 赞"
-    },
     {
       "name": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "desc": "text-generation",
-      "metric": "977 赞"
+      "metric": "1,562 赞"
     },
     {
       "name": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "desc": "image-text-to-text",
-      "metric": "1,039 赞"
+      "metric": "1,316 赞"
+    },
+    {
+      "name": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "desc": "image-text-to-text",
+      "metric": "3,884 赞"
     },
     {
       "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "desc": "text-generation",
-      "metric": "1,164 赞"
+      "metric": "1,072 赞"
     },
     {
       "name": "kandinskylab/Kandinsky-ImageSR-2.0",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "desc": "image-to-image",
-      "metric": "620 赞"
+      "metric": "555 赞"
     },
     {
       "name": "SulphurAI/Sulphur-3",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
       "desc": "",
-      "metric": "1,648 赞"
-    },
-    {
-      "name": "ibm-granite/granite-docling-v2-2b",
-      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "desc": "image-text-to-text",
-      "metric": "304 赞"
-    },
-    {
-      "name": "mistralai/Mistral-Multimodal-Embed-1B",
-      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
-      "desc": "feature-extraction",
-      "metric": "270 赞"
+      "metric": "1,337 赞"
     },
     {
       "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "desc": "text-generation",
-      "metric": "552 赞"
-    },
-    {
-      "name": "unsloth/Inkling-2-Mini-GGUF",
-      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-      "desc": "image-text-to-text",
-      "metric": "1,898 赞"
-    },
-    {
-      "name": "poseljacob/Inkling-2-Mini-tweet-v5",
-      "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
-      "desc": "",
-      "metric": "214 赞"
+      "metric": "457 赞"
     },
     {
       "name": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "desc": "image-to-video",
-      "metric": "14,299 赞"
+      "metric": "13,769 赞"
+    },
+    {
+      "name": "unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "desc": "image-text-to-text",
+      "metric": "1,701 赞"
+    },
+    {
+      "name": "ibm-granite/granite-docling-v2-2b",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "desc": "image-text-to-text",
+      "metric": "326 赞"
     },
     {
       "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
       "desc": "text-to-image",
-      "metric": "573 赞"
+      "metric": "454 赞"
     },
     {
       "name": "google/cellgemma-e4b",
       "url": "https://huggingface.co/google/cellgemma-e4b",
       "desc": "text-generation",
-      "metric": "211 赞"
-    },
-    {
-      "name": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "desc": "image-text-to-text",
-      "metric": "1,254 赞"
+      "metric": "313 赞"
     },
     {
       "name": "inclusionAI/Ming-Image-0.2-Design",
       "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
       "desc": "text-to-image",
-      "metric": "410 赞"
+      "metric": "305 赞"
     },
     {
-      "name": "sliderforthewin/Looped-Qwen3.8-27B",
-      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
-      "desc": "",
-      "metric": "173 赞"
-    },
-    {
-      "name": "sand-ai/MAGI-2-preview",
-      "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
-      "desc": "image-text-to-video",
-      "metric": "566 赞"
+      "name": "mistralai/Mistral-Multimodal-Embed-1B",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "desc": "feature-extraction",
+      "metric": "284 赞"
     },
     {
       "name": "Qwen/Qwen3.8-27B",
       "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
       "desc": "image-text-to-text",
-      "metric": "22,246 赞"
+      "metric": "20,803 赞"
     },
     {
-      "name": "higurashi-ai/Haru-4B",
-      "url": "https://huggingface.co/higurashi-ai/Haru-4B",
-      "desc": "audio-to-audio",
-      "metric": "1,348 赞"
+      "name": "poseljacob/Inkling-2-Mini-tweet-v5",
+      "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+      "desc": "",
+      "metric": "273 赞"
     },
     {
-      "name": "llamaindex/OCRia-nano-1",
-      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
-      "desc": "image-to-text",
-      "metric": "552 赞"
+      "name": "sand-ai/MAGI-2-preview",
+      "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+      "desc": "image-text-to-video",
+      "metric": "425 赞"
     },
     {
       "name": "facebook/sam-3d-body-dinov3",
       "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
       "desc": "",
-      "metric": "2,510 赞"
+      "metric": "2,196 赞"
     },
     {
-      "name": "oracomputing/Inkling-2-Mini-Ora-GGUF",
-      "url": "https://huggingface.co/oracomputing/Inkling-2-Mini-Ora-GGUF",
-      "desc": "image-text-to-text",
-      "metric": "123 赞"
+      "name": "llamaindex/OCRia-nano-1",
+      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+      "desc": "image-to-text",
+      "metric": "432 赞"
     },
     {
       "name": "strata-engine/Inkling-2-Mini-Strata",
       "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
       "desc": "image-text-to-text",
-      "metric": "454 赞"
+      "metric": "333 赞"
     },
     {
-      "name": "black-forest-labs/flux-3-image-klein-comfy",
-      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
-      "desc": "image-to-image",
-      "metric": "5,083 赞"
-    },
-    {
-      "name": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
-      "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
-      "desc": "text-generation",
-      "metric": "573 赞"
-    },
-    {
-      "name": "Ekam/Libra-TTS",
-      "url": "https://huggingface.co/Ekam/Libra-TTS",
-      "desc": "text-to-speech",
-      "metric": "116 赞"
-    },
-    {
-      "name": "inworld/voice-isolator",
-      "url": "https://huggingface.co/inworld/voice-isolator",
-      "desc": "audio-to-audio",
-      "metric": "1,179 赞"
+      "name": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "desc": "image-text-to-text",
+      "metric": "1,063 赞"
     },
     {
       "name": "facebook/sam3",
       "url": "https://huggingface.co/facebook/sam3",
       "desc": "mask-generation",
-      "metric": "8,726 赞"
+      "metric": "7,598 赞"
+    },
+    {
+      "name": "black-forest-labs/flux-3-image-klein-comfy",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+      "desc": "image-to-image",
+      "metric": "3,935 赞"
+    },
+    {
+      "name": "sliderforthewin/Looped-Qwen3.8-27B",
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+      "desc": "",
+      "metric": "179 赞"
     },
     {
       "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "desc": "image-text-to-text",
-      "metric": "7,061 赞"
+      "metric": "5,216 赞"
+    },
+    {
+      "name": "alesha-pro/Looped-Qwen3.8-Flash-Next",
+      "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
+      "desc": "",
+      "metric": "170 赞"
+    },
+    {
+      "name": "LumineResearch/Lumine2",
+      "url": "https://huggingface.co/LumineResearch/Lumine2",
+      "desc": "image-text-to-text",
+      "metric": "178 赞"
+    },
+    {
+      "name": "harness-hub/Inkling-2-Mini-pi-adapted",
+      "url": "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted",
+      "desc": "image-text-to-text",
+      "metric": "164 赞"
+    },
+    {
+      "name": "caveman-so/caveling-2-mini",
+      "url": "https://huggingface.co/caveman-so/caveling-2-mini",
+      "desc": "image-text-to-text",
+      "metric": "155 赞"
+    },
+    {
+      "name": "inworld/voice-isolator",
+      "url": "https://huggingface.co/inworld/voice-isolator",
+      "desc": "audio-to-audio",
+      "metric": "862 赞"
     }
   ]
 }

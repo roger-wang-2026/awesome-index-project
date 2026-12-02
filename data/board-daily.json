@@ -1,101 +1,101 @@
 {
-  "generated_at": "2026-12-02T08:18:46.818812+00:00",
+  "generated_at": "2026-12-02T22:25:57.585023+00:00",
   "items": [
     {
       "name": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "metric": "+1,587 ★"
+      "metric": "+1,593 ★"
     },
     {
       "name": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "desc": "An agentic skills framework & software development methodology that works.",
-      "metric": "+1,022 ★"
+      "metric": "+975 ★"
     },
     {
       "name": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "metric": "+618 ★"
+      "metric": "+578 ★"
     },
     {
       "name": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
       "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "metric": "+699 ★"
+      "metric": "+557 ★"
     },
     {
       "name": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "desc": "Cursor plugin specification and official plugins",
-      "metric": "+228 ★"
+      "metric": "+232 ★"
     },
     {
       "name": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "metric": "+814 ★"
+      "metric": "+842 ★"
     },
     {
       "name": "nginx/nginx",
       "url": "https://github.com/nginx/nginx",
       "desc": "The official NGINX Open Source repository.",
-      "metric": "+145 ★"
+      "metric": "+130 ★"
     },
     {
       "name": "openvinotoolkit/openvino",
       "url": "https://github.com/openvinotoolkit/openvino",
       "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "metric": "+164 ★"
+      "metric": "+157 ★"
     },
     {
       "name": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "metric": "+897 ★"
+      "metric": "+807 ★"
     },
     {
       "name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "metric": "+757 ★"
+      "metric": "+691 ★"
     },
     {
       "name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "metric": "+465 ★"
+      "metric": "+399 ★"
     },
     {
       "name": "mjmirza/app-store-compliance",
       "url": "https://github.com/mjmirza/app-store-compliance",
       "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "metric": "+571 ★"
+      "metric": "+395 ★"
     },
     {
       "name": "Tracer-Cloud/opensre",
       "url": "https://github.com/Tracer-Cloud/opensre",
       "desc": "The open-source agent for CI/CD reliability.",
-      "metric": "+314 ★"
+      "metric": "+303 ★"
     },
     {
       "name": "toeverything/AFFiNE",
       "url": "https://github.com/toeverything/AFFiNE",
       "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "metric": "+485 ★"
+      "metric": "+466 ★"
     },
     {
       "name": "XiaoYouChR/Ghost-Downloader-3",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "desc": "The only downloader you need. 下载器的集大成者。",
-      "metric": "+821 ★"
+      "metric": "+771 ★"
     },
     {
       "name": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
       "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "metric": "+799 ★"
+      "metric": "+793 ★"
     }
   ]
 }
