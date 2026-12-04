@@ -1,245 +1,245 @@
 {
-  "generated_at": "2026-12-02T22:25:57.585749+00:00",
+  "generated_at": "2026-12-04T01:46:44.217683+00:00",
   "items": [
     {
-      "name": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "discussion": "https://news.ycombinator.com/item?id=50736464",
-      "comments": 13,
-      "desc": "cpach",
-      "metric": "149 分"
+      "name": "NixOS 26.11",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "discussion": "https://news.ycombinator.com/item?id=50751083",
+      "comments": 161,
+      "desc": "lostmsu",
+      "metric": "380 分"
     },
     {
-      "name": "NSA advises immediate transition to post-quantum cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "discussion": "https://news.ycombinator.com/item?id=50730738",
-      "comments": 783,
-      "desc": "intunderflow",
-      "metric": "1360 分"
+      "name": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "discussion": "https://news.ycombinator.com/item?id=50751970",
+      "comments": 44,
+      "desc": "bobbitybobob",
+      "metric": "186 分"
     },
     {
-      "name": "What to Make of the NSA Advisory",
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "discussion": "https://news.ycombinator.com/item?id=50734452",
-      "comments": 103,
-      "desc": "jvdheyden",
-      "metric": "329 分"
+      "name": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "discussion": "https://news.ycombinator.com/item?id=50748168",
+      "comments": 425,
+      "desc": "ModelForge",
+      "metric": "511 分"
     },
     {
-      "name": "The end of freelance web development",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "discussion": "https://news.ycombinator.com/item?id=50732864",
-      "comments": 215,
-      "desc": "vishnugupta",
-      "metric": "240 分"
+      "name": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "discussion": "https://news.ycombinator.com/item?id=50749139",
+      "comments": 234,
+      "desc": "kylebarron",
+      "metric": "635 分"
     },
     {
-      "name": "Anthropic and OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "discussion": "https://news.ycombinator.com/item?id=50735572",
-      "comments": 142,
-      "desc": "jekude",
+      "name": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "discussion": "https://news.ycombinator.com/item?id=50750276",
+      "comments": 48,
+      "desc": "tatersolid",
       "metric": "303 分"
     },
     {
-      "name": "OpenSSH Post-Quantum Cryptography",
-      "url": "https://www.openssh.org/pq.html",
-      "discussion": "https://news.ycombinator.com/item?id=50734745",
-      "comments": 7,
-      "desc": "pmontra",
-      "metric": "89 分"
+      "name": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "discussion": "https://news.ycombinator.com/item?id=50752861",
+      "comments": 138,
+      "desc": "latexr",
+      "metric": "215 分"
     },
     {
-      "name": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "url": "https://8e9f.github.io/amber_eye/",
-      "discussion": "https://news.ycombinator.com/item?id=50733552",
+      "name": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "discussion": "https://news.ycombinator.com/item?id=50744609",
+      "comments": 407,
+      "desc": "jupenur",
+      "metric": "757 分"
+    },
+    {
+      "name": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "discussion": "https://news.ycombinator.com/item?id=50748433",
+      "comments": 120,
+      "desc": "choult",
+      "metric": "377 分"
+    },
+    {
+      "name": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "discussion": "https://news.ycombinator.com/item?id=50749376",
+      "comments": 202,
+      "desc": "magru",
+      "metric": "811 分"
+    },
+    {
+      "name": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "discussion": "https://news.ycombinator.com/item?id=50747624",
+      "comments": 144,
+      "desc": "cmrdporcupine",
+      "metric": "407 分"
+    },
+    {
+      "name": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "discussion": "https://news.ycombinator.com/item?id=50751763",
+      "comments": 39,
+      "desc": "olaird25",
+      "metric": "129 分"
+    },
+    {
+      "name": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "discussion": "https://news.ycombinator.com/item?id=50754860",
+      "comments": 20,
+      "desc": "James_Stryker_D",
+      "metric": "27 分"
+    },
+    {
+      "name": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "discussion": "https://news.ycombinator.com/item?id=50754549",
       "comments": 71,
-      "desc": "gcmeplz",
-      "metric": "132 分"
+      "desc": "alwillis",
+      "metric": "49 分"
     },
     {
-      "name": "Zig gets improved float parser/formatter",
-      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-      "discussion": "https://news.ycombinator.com/item?id=50733624",
-      "comments": 27,
-      "desc": "Retro_Dev",
-      "metric": "124 分"
+      "name": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "discussion": "https://news.ycombinator.com/item?id=50736151",
+      "comments": 99,
+      "desc": "thehoff",
+      "metric": "165 分"
     },
     {
-      "name": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
-      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
-      "discussion": "https://news.ycombinator.com/item?id=50719276",
-      "comments": 72,
-      "desc": "NaOH",
-      "metric": "43 分"
+      "name": "Launching S3 Wormhole",
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "discussion": "https://news.ycombinator.com/item?id=50736311",
+      "comments": 45,
+      "desc": "lewww",
+      "metric": "159 分"
     },
     {
-      "name": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "discussion": "https://news.ycombinator.com/item?id=50730556",
-      "comments": 618,
-      "desc": "jonbaer",
-      "metric": "210 分"
+      "name": "Fingerprinting Chess Players by Their Move Timings",
+      "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+      "discussion": "https://news.ycombinator.com/item?id=50747426",
+      "comments": 26,
+      "desc": "healeycodes",
+      "metric": "87 分"
     },
     {
-      "name": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
-      "url": "https://therightsmonster.org/",
-      "discussion": "https://news.ycombinator.com/item?id=50736019",
-      "comments": 11,
-      "desc": "andyjohnson0",
-      "metric": "20 分"
+      "name": "Certificate Transparency Search: All CT Logs, Free JSON API",
+      "url": "https://ctlogs.dev/",
+      "discussion": "https://news.ycombinator.com/item?id=50754944",
+      "comments": 0,
+      "desc": "sea-gold",
+      "metric": "5 分"
     },
     {
-      "name": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
-      "url": "https://guitarist.tools",
-      "discussion": "https://news.ycombinator.com/item?id=50735795",
-      "comments": 7,
-      "desc": "mgechev",
-      "metric": "26 分"
+      "name": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "discussion": "https://news.ycombinator.com/item?id=50753804",
+      "comments": 248,
+      "desc": "JumpCrisscross",
+      "metric": "79 分"
     },
     {
-      "name": "AI adoption is an org design problem",
-      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "discussion": "https://news.ycombinator.com/item?id=50733215",
-      "comments": 42,
-      "desc": "kevinmannix",
-      "metric": "80 分"
-    },
-    {
-      "name": "After a year of tinkering, my factory is finally running smoothly",
-      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-      "discussion": "https://news.ycombinator.com/item?id=50736864",
-      "comments": 24,
-      "desc": "flimp",
-      "metric": "15 分"
-    },
-    {
-      "name": "Ask HN: Who is hiring? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50716606",
-      "discussion": "https://news.ycombinator.com/item?id=50716606",
-      "comments": 187,
-      "desc": "whoishiring",
-      "metric": "142 分"
-    },
-    {
-      "name": "Subminute CI",
-      "url": "https://engineering.moab.com/posts/subminute-ci/",
-      "discussion": "https://news.ycombinator.com/item?id=50732761",
-      "comments": 44,
-      "desc": "tamentis",
-      "metric": "114 分"
-    },
-    {
-      "name": "Truss: A programming language optimized for agent-written software",
-      "url": "https://github.com/finiteloop/truss",
-      "discussion": "https://news.ycombinator.com/item?id=50733838",
-      "comments": 54,
-      "desc": "sram1337",
-      "metric": "78 分"
-    },
-    {
-      "name": "Laravel Go",
-      "url": "https://github.com/laravel/go",
-      "discussion": "https://news.ycombinator.com/item?id=50733083",
-      "comments": 93,
-      "desc": "adrianthedev",
-      "metric": "97 分"
-    },
-    {
-      "name": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
-      "discussion": "https://news.ycombinator.com/item?id=50726701",
-      "comments": 108,
-      "desc": "estebandalelr",
-      "metric": "558 分"
-    },
-    {
-      "name": "The Uberization of Software",
-      "url": "https://lsrx.net/blog/the-uberization-of-software",
-      "discussion": "https://news.ycombinator.com/item?id=50735630",
-      "comments": 1,
-      "desc": "LSRX",
-      "metric": "15 分"
-    },
-    {
-      "name": "Meta Announces IRL App",
-      "url": "https://irl.meta.com/",
-      "discussion": "https://news.ycombinator.com/item?id=50732953",
-      "comments": 43,
-      "desc": "brianhama",
-      "metric": "55 分"
-    },
-    {
-      "name": "Getting to Go: The Journey of Go's Garbage Collector",
-      "url": "https://go.dev/blog/ismmkeynote",
-      "discussion": "https://news.ycombinator.com/item?id=50701715",
+      "name": "The post-quantum right answers for December 2026",
+      "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+      "discussion": "https://news.ycombinator.com/item?id=50754649",
       "comments": 4,
-      "desc": "valyala",
-      "metric": "35 分"
-    },
-    {
-      "name": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
-      "url": "https://pryzmera.com/",
-      "discussion": "https://news.ycombinator.com/item?id=50730306",
-      "comments": 28,
-      "desc": "RedMindZ",
-      "metric": "75 分"
-    },
-    {
-      "name": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "discussion": "https://news.ycombinator.com/item?id=50729675",
-      "comments": 177,
-      "desc": "ivorius",
-      "metric": "182 分"
-    },
-    {
-      "name": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
-      "discussion": "https://news.ycombinator.com/item?id=50731512",
-      "comments": 114,
-      "desc": "cf100clunk",
-      "metric": "103 分"
-    },
-    {
-      "name": "Ask HN: Who wants to be hired? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50716605",
-      "discussion": "https://news.ycombinator.com/item?id=50716605",
-      "comments": 426,
-      "desc": "whoishiring",
-      "metric": "67 分"
-    },
-    {
-      "name": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
-      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
-      "discussion": "https://news.ycombinator.com/item?id=50727977",
-      "comments": 0,
-      "desc": "adawg4",
-      "metric": "1 分"
-    },
-    {
-      "name": "NPM crossed 1T monthly downloads in September",
-      "url": "https://jonchurch.com/npm-global-trend/",
-      "discussion": "https://news.ycombinator.com/item?id=50733695",
-      "comments": 23,
-      "desc": "jonchurch_",
-      "metric": "44 分"
-    },
-    {
-      "name": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "discussion": "https://news.ycombinator.com/item?id=50731215",
-      "comments": 18,
-      "desc": "rbanffy",
-      "metric": "86 分"
-    },
-    {
-      "name": "Rolling upgrades in tellus: old code cannot learn a new shape",
-      "url": "https://heikoseeberger.de/2026-11-24-rolling-upgrades/",
-      "discussion": "https://news.ycombinator.com/item?id=50700836",
-      "comments": 0,
-      "desc": "hseeberger",
+      "desc": "DASD",
       "metric": "7 分"
+    },
+    {
+      "name": "Flux 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "discussion": "https://news.ycombinator.com/item?id=50750293",
+      "comments": 29,
+      "desc": "leumon",
+      "metric": "99 分"
+    },
+    {
+      "name": "Chicago Restaurant Staff Expel Nick Fuentes and Throw Raw Beef",
+      "url": "https://demokratis.co.id/en/fuentes-expelled-chicago-restaurant",
+      "discussion": "https://news.ycombinator.com/item?id=50754395",
+      "comments": 4,
+      "desc": "extasetoi12",
+      "metric": "10 分"
+    },
+    {
+      "name": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+      "discussion": "https://news.ycombinator.com/item?id=50713045",
+      "comments": 51,
+      "desc": "zeristor",
+      "metric": "145 分"
+    },
+    {
+      "name": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
+      "url": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
+      "discussion": "https://news.ycombinator.com/item?id=50752914",
+      "comments": 20,
+      "desc": "nilbus",
+      "metric": "23 分"
+    },
+    {
+      "name": "Honeypots that hack the hacking agent back",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "discussion": "https://news.ycombinator.com/item?id=50752625",
+      "comments": 10,
+      "desc": "_____k",
+      "metric": "30 分"
+    },
+    {
+      "name": "All software sucks (2007)",
+      "url": "https://harmful.cat-v.org/software/",
+      "discussion": "https://news.ycombinator.com/item?id=50745164",
+      "comments": 214,
+      "desc": "archargelod",
+      "metric": "185 分"
+    },
+    {
+      "name": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "url": "https://playground.archlang.uk/",
+      "discussion": "https://news.ycombinator.com/item?id=50706368",
+      "comments": 57,
+      "desc": "chanmeng",
+      "metric": "186 分"
+    },
+    {
+      "name": "Mistral Crash Dynamics, aka Crashtral",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "discussion": "https://news.ycombinator.com/item?id=50745806",
+      "comments": 12,
+      "desc": "acossta",
+      "metric": "143 分"
+    },
+    {
+      "name": "This Lady Is Hitting Every Shop in NYC (2024)",
+      "url": "https://annekadet.substack.com/p/locavore",
+      "discussion": "https://news.ycombinator.com/item?id=50702816",
+      "comments": 43,
+      "desc": "NaOH",
+      "metric": "101 分"
+    },
+    {
+      "name": "What Could Object Pascal Look Like in 2030?",
+      "url": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
+      "discussion": "https://news.ycombinator.com/item?id=50745638",
+      "comments": 34,
+      "desc": "carteragecat",
+      "metric": "70 分"
+    },
+    {
+      "name": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "url": "https://github.com/giovantenne/nixorium",
+      "discussion": "https://news.ycombinator.com/item?id=50746009",
+      "comments": 48,
+      "desc": "zener79",
+      "metric": "125 分"
     }
   ]
 }

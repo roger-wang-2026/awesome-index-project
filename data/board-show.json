@@ -1,37 +1,149 @@
 {
-  "generated_at": "2026-12-02T22:25:57.586141+00:00",
+  "generated_at": "2026-12-04T01:46:44.218264+00:00",
   "items": [
+    {
+      "name": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "url": "https://playground.archlang.uk/",
+      "discussion": "https://news.ycombinator.com/item?id=50706368",
+      "comments": 57,
+      "desc": "chanmeng",
+      "metric": "186 分"
+    },
+    {
+      "name": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "url": "https://github.com/giovantenne/nixorium",
+      "discussion": "https://news.ycombinator.com/item?id=50746009",
+      "comments": 48,
+      "desc": "zener79",
+      "metric": "125 分"
+    },
+    {
+      "name": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "discussion": "https://news.ycombinator.com/item?id=50742379",
+      "comments": 85,
+      "desc": "nonadhocproblem",
+      "metric": "261 分"
+    },
+    {
+      "name": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+      "url": "https://arktype.io/docs/blog/3.0",
+      "discussion": "https://news.ycombinator.com/item?id=50749041",
+      "comments": 8,
+      "desc": "ssalbdivad",
+      "metric": "38 分"
+    },
+    {
+      "name": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+      "url": "https://github.com/parterburn/even-more-gestures",
+      "discussion": "https://news.ycombinator.com/item?id=50747906",
+      "comments": 4,
+      "desc": "parterburn",
+      "metric": "19 分"
+    },
+    {
+      "name": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
+      "url": "https://github.com/someben/dungeon-bang",
+      "discussion": "https://news.ycombinator.com/item?id=50706875",
+      "comments": 43,
+      "desc": "someben",
+      "metric": "114 分"
+    },
     {
       "name": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
       "url": "https://guitarist.tools",
       "discussion": "https://news.ycombinator.com/item?id=50735795",
-      "comments": 7,
+      "comments": 53,
       "desc": "mgechev",
-      "metric": "26 分"
+      "metric": "175 分"
     },
     {
-      "name": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
+      "name": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
       "url": "https://pryzmera.com/",
       "discussion": "https://news.ycombinator.com/item?id=50730306",
-      "comments": 28,
+      "comments": 69,
       "desc": "RedMindZ",
-      "metric": "75 分"
+      "metric": "161 分"
     },
     {
-      "name": "Show HN: Fork-point – Practice a language by rewinding to your first mistake",
-      "url": "https://github.com/hiAndrewQuinn/fork-point",
-      "discussion": "https://news.ycombinator.com/item?id=50704833",
+      "name": "Show HN: Marble3 – a 3D game engine for the web",
+      "url": "https://marble3.dev/",
+      "discussion": "https://news.ycombinator.com/item?id=50752947",
       "comments": 0,
-      "desc": "hiAndrewQuinn",
-      "metric": "10 分"
+      "desc": "benoit-hirbec",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: Flash your Philips Hue lights when Claude Code finishes or needs input",
+      "url": "https://github.com/michaeldmueller/hue-claude",
+      "discussion": "https://news.ycombinator.com/item?id=50752786",
+      "comments": 0,
+      "desc": "lurkingllama",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Fuck it – how I surrendered my privacy to agents",
+      "url": "https://dthree.github.io/posts/surrendered-my-privacy-to-agents/",
+      "discussion": "https://news.ycombinator.com/item?id=50746660",
+      "comments": 5,
+      "desc": "frabjoused",
+      "metric": "11 分"
+    },
+    {
+      "name": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+      "url": "https://github.com/dellarb/registreasy",
+      "discussion": "https://news.ycombinator.com/item?id=50740889",
+      "comments": 32,
+      "desc": "dellarb",
+      "metric": "49 分"
+    },
+    {
+      "name": "Show HN: 3–5x faster inference for computer vision models, fastforks",
+      "url": "https://github.com/kleinicke/fastforks",
+      "discussion": "https://news.ycombinator.com/item?id=50748159",
+      "comments": 3,
+      "desc": "kleinicke",
+      "metric": "5 分"
     },
     {
       "name": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
       "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
       "discussion": "https://news.ycombinator.com/item?id=50730725",
-      "comments": 10,
+      "comments": 19,
       "desc": "praveenperera",
-      "metric": "82 分"
+      "metric": "102 分"
+    },
+    {
+      "name": "Show HN: OSS Lakeserve, subsecond SQL on the Iceberg tables you have",
+      "url": "https://github.com/contrastdata/lakeserve",
+      "discussion": "https://news.ycombinator.com/item?id=50751206",
+      "comments": 0,
+      "desc": "vsunderland",
+      "metric": "4 分"
+    },
+    {
+      "name": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+      "url": "https://github.com/hyscaler/HyScribe",
+      "discussion": "https://news.ycombinator.com/item?id=50744619",
+      "comments": 74,
+      "desc": "Sid_Lmao",
+      "metric": "88 分"
+    },
+    {
+      "name": "Show HN: Hup – A persistent terminal multiplexer for Mac & iOS",
+      "url": "https://greaterexpanse.com/hup/",
+      "discussion": "https://news.ycombinator.com/item?id=50750751",
+      "comments": 0,
+      "desc": "polytap",
+      "metric": "4 分"
+    },
+    {
+      "name": "Show HN: Mallard 1.0 – Qwen 3.8 with 5.2x smaller KV cache, similar performance",
+      "url": "https://huggingface.co/obitresearch/Obit-Mallard-1.0-27B",
+      "discussion": "https://news.ycombinator.com/item?id=50750116",
+      "comments": 0,
+      "desc": "jibsil",
+      "metric": "8 分"
     },
     {
       "name": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
@@ -39,47 +151,87 @@
       "discussion": "https://news.ycombinator.com/item?id=50734761",
       "comments": 0,
       "desc": "pierreneter",
-      "metric": "11 分"
+      "metric": "40 分"
     },
     {
-      "name": "Show HN: how I surrendered all my privacy to agents",
-      "url": "https://dthree.github.io/posts/surrendered-my-privacy/",
-      "discussion": "https://news.ycombinator.com/item?id=50736046",
-      "comments": 6,
-      "desc": "frabjoused",
-      "metric": "3 分"
+      "name": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "discussion": "https://news.ycombinator.com/item?id=50713581",
+      "comments": 102,
+      "desc": "rane",
+      "metric": "233 分"
     },
     {
-      "name": "Show HN: My Claude searched Gaia's DR4 blind and matched its black-hole picks",
-      "url": "https://claude.ai/artifact/RAKy5sXP9HeKv79A45XRfY",
-      "discussion": "https://news.ycombinator.com/item?id=50736008",
+      "name": "Show HN: Fork-point – Practice a language by rewinding to your first mistake",
+      "url": "https://github.com/hiAndrewQuinn/fork-point",
+      "discussion": "https://news.ycombinator.com/item?id=50704833",
       "comments": 0,
-      "desc": "drgath",
-      "metric": "3 分"
+      "desc": "hiAndrewQuinn",
+      "metric": "23 分"
     },
     {
-      "name": "Show HN: Learn Japanese kanji by understanding their parts",
-      "url": "https://p.migdal.pl/kanly/",
-      "discussion": "https://news.ycombinator.com/item?id=50690132",
-      "comments": 77,
-      "desc": "stared",
-      "metric": "186 分"
-    },
-    {
-      "name": "Show HN: Rowel – An on-device secrets manager with no account and no server",
-      "url": "https://github.com/fwdai/rowel",
-      "discussion": "https://news.ycombinator.com/item?id=50735725",
+      "name": "Show HN: Macotron – Good-looking Mac menu bar plugins with QuickJS, agent-ready",
+      "url": "https://macotron.statico.io/",
+      "discussion": "https://news.ycombinator.com/item?id=50748684",
       "comments": 0,
-      "desc": "alchaplinsky",
+      "desc": "statico",
+      "metric": "6 分"
+    },
+    {
+      "name": "Show HN: What each Mexican consulate asks in income for a residence visa",
+      "url": "https://mexico-residency-guide.vercel.app/consulates",
+      "discussion": "https://news.ycombinator.com/item?id=50748193",
+      "comments": 0,
+      "desc": "phillipmex",
+      "metric": "4 分"
+    },
+    {
+      "name": "Show HN: Firakit, 793 two-tone SVG icons and name-based SVG avatars",
+      "url": "https://firicon.vercel.app",
+      "discussion": "https://news.ycombinator.com/item?id=50747517",
+      "comments": 2,
+      "desc": "firaslatrach",
       "metric": "3 分"
     },
     {
-      "name": "Show HN: Cubicle – A pixel-art office where AI agents work on your repo",
-      "url": "https://github.com/JustVugg/cubicle",
-      "discussion": "https://news.ycombinator.com/item?id=50735356",
+      "name": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "url": "https://devicedaw.github.io/",
+      "discussion": "https://news.ycombinator.com/item?id=50704595",
+      "comments": 100,
+      "desc": "devicedaw",
+      "metric": "207 分"
+    },
+    {
+      "name": "Show HN: Who owes whom in the AI buildout, mapped from SEC filings",
+      "url": "https://data.beetl.io/ai-bubble/",
+      "discussion": "https://news.ycombinator.com/item?id=50746400",
       "comments": 0,
-      "desc": "vforno",
-      "metric": "3 分"
+      "desc": "rykam",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: Sprite32 – Open-source diffusion model for 32×32 sprites, from scratch",
+      "url": "https://sprite32.com",
+      "discussion": "https://news.ycombinator.com/item?id=50746026",
+      "comments": 1,
+      "desc": "hosel",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: Toy controlled English to Golang code",
+      "url": "https://stated-lang.github.io/",
+      "discussion": "https://news.ycombinator.com/item?id=50701063",
+      "comments": 4,
+      "desc": "artpar",
+      "metric": "13 分"
+    },
+    {
+      "name": "Show HN: Draw on my keyboard",
+      "url": "https://wuemeli.com/blog/you-can-now-draw-on-my-keyboard/",
+      "discussion": "https://news.ycombinator.com/item?id=50744414",
+      "comments": 0,
+      "desc": "wuemeli",
+      "metric": "4 分"
     },
     {
       "name": "Show HN: Code like a Viking (Hávamál programming language)",
@@ -87,159 +239,7 @@
       "discussion": "https://news.ycombinator.com/item?id=50727375",
       "comments": 15,
       "desc": "joisig",
-      "metric": "54 分"
-    },
-    {
-      "name": "Show HN: Pump Up – Build agentic workflows to grow your startup",
-      "url": "https://pumpup.com",
-      "discussion": "https://news.ycombinator.com/item?id=50733032",
-      "comments": 9,
-      "desc": "pea",
-      "metric": "12 分"
-    },
-    {
-      "name": "Show HN: Try Windows Apps in the Browser",
-      "url": "https://developer.puter.com/labs/wine-web/",
-      "discussion": "https://news.ycombinator.com/item?id=50732629",
-      "comments": 0,
-      "desc": "coolelectronics",
-      "metric": "4 分"
-    },
-    {
-      "name": "Show HN: Gully Cricket",
-      "url": "https://varun.ca/gully-cricket/",
-      "discussion": "https://news.ycombinator.com/item?id=50693207",
-      "comments": 39,
-      "desc": "winkerVSbecks",
-      "metric": "124 分"
-    },
-    {
-      "name": "Show HN: Claude Airlock, or how to spy on a sandboxed Claude Code",
-      "url": "https://github.com/smallwat3r/claude-airlock",
-      "discussion": "https://news.ycombinator.com/item?id=50733764",
-      "comments": 0,
-      "desc": "smallwat3r",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
-      "url": "https://codefloe.com/yeikoff/pipiti",
-      "discussion": "https://news.ycombinator.com/item?id=50733633",
-      "comments": 2,
-      "desc": "iglesiastj",
-      "metric": "5 分"
-    },
-    {
-      "name": "Show HN: A GUI for polishing the text your coding agent writes",
-      "url": "https://draftmux.raine.dev/",
-      "discussion": "https://news.ycombinator.com/item?id=50713581",
-      "comments": 100,
-      "desc": "rane",
-      "metric": "226 分"
-    },
-    {
-      "name": "Show HN: Warpgate 0.31 – open-source SSH/RDP/K8s bastion/PAM, now with GitOps",
-      "url": "https://warpgate.null.page/",
-      "discussion": "https://news.ycombinator.com/item?id=50731180",
-      "comments": 0,
-      "desc": "hardex",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: AdventForMe – an online advent calendar your friends fill",
-      "url": "https://adventforme.com/",
-      "discussion": "https://news.ycombinator.com/item?id=50733210",
-      "comments": 0,
-      "desc": "averycollins26",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: Resident – another Local LLM app (that tries not to suck)",
-      "url": "https://getresident.app",
-      "discussion": "https://news.ycombinator.com/item?id=50732905",
-      "comments": 1,
-      "desc": "pamplemeese",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: Dedistock – cheap dedicated servers you can order",
-      "url": "https://dedistock.com/",
-      "discussion": "https://news.ycombinator.com/item?id=50729523",
-      "comments": 1,
-      "desc": "velsoff",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: A 3D shower shelf in Three.js without Blender or heavy HDRIs",
-      "url": "https://showerthoughts.dev/writing/3d-shower-shelf-threejs/",
-      "discussion": "https://news.ycombinator.com/item?id=50729118",
-      "comments": 0,
-      "desc": "sbryers",
-      "metric": "4 分"
-    },
-    {
-      "name": "Show HN: WriteRoom – Dec Terminal, Markdown, Fast (macOS)",
-      "url": "https://www.hogbaysoftware.com/writeroom/",
-      "discussion": "https://news.ycombinator.com/item?id=50731263",
-      "comments": 0,
-      "desc": "jessegrosjean",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: Clerkbox – Drop a client's document pile, get a shareable vault",
-      "url": "https://0xruangsak.github.io/financial-document-sorter/demo.html",
-      "discussion": "https://news.ycombinator.com/item?id=50730875",
-      "comments": 0,
-      "desc": "astinashler",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-      "url": "https://devicedaw.github.io/",
-      "discussion": "https://news.ycombinator.com/item?id=50704595",
-      "comments": 96,
-      "desc": "devicedaw",
-      "metric": "205 分"
-    },
-    {
-      "name": "Show HN: Interlock, an open shell command safety classifier",
-      "url": "https://gauss.motor.dev/motor/interlock",
-      "discussion": "https://news.ycombinator.com/item?id=50730767",
-      "comments": 2,
-      "desc": "ncd",
-      "metric": "7 分"
-    },
-    {
-      "name": "Show HN: NextPart – ordered pages for multi-part Reels, TikToks and Shorts",
-      "url": "https://nextpart.arsalandev.studio",
-      "discussion": "https://news.ycombinator.com/item?id=50730455",
-      "comments": 0,
-      "desc": "arsalanarshadde",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: Hermoso – Open-source AI marketing platform (ads, posting, email, MCP)",
-      "url": "https://github.com/hermoso-ai/hermoso",
-      "discussion": "https://news.ycombinator.com/item?id=50730429",
-      "comments": 1,
-      "desc": "adonatello18",
-      "metric": "4 分"
-    },
-    {
-      "name": "Show HN: Open-source governance gateway for MCP tool servers",
-      "url": "https://github.com/controlisai/recall-mcp-gateway",
-      "discussion": "https://news.ycombinator.com/item?id=50730419",
-      "comments": 0,
-      "desc": "kiranpichika",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-      "url": "https://gomodel.enterpilot.io/",
-      "discussion": "https://news.ycombinator.com/item?id=50715415",
-      "comments": 36,
-      "desc": "santiago-pl",
-      "metric": "65 分"
+      "metric": "58 分"
     }
   ]
 }
