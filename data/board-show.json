@@ -1,61 +1,125 @@
 {
-  "generated_at": "2026-12-04T01:46:44.218264+00:00",
+  "generated_at": "2026-12-05T08:48:45.624419+00:00",
   "items": [
     {
-      "name": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
-      "url": "https://playground.archlang.uk/",
-      "discussion": "https://news.ycombinator.com/item?id=50706368",
-      "comments": 57,
-      "desc": "chanmeng",
-      "metric": "186 分"
+      "name": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "discussion": "https://news.ycombinator.com/item?id=50762625",
+      "comments": 134,
+      "desc": "deyvium",
+      "metric": "282 分"
     },
     {
-      "name": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-      "url": "https://github.com/giovantenne/nixorium",
-      "discussion": "https://news.ycombinator.com/item?id=50746009",
-      "comments": 48,
-      "desc": "zener79",
-      "metric": "125 分"
+      "name": "Show HN: SDF World – Exploring and editing a soft 3D world in Rust and WebGPU",
+      "url": "https://www.tomhutman.nl/sdf-world/",
+      "discussion": "https://news.ycombinator.com/item?id=50771191",
+      "comments": 0,
+      "desc": "ath92",
+      "metric": "5 分"
+    },
+    {
+      "name": "Show HN: Rust Commander",
+      "url": "https://github.com/hbbio/rc",
+      "discussion": "https://news.ycombinator.com/item?id=50770044",
+      "comments": 3,
+      "desc": "hbbio",
+      "metric": "6 分"
+    },
+    {
+      "name": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com/",
+      "discussion": "https://news.ycombinator.com/item?id=50766754",
+      "comments": 17,
+      "desc": "MykhailoSailor",
+      "metric": "33 分"
+    },
+    {
+      "name": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+      "url": "https://uikits.tech",
+      "discussion": "https://news.ycombinator.com/item?id=50770664",
+      "comments": 1,
+      "desc": "vietlinhh02",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Pulse – Give your AI harnesses subscription usage context",
+      "url": "https://github.com/ashwnn/pulse",
+      "discussion": "https://news.ycombinator.com/item?id=50770648",
+      "comments": 1,
+      "desc": "axa14",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Lord of the Maps",
+      "url": "https://alanvillalobos.github.io/lord-of-the-maps/",
+      "discussion": "https://news.ycombinator.com/item?id=50770324",
+      "comments": 2,
+      "desc": "alanvillalobos",
+      "metric": "4 分"
+    },
+    {
+      "name": "Show HN: Plastic disk force chain simulator",
+      "url": "https://forcechains.jkool.dev/",
+      "discussion": "https://news.ycombinator.com/item?id=50765469",
+      "comments": 9,
+      "desc": "qtk8",
+      "metric": "23 分"
     },
     {
       "name": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
       "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
       "discussion": "https://news.ycombinator.com/item?id=50742379",
-      "comments": 85,
+      "comments": 92,
       "desc": "nonadhocproblem",
-      "metric": "261 分"
+      "metric": "282 分"
     },
     {
-      "name": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
-      "url": "https://arktype.io/docs/blog/3.0",
-      "discussion": "https://news.ycombinator.com/item?id=50749041",
-      "comments": 8,
-      "desc": "ssalbdivad",
-      "metric": "38 分"
+      "name": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "url": "https://github.com/giovantenne/nixorium",
+      "discussion": "https://news.ycombinator.com/item?id=50746009",
+      "comments": 52,
+      "desc": "zener79",
+      "metric": "146 分"
     },
     {
-      "name": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
-      "url": "https://github.com/parterburn/even-more-gestures",
-      "discussion": "https://news.ycombinator.com/item?id=50747906",
-      "comments": 4,
-      "desc": "parterburn",
-      "metric": "19 分"
+      "name": "Show HN: My little VHS digitization project that turned into a family archive",
+      "url": "https://tapesplit.org",
+      "discussion": "https://news.ycombinator.com/item?id=50763534",
+      "comments": 10,
+      "desc": "installer",
+      "metric": "22 分"
     },
     {
-      "name": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
-      "url": "https://github.com/someben/dungeon-bang",
-      "discussion": "https://news.ycombinator.com/item?id=50706875",
-      "comments": 43,
-      "desc": "someben",
-      "metric": "114 分"
+      "name": "Show HN: Singapore ACRA (2.13M entities) and GST API, MCP server, CSV checker",
+      "url": "https://oxaide.com/developers",
+      "discussion": "https://news.ycombinator.com/item?id=50769847",
+      "comments": 0,
+      "desc": "leewenjie",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Pushq – MIT-licensed, self-hostable alternative to BullMQ, GCP Task",
+      "url": "https://pushqueue.dev/",
+      "discussion": "https://news.ycombinator.com/item?id=50764740",
+      "comments": 0,
+      "desc": "spidi123q",
+      "metric": "11 分"
     },
     {
       "name": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
       "url": "https://guitarist.tools",
       "discussion": "https://news.ycombinator.com/item?id=50735795",
-      "comments": 53,
+      "comments": 59,
       "desc": "mgechev",
-      "metric": "175 分"
+      "metric": "185 分"
+    },
+    {
+      "name": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+      "url": "https://arktype.io/docs/blog/3.0",
+      "discussion": "https://news.ycombinator.com/item?id=50749041",
+      "comments": 15,
+      "desc": "ssalbdivad",
+      "metric": "51 分"
     },
     {
       "name": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
@@ -63,47 +127,31 @@
       "discussion": "https://news.ycombinator.com/item?id=50730306",
       "comments": 69,
       "desc": "RedMindZ",
-      "metric": "161 分"
+      "metric": "174 分"
     },
     {
-      "name": "Show HN: Marble3 – a 3D game engine for the web",
-      "url": "https://marble3.dev/",
-      "discussion": "https://news.ycombinator.com/item?id=50752947",
+      "name": "Show HN: ProofExhibit – WhatsApp .zip and SMS to court/USCIS PDFs locally",
+      "url": "https://proofexhibit.com/",
+      "discussion": "https://news.ycombinator.com/item?id=50768311",
       "comments": 0,
-      "desc": "benoit-hirbec",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: Flash your Philips Hue lights when Claude Code finishes or needs input",
-      "url": "https://github.com/michaeldmueller/hue-claude",
-      "discussion": "https://news.ycombinator.com/item?id=50752786",
-      "comments": 0,
-      "desc": "lurkingllama",
+      "desc": "wh162263",
       "metric": "3 分"
     },
     {
-      "name": "Show HN: Fuck it – how I surrendered my privacy to agents",
-      "url": "https://dthree.github.io/posts/surrendered-my-privacy-to-agents/",
-      "discussion": "https://news.ycombinator.com/item?id=50746660",
-      "comments": 5,
-      "desc": "frabjoused",
-      "metric": "11 分"
+      "name": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+      "url": "https://github.com/parterburn/even-more-gestures",
+      "discussion": "https://news.ycombinator.com/item?id=50747906",
+      "comments": 6,
+      "desc": "parterburn",
+      "metric": "25 分"
     },
     {
-      "name": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
-      "url": "https://github.com/dellarb/registreasy",
-      "discussion": "https://news.ycombinator.com/item?id=50740889",
-      "comments": 32,
-      "desc": "dellarb",
-      "metric": "49 分"
-    },
-    {
-      "name": "Show HN: 3–5x faster inference for computer vision models, fastforks",
-      "url": "https://github.com/kleinicke/fastforks",
-      "discussion": "https://news.ycombinator.com/item?id=50748159",
-      "comments": 3,
-      "desc": "kleinicke",
-      "metric": "5 分"
+      "name": "Show HN: Are we post-quantum? Check your site's TLS",
+      "url": "https://arewepostquantum.com/",
+      "discussion": "https://news.ycombinator.com/item?id=50763478",
+      "comments": 1,
+      "desc": "matanyall",
+      "metric": "8 分"
     },
     {
       "name": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
@@ -111,47 +159,15 @@
       "discussion": "https://news.ycombinator.com/item?id=50730725",
       "comments": 19,
       "desc": "praveenperera",
-      "metric": "102 分"
+      "metric": "109 分"
     },
     {
-      "name": "Show HN: OSS Lakeserve, subsecond SQL on the Iceberg tables you have",
-      "url": "https://github.com/contrastdata/lakeserve",
-      "discussion": "https://news.ycombinator.com/item?id=50751206",
+      "name": "Show HN: Client-side PDF/CSV parser for HVAC supply-house warranty credits",
+      "url": "https://hopscotchbuilt.com/scanner/",
+      "discussion": "https://news.ycombinator.com/item?id=50766762",
       "comments": 0,
-      "desc": "vsunderland",
-      "metric": "4 分"
-    },
-    {
-      "name": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
-      "url": "https://github.com/hyscaler/HyScribe",
-      "discussion": "https://news.ycombinator.com/item?id=50744619",
-      "comments": 74,
-      "desc": "Sid_Lmao",
-      "metric": "88 分"
-    },
-    {
-      "name": "Show HN: Hup – A persistent terminal multiplexer for Mac & iOS",
-      "url": "https://greaterexpanse.com/hup/",
-      "discussion": "https://news.ycombinator.com/item?id=50750751",
-      "comments": 0,
-      "desc": "polytap",
-      "metric": "4 分"
-    },
-    {
-      "name": "Show HN: Mallard 1.0 – Qwen 3.8 with 5.2x smaller KV cache, similar performance",
-      "url": "https://huggingface.co/obitresearch/Obit-Mallard-1.0-27B",
-      "discussion": "https://news.ycombinator.com/item?id=50750116",
-      "comments": 0,
-      "desc": "jibsil",
-      "metric": "8 分"
-    },
-    {
-      "name": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
-      "url": "https://scene.p10node.org/en",
-      "discussion": "https://news.ycombinator.com/item?id=50734761",
-      "comments": 0,
-      "desc": "pierreneter",
-      "metric": "40 分"
+      "desc": "chrisfree123",
+      "metric": "2 分"
     },
     {
       "name": "Show HN: A GUI for polishing the text your coding agent writes",
@@ -159,87 +175,71 @@
       "discussion": "https://news.ycombinator.com/item?id=50713581",
       "comments": 102,
       "desc": "rane",
-      "metric": "233 分"
+      "metric": "234 分"
     },
     {
-      "name": "Show HN: Fork-point – Practice a language by rewinding to your first mistake",
-      "url": "https://github.com/hiAndrewQuinn/fork-point",
-      "discussion": "https://news.ycombinator.com/item?id=50704833",
+      "name": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+      "url": "https://github.com/dellarb/registreasy",
+      "discussion": "https://news.ycombinator.com/item?id=50740889",
+      "comments": 33,
+      "desc": "dellarb",
+      "metric": "51 分"
+    },
+    {
+      "name": "Show HN: Seeing if possible to play with spacetime via browser",
+      "url": "https://github.com/dvelton/spacetime-split",
+      "discussion": "https://news.ycombinator.com/item?id=50764736",
       "comments": 0,
-      "desc": "hiAndrewQuinn",
-      "metric": "23 分"
+      "desc": "deevelton",
+      "metric": "2 分"
     },
     {
-      "name": "Show HN: Macotron – Good-looking Mac menu bar plugins with QuickJS, agent-ready",
-      "url": "https://macotron.statico.io/",
-      "discussion": "https://news.ycombinator.com/item?id=50748684",
+      "name": "Show HN: Komu Forum – WebRTC rooms with 48kHz audio, whiteboards, and OBS feeds",
+      "url": "https://komu-forum.vercel.app/",
+      "discussion": "https://news.ycombinator.com/item?id=50764616",
       "comments": 0,
-      "desc": "statico",
-      "metric": "6 分"
+      "desc": "Komumech",
+      "metric": "5 分"
     },
     {
-      "name": "Show HN: What each Mexican consulate asks in income for a residence visa",
-      "url": "https://mexico-residency-guide.vercel.app/consulates",
-      "discussion": "https://news.ycombinator.com/item?id=50748193",
-      "comments": 0,
-      "desc": "phillipmex",
-      "metric": "4 分"
-    },
-    {
-      "name": "Show HN: Firakit, 793 two-tone SVG icons and name-based SVG avatars",
-      "url": "https://firicon.vercel.app",
-      "discussion": "https://news.ycombinator.com/item?id=50747517",
+      "name": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+      "url": "https://scene.p10node.org/en",
+      "discussion": "https://news.ycombinator.com/item?id=50734761",
       "comments": 2,
-      "desc": "firaslatrach",
-      "metric": "3 分"
+      "desc": "pierreneter",
+      "metric": "45 分"
     },
     {
-      "name": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-      "url": "https://devicedaw.github.io/",
-      "discussion": "https://news.ycombinator.com/item?id=50704595",
-      "comments": 100,
-      "desc": "devicedaw",
-      "metric": "207 分"
+      "name": "Show HN: Fuck it – how I surrendered my privacy to agents",
+      "url": "https://dthree.github.io/posts/surrendered-my-privacy-to-agents/",
+      "discussion": "https://news.ycombinator.com/item?id=50746660",
+      "comments": 14,
+      "desc": "frabjoused",
+      "metric": "33 分"
     },
     {
-      "name": "Show HN: Who owes whom in the AI buildout, mapped from SEC filings",
-      "url": "https://data.beetl.io/ai-bubble/",
-      "discussion": "https://news.ycombinator.com/item?id=50746400",
+      "name": "Show HN: Bzot – A small C static web server with built-in full-text search",
+      "url": "https://github.com/claudioc/bzot",
+      "discussion": "https://news.ycombinator.com/item?id=50761930",
       "comments": 0,
-      "desc": "rykam",
+      "desc": "caludio",
       "metric": "2 分"
     },
     {
-      "name": "Show HN: Sprite32 – Open-source diffusion model for 32×32 sprites, from scratch",
-      "url": "https://sprite32.com",
-      "discussion": "https://news.ycombinator.com/item?id=50746026",
-      "comments": 1,
-      "desc": "hosel",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: Toy controlled English to Golang code",
-      "url": "https://stated-lang.github.io/",
-      "discussion": "https://news.ycombinator.com/item?id=50701063",
-      "comments": 4,
-      "desc": "artpar",
-      "metric": "13 分"
-    },
-    {
-      "name": "Show HN: Draw on my keyboard",
-      "url": "https://wuemeli.com/blog/you-can-now-draw-on-my-keyboard/",
-      "discussion": "https://news.ycombinator.com/item?id=50744414",
+      "name": "Show HN: Serra – run your coding agents from Slack, Telegram, Discord or ClickUp",
+      "url": "https://github.com/isacssw/serra",
+      "discussion": "https://news.ycombinator.com/item?id=50761002",
       "comments": 0,
-      "desc": "wuemeli",
+      "desc": "isacbuilds",
       "metric": "4 分"
     },
     {
-      "name": "Show HN: Code like a Viking (Hávamál programming language)",
-      "url": "https://joisig.com/code-like-a-viking",
-      "discussion": "https://news.ycombinator.com/item?id=50727375",
-      "comments": 15,
-      "desc": "joisig",
-      "metric": "58 分"
+      "name": "Show HN: Speicher.md Git-backed Markdown reader with IdP and MCP access control",
+      "url": "https://github.com/coPetence/speicher.md",
+      "discussion": "https://news.ycombinator.com/item?id=50760530",
+      "comments": 0,
+      "desc": "fduschka",
+      "metric": "2 分"
     }
   ]
 }
