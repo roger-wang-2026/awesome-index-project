@@ -1,71 +1,89 @@
 {
-  "generated_at": "2026-12-05T08:48:45.324565+00:00",
+  "generated_at": "2026-12-06T08:35:01.198435+00:00",
   "items": [
+    {
+      "name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "metric": "+499 ★"
+    },
+    {
+      "name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "metric": "+81 ★"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "metric": "+181 ★"
+    },
     {
       "name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-      "metric": "+694 ★"
+      "metric": "+1,125 ★"
     },
     {
       "name": "bitcoin/bitcoin",
       "url": "https://github.com/bitcoin/bitcoin",
       "desc": "Bitcoin Core integration/staging tree",
-      "metric": "+49 ★"
+      "metric": "+307 ★"
     },
     {
-      "name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "desc": "The Open Standard for Generative UI",
-      "metric": "+231 ★"
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "metric": "+804 ★"
     },
     {
-      "name": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "desc": "",
-      "metric": "+297 ★"
-    },
-    {
-      "name": "Universidade-Livre/ciencia-da-computacao",
-      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "desc": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-      "metric": "+59 ★"
-    },
-    {
-      "name": "ravindu644/Droidspaces-OSS",
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "desc": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-      "metric": "+135 ★"
-    },
-    {
-      "name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "desc": "Autonomous Hacking Agent for Red Team",
-      "metric": "+28 ★"
-    },
-    {
-      "name": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "metric": "+66 ★"
+      "name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "desc": "LLM inference in C/C++",
+      "metric": "+173 ★"
     },
     {
       "name": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "desc": "Cursor plugin specification and official plugins",
-      "metric": "+279 ★"
+      "metric": "+274 ★"
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "desc": "The Open Standard for Generative UI",
+      "metric": "+964 ★"
+    },
+    {
+      "name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "metric": "+397 ★"
+    },
+    {
+      "name": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "desc": "A guide on how to use the Figma MCP server",
+      "metric": "+14 ★"
     },
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "desc": "Chrome DevTools for coding agents",
-      "metric": "+158 ★"
+      "metric": "+345 ★"
     },
     {
-      "name": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "desc": "TradingAgents: Towards Agentic Finance Research",
-      "metric": "+215 ★"
+      "name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "metric": "+1,600 ★"
+    },
+    {
+      "name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "metric": "+167 ★"
     }
   ]
 }
