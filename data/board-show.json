@@ -1,125 +1,157 @@
 {
-  "generated_at": "2026-12-07T09:29:44.580825+00:00",
+  "generated_at": "2026-12-08T11:40:38.511310+00:00",
   "items": [
+    {
+      "name": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "url": "https://defyallchallenges.com/",
+      "discussion": "https://news.ycombinator.com/item?id=50799160",
+      "comments": 85,
+      "desc": "blnkhz",
+      "metric": "377 分"
+    },
+    {
+      "name": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "discussion": "https://news.ycombinator.com/item?id=50802246",
+      "comments": 26,
+      "desc": "Skyfall106",
+      "metric": "42 分"
+    },
+    {
+      "name": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+      "url": "https://postbirdapp.com/",
+      "discussion": "https://news.ycombinator.com/item?id=50803342",
+      "comments": 17,
+      "desc": "pavelevst",
+      "metric": "68 分"
+    },
+    {
+      "name": "Show HN: A map of where your savings would last a lifetime",
+      "url": "https://wheretoretire.app",
+      "discussion": "https://news.ycombinator.com/item?id=50798894",
+      "comments": 79,
+      "desc": "theMamu",
+      "metric": "107 分"
+    },
+    {
+      "name": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+      "url": "https://github.com/gfire-sigs/gvx",
+      "discussion": "https://news.ycombinator.com/item?id=50774390",
+      "comments": 16,
+      "desc": "lemonmint",
+      "metric": "70 分"
+    },
+    {
+      "name": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
+      "url": "https://github.com/gitkb/meta",
+      "discussion": "https://news.ycombinator.com/item?id=50746858",
+      "comments": 11,
+      "desc": "mateodelnorte",
+      "metric": "31 分"
+    },
+    {
+      "name": "Show HN: Low-Poly Version of Helsinki",
+      "url": "https://helsinki.catjam.fi/",
+      "discussion": "https://news.ycombinator.com/item?id=50792969",
+      "comments": 44,
+      "desc": "wyozi",
+      "metric": "142 分"
+    },
     {
       "name": "Show HN: German Enigma Machine Walkthrough",
       "url": "https://raemond.com/enigma/",
       "discussion": "https://news.ycombinator.com/item?id=50788058",
-      "comments": 10,
+      "comments": 17,
       "desc": "stingrae",
-      "metric": "131 分"
+      "metric": "170 分"
     },
     {
-      "name": "Show HN: Qiyi – Browser-only tools for PDF, images, audio and video, no uploads",
-      "url": "https://qiyi.si/",
-      "discussion": "https://news.ycombinator.com/item?id=50792071",
+      "name": "Show HN: How to Master Sales in the Shortest Time?",
+      "url": "https://www.therawlogs.com/how-to-master-sales-in-the-shortest-time/",
+      "discussion": "https://news.ycombinator.com/item?id=50800174",
+      "comments": 2,
+      "desc": "therawlogs",
+      "metric": "8 分"
+    },
+    {
+      "name": "Show HN: HonestRepair Software on the HRProprietary Engine",
+      "url": "https://github.com/zelon88/zelon88",
+      "discussion": "https://news.ycombinator.com/item?id=50804505",
       "comments": 1,
-      "desc": "agogobrowser",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: RayClay – an open source C app framework for desktop, mobile, and web",
-      "url": "https://github.com/impizulu/rayclay",
-      "discussion": "https://news.ycombinator.com/item?id=50791935",
-      "comments": 0,
-      "desc": "impizulu",
+      "desc": "zelon88",
       "metric": "2 分"
     },
     {
-      "name": "Show HN: Plastic disk force chain simulator",
-      "url": "https://forcechains.jkool.dev/",
-      "discussion": "https://news.ycombinator.com/item?id=50765469",
-      "comments": 15,
-      "desc": "qtk8",
-      "metric": "51 分"
+      "name": "Show HN: Quantized.uk – LLM VRAM calculator calibrated on real runs",
+      "url": "https://quantized.uk/tools/vram-calc/",
+      "discussion": "https://news.ycombinator.com/item?id=50804490",
+      "comments": 1,
+      "desc": "harkbox",
+      "metric": "5 分"
     },
     {
-      "name": "Show HN: Agent-keyring – my AI agent needs my typed approval to touch prod",
-      "url": "https://github.com/Skyxu-001/agent-keyring",
-      "discussion": "https://news.ycombinator.com/item?id=50791445",
-      "comments": 0,
-      "desc": "Sky-001",
-      "metric": "3 分"
+      "name": "Show HN: Replace ads with words you want to learn",
+      "url": "https://palimpscape.com",
+      "discussion": "https://news.ycombinator.com/item?id=50795896",
+      "comments": 6,
+      "desc": "pingou",
+      "metric": "16 分"
     },
     {
-      "name": "Show HN: WhatUpSF – A web radio app that plays artists performing in SF tonight",
-      "url": "https://www.whatupsf.com/",
-      "discussion": "https://news.ycombinator.com/item?id=50789458",
-      "comments": 0,
-      "desc": "krama",
-      "metric": "9 分"
-    },
-    {
-      "name": "Show HN: We built a supersonic rocket from scratch",
-      "url": "https://www.henryspeiser.com/projects/custom-rocket",
-      "discussion": "https://news.ycombinator.com/item?id=50788836",
-      "comments": 4,
-      "desc": "hspeiser",
-      "metric": "11 分"
-    },
-    {
-      "name": "Show HN: MaaC – Text Music Language and AI-Native Rust DAW with VST3/Clap",
-      "url": "https://github.com/tksuns12/maac",
-      "discussion": "https://news.ycombinator.com/item?id=50789370",
-      "comments": 0,
-      "desc": "letitflow9093",
+      "name": "Show HN: The missing search feature for Messages that Apple refuses to build",
+      "url": "https://testflight.apple.com/join/aTs659p3",
+      "discussion": "https://news.ycombinator.com/item?id=50800511",
+      "comments": 2,
+      "desc": "aggregator-ios",
       "metric": "6 分"
     },
     {
-      "name": "Show HN: Musql, a JITed SQLite, now with a self-hosted turso cloud alternative",
-      "url": "https://github.com/samyfodil/musql",
-      "discussion": "https://news.ycombinator.com/item?id=50791136",
-      "comments": 0,
-      "desc": "dsamy",
-      "metric": "2 分"
+      "name": "Show HN: Ooz – Run AI agents like Docker containers, fork them like Git commits",
+      "url": "https://github.com/jb41/ooz",
+      "discussion": "https://news.ycombinator.com/item?id=50803496",
+      "comments": 1,
+      "desc": "michaeloblak",
+      "metric": "3 分"
     },
     {
-      "name": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-      "url": "https://opsh.dev/",
-      "discussion": "https://news.ycombinator.com/item?id=50785564",
-      "comments": 18,
-      "desc": "6bR35",
-      "metric": "30 分"
+      "name": "Show HN: Reduce agent cost without affecting perfermance using typesafe's Jev",
+      "url": "https://contextwaise.com",
+      "discussion": "https://news.ycombinator.com/item?id=50792846",
+      "comments": 5,
+      "desc": "bazzouka",
+      "metric": "10 分"
+    },
+    {
+      "name": "Show HN: NBT CarPlay – Wireless CarPlay for 2013–2016 BMWs, no hardware needed",
+      "url": "https://nbtcarplay.com/",
+      "discussion": "https://news.ycombinator.com/item?id=50803378",
+      "comments": 0,
+      "desc": "lexmedia",
+      "metric": "2 分"
     },
     {
       "name": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
       "url": "https://scene.p10node.org/en",
       "discussion": "https://news.ycombinator.com/item?id=50734761",
-      "comments": 28,
+      "comments": 33,
       "desc": "pierreneter",
-      "metric": "179 分"
+      "metric": "186 分"
     },
     {
-      "name": "Show HN: TinyDVD shrinks DVDs by 75% while preserving menus and special features",
-      "url": "https://github.com/boutell/tinydvd",
-      "discussion": "https://news.ycombinator.com/item?id=50783719",
-      "comments": 20,
-      "desc": "boutell",
-      "metric": "20 分"
+      "name": "Show HN: Hue Bridge UI – I reverse engineered Hue so guests can run my lights",
+      "url": "https://github.com/ANG-Ventures/hue-bridge-ui",
+      "discussion": "https://news.ycombinator.com/item?id=50802978",
+      "comments": 4,
+      "desc": "kyzcreig",
+      "metric": "4 分"
     },
     {
-      "name": "Show HN: Plays – a video player for macOS and Linux that gets HDR right",
-      "url": "https://github.com/velocityzen/Plays",
-      "discussion": "https://news.ycombinator.com/item?id=50788153",
-      "comments": 1,
-      "desc": "velocityzen",
-      "metric": "13 分"
-    },
-    {
-      "name": "Show HN: Substack Mirror – CI workflow that syncs your Substack and your blog",
-      "url": "https://github.com/marketplace/actions/substack-mirror",
-      "discussion": "https://news.ycombinator.com/item?id=50790380",
+      "name": "Show HN: Mouthfle – Guess the spelling of AI-pronounced nonsense words",
+      "url": "https://mouthfle.hahamoment.dev/",
+      "discussion": "https://news.ycombinator.com/item?id=50802843",
       "comments": 0,
-      "desc": "donchuru",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
-      "url": "https://rootbar.app/",
-      "discussion": "https://news.ycombinator.com/item?id=50784033",
-      "comments": 21,
-      "desc": "IanXavier",
-      "metric": "32 分"
+      "desc": "kristjan",
+      "metric": "5 分"
     },
     {
       "name": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
@@ -127,119 +159,87 @@
       "discussion": "https://news.ycombinator.com/item?id=50772972",
       "comments": 31,
       "desc": "dpeckett",
-      "metric": "92 分"
+      "metric": "96 分"
     },
     {
-      "name": "Show HN: Mcpmount – mount MCP servers as a folder on Windows and macOS",
-      "url": "https://github.com/Xopoko/mcpmount",
-      "discussion": "https://news.ycombinator.com/item?id=50790086",
-      "comments": 0,
-      "desc": "Horoko",
-      "metric": "2 分"
+      "name": "Show HN: Plastic disk force chain simulator",
+      "url": "https://forcechains.jkool.dev/",
+      "discussion": "https://news.ycombinator.com/item?id=50765469",
+      "comments": 19,
+      "desc": "qtk8",
+      "metric": "57 分"
     },
     {
-      "name": "Show HN: a simulated company with 5 months of history to test AI agents",
-      "url": "https://elyro.ai/",
-      "discussion": "https://news.ycombinator.com/item?id=50790026",
-      "comments": 0,
-      "desc": "apte99",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: 1,073,741,824 live checkboxes in one 128 MiB MMAP file (bots welcome)",
-      "url": "https://obc.wtz.nz/",
-      "discussion": "https://news.ycombinator.com/item?id=50786926",
-      "comments": 5,
-      "desc": "watzon",
-      "metric": "8 分"
-    },
-    {
-      "name": "Show HN: FaceScan Lab – 478-landmark facial anthropometry 100% in browser WASM",
-      "url": "https://facescanlab.com/",
-      "discussion": "https://news.ycombinator.com/item?id=50790003",
-      "comments": 0,
-      "desc": "shuangge",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: Webcadr, a MIT CADR Lisp Machine emulator, runs in browser",
-      "url": "https://stass.github.io/webcadr/",
-      "discussion": "https://news.ycombinator.com/item?id=50788315",
-      "comments": 0,
-      "desc": "stass",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: RouteTwelve – Share directions the way you would in person",
-      "url": "https://route12.app/",
-      "discussion": "https://news.ycombinator.com/item?id=50789937",
-      "comments": 0,
-      "desc": "nedp",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: Openfile – Free file sharing up to 5 GB, no signup, links never expire",
-      "url": "https://openfile.to",
-      "discussion": "https://news.ycombinator.com/item?id=50789779",
+      "name": "Show HN: Hacker Blink – Browse Hacker News by Blinking",
+      "url": "https://shmulc8.github.io/hacker-blink/",
+      "discussion": "https://news.ycombinator.com/item?id=50801479",
       "comments": 2,
-      "desc": "codesurya",
-      "metric": "5 分"
-    },
-    {
-      "name": "Show HN: Project Tabs for JetBrains IDEs on Windows and Linux",
-      "url": "https://github.com/seunggabi/jetbrains-window-tabs",
-      "discussion": "https://news.ycombinator.com/item?id=50787919",
-      "comments": 1,
-      "desc": "seunggabi",
+      "desc": "shmulc",
       "metric": "3 分"
     },
     {
-      "name": "Show HN: Ayigora – Socratic Questioning, on Demand",
-      "url": "https://ayigora.com",
-      "discussion": "https://news.ycombinator.com/item?id=50789756",
-      "comments": 1,
-      "desc": "still_me",
+      "name": "Show HN: TinyDVD shrinks DVDs by 75% while preserving menus and special features",
+      "url": "https://github.com/boutell/tinydvd",
+      "discussion": "https://news.ycombinator.com/item?id=50783719",
+      "comments": 25,
+      "desc": "boutell",
+      "metric": "32 分"
+    },
+    {
+      "name": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "discussion": "https://news.ycombinator.com/item?id=50742379",
+      "comments": 96,
+      "desc": "nonadhocproblem",
+      "metric": "290 分"
+    },
+    {
+      "name": "Show HN: A 344 KB tool that explains why your old AMD GPU faults on ROCm 7",
+      "url": "https://github.com/Sophia-Thickums/gfxcheck",
+      "discussion": "https://news.ycombinator.com/item?id=50801023",
+      "comments": 0,
+      "desc": "Sophia_Marie",
       "metric": "2 分"
     },
     {
-      "name": "Show HN: MakerMon - Desktop Maker Monitoring App (CNC/3D Printing)",
-      "url": "https://github.com/xorl/makermon/releases",
-      "discussion": "https://news.ycombinator.com/item?id=50789700",
-      "comments": 0,
-      "desc": "xorl",
-      "metric": "2 分"
+      "name": "Show HN: Musql, a JITed SQLite, now with a self-hosted turso cloud alternative",
+      "url": "https://github.com/samyfodil/musql",
+      "discussion": "https://news.ycombinator.com/item?id=50791136",
+      "comments": 2,
+      "desc": "dsamy",
+      "metric": "12 分"
     },
     {
-      "name": "Show HN: Deeni Islamic companion app meets Duolingo",
-      "url": "https://joindeeni.com/",
-      "discussion": "https://news.ycombinator.com/item?id=50789683",
-      "comments": 0,
-      "desc": "momoelz",
-      "metric": "2 分"
+      "name": "Show HN: Pelican on a bike, but every point is a graph node",
+      "url": "https://pelican-graph.pelican-graph-pages.workers.dev/",
+      "discussion": "https://news.ycombinator.com/item?id=50800855",
+      "comments": 2,
+      "desc": "gst_dusky",
+      "metric": "5 分"
     },
     {
-      "name": "Show HN: CoIdea. A platform for finding collaborators and building together",
-      "url": "https://coidea.co",
-      "discussion": "https://news.ycombinator.com/item?id=50787652",
+      "name": "Show HN: Exeunt – quit Mac apps when you close their last window",
+      "url": "https://github.com/Gentatsu/exeunt",
+      "discussion": "https://news.ycombinator.com/item?id=50800500",
       "comments": 0,
-      "desc": "moeidheidari",
+      "desc": "navs92",
       "metric": "3 分"
     },
     {
-      "name": "Show HN: WaveformQL, waveforms and spectrograms in macOS Quick Look",
-      "url": "https://thomask.github.io/WaveformQL/",
-      "discussion": "https://news.ycombinator.com/item?id=50784377",
-      "comments": 1,
-      "desc": "kleij",
-      "metric": "7 分"
+      "name": "Show HN: Podwire – help local agents connect Colab/pod easier with E2EE",
+      "url": "https://github.com/chaosprint/podwire",
+      "discussion": "https://news.ycombinator.com/item?id=50799666",
+      "comments": 0,
+      "desc": "chaosprint",
+      "metric": "3 分"
     },
     {
-      "name": "Show HN: FileForge – 85 file tools that run in the browser",
-      "url": "https://github.com/andronaft/FileForge",
-      "discussion": "https://news.ycombinator.com/item?id=50789406",
+      "name": "Show HN: Whois Client with RDAP Support",
+      "url": "https://github.com/rmoriz/whois",
+      "discussion": "https://news.ycombinator.com/item?id=50799216",
       "comments": 0,
-      "desc": "andronaft",
-      "metric": "5 分"
+      "desc": "rmoriz",
+      "metric": "2 分"
     }
   ]
 }
