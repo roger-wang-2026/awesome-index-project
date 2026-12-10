@@ -1,185 +1,185 @@
 {
-  "generated_at": "2026-12-09T12:23:08.460825+00:00",
+  "generated_at": "2026-12-10T15:05:10.056905+00:00",
   "items": [
     {
       "name": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "desc": "image-text-to-text",
-      "metric": "7,263 赞"
+      "metric": "7,771 赞"
     },
     {
       "name": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "desc": "image-text-to-text",
-      "metric": "2,838 赞"
-    },
-    {
-      "name": "Amazon-FMR/Ergo",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "desc": "text-generation",
-      "metric": "2,802 赞"
+      "metric": "3,120 赞"
     },
     {
       "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "desc": "image-text-to-text",
-      "metric": "1,894 赞"
+      "metric": "2,276 赞"
     },
     {
       "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "desc": "image-text-to-text",
-      "metric": "1,154 赞"
+      "metric": "1,365 赞"
     },
     {
       "name": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "desc": "image-text-to-text",
-      "metric": "2,897 赞"
+      "metric": "3,032 赞"
+    },
+    {
+      "name": "Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "desc": "text-generation",
+      "metric": "2,915 赞"
     },
     {
       "name": "CohereLabs/cohere-transcribe-2.0",
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "desc": "automatic-speech-recognition",
-      "metric": "573 赞"
-    },
-    {
-      "name": "thinkingmachines/Inkling-2-Mini",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "desc": "image-text-to-text",
-      "metric": "4,178 赞"
-    },
-    {
-      "name": "openbmb/MiniCPM5-15B-A2.5B",
-      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-      "desc": "text-generation",
-      "metric": "1,100 赞"
-    },
-    {
-      "name": "google/medgemma-2-E4B-it",
-      "url": "https://huggingface.co/google/medgemma-2-E4B-it",
-      "desc": "any-to-any",
-      "metric": "543 赞"
-    },
-    {
-      "name": "black-forest-labs/flung-8b",
-      "url": "https://huggingface.co/black-forest-labs/flung-8b",
-      "desc": "text-generation",
-      "metric": "427 赞"
-    },
-    {
-      "name": "GensPI/Vidu-S3",
-      "url": "https://huggingface.co/GensPI/Vidu-S3",
-      "desc": "image-to-video",
-      "metric": "385 赞"
-    },
-    {
-      "name": "sliderforthewin/Looped-Qwen4-35B-A3B",
-      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
-      "desc": "",
-      "metric": "383 赞"
-    },
-    {
-      "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-      "desc": "text-generation",
-      "metric": "1,069 赞"
+      "metric": "731 赞"
     },
     {
       "name": "Qwen/Qwen4-35B-A3B-FP8",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
       "desc": "image-text-to-text",
-      "metric": "769 赞"
+      "metric": "875 赞"
     },
     {
-      "name": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "desc": "image-text-to-text",
-      "metric": "542 赞"
+      "name": "openbmb/MiniCPM5-15B-A2.5B",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "desc": "text-generation",
+      "metric": "1,200 赞"
+    },
+    {
+      "name": "ideogram-ai/Ideogram-4.6-dev",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "desc": "image-to-image",
+      "metric": "518 赞"
     },
     {
       "name": "google/medgemma-2-26B-A4B-it",
       "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
       "desc": "image-text-to-text",
-      "metric": "655 赞"
+      "metric": "786 赞"
     },
     {
-      "name": "CohereLabs/cohere-transcribe-2.0-nano",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
-      "desc": "automatic-speech-recognition",
-      "metric": "292 赞"
+      "name": "Nanbeige/Nanbeige4.3-3B",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "desc": "text-generation",
+      "metric": "556 赞"
     },
     {
       "name": "strata-engine/Qwen4-35B-A3B-Strata",
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "desc": "text-generation",
-      "metric": "666 赞"
+      "metric": "796 赞"
+    },
+    {
+      "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "desc": "text-generation",
+      "metric": "1,280 赞"
     },
     {
       "name": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "desc": "image-to-video",
-      "metric": "14,849 赞"
+      "metric": "15,043 赞"
     },
     {
-      "name": "LumineResearch/Lumine2",
-      "url": "https://huggingface.co/LumineResearch/Lumine2",
+      "name": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "desc": "image-text-to-text",
-      "metric": "682 赞"
+      "metric": "4,137 赞"
     },
     {
-      "name": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
-      "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
-      "desc": "image-text-to-text",
-      "metric": "568 赞"
+      "name": "google/medgemma-2-E4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+      "desc": "any-to-any",
+      "metric": "667 赞"
     },
     {
-      "name": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
-      "url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
-      "desc": "image-text-to-text",
-      "metric": "562 赞"
+      "name": "GensPI/Vidu-S3",
+      "url": "https://huggingface.co/GensPI/Vidu-S3",
+      "desc": "image-to-video",
+      "metric": "496 赞"
     },
     {
-      "name": "google/cellgemma-e4b",
-      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "name": "black-forest-labs/flung-8b",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
       "desc": "text-generation",
-      "metric": "773 赞"
-    },
-    {
-      "name": "ibm-granite/granite-docling-v2-2b",
-      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "desc": "image-text-to-text",
-      "metric": "941 赞"
-    },
-    {
-      "name": "PaddlePaddle/PaddleOCR-VL-1.8",
-      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
-      "desc": "image-text-to-text",
-      "metric": "637 赞"
-    },
-    {
-      "name": "kandinskylab/Kandinsky-ImageSR-2.0",
-      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-      "desc": "image-to-image",
-      "metric": "1,291 赞"
-    },
-    {
-      "name": "SC117/Qwen4-35B-A3B-abliterated-Strata",
-      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata",
-      "desc": "image-text-to-text",
-      "metric": "392 赞"
+      "metric": "520 赞"
     },
     {
       "name": "jesdga/Qwen4-35B-A3B-Basalt",
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
       "desc": "",
-      "metric": "411 赞"
+      "metric": "551 赞"
     },
     {
-      "name": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
-      "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "name": "sliderforthewin/Looped-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+      "desc": "",
+      "metric": "467 赞"
+    },
+    {
+      "name": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "desc": "image-text-to-text",
-      "metric": "131 赞"
+      "metric": "709 赞"
+    },
+    {
+      "name": "LumineResearch/Lumine2",
+      "url": "https://huggingface.co/LumineResearch/Lumine2",
+      "desc": "image-text-to-text",
+      "metric": "769 赞"
+    },
+    {
+      "name": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "desc": "image-text-to-text",
+      "metric": "688 赞"
+    },
+    {
+      "name": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "desc": "image-text-to-text",
+      "metric": "680 赞"
+    },
+    {
+      "name": "CohereLabs/cohere-transcribe-2.0-nano",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+      "desc": "automatic-speech-recognition",
+      "metric": "390 赞"
+    },
+    {
+      "name": "ibm-granite/granite-docling-v2-2b",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "desc": "image-text-to-text",
+      "metric": "1,059 赞"
+    },
+    {
+      "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "desc": "image-to-image",
+      "metric": "293 赞"
+    },
+    {
+      "name": "Cactus-Compute/mirage",
+      "url": "https://huggingface.co/Cactus-Compute/mirage",
+      "desc": "image-text-to-text",
+      "metric": "780 赞"
+    },
+    {
+      "name": "google/cellgemma-e4b",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "desc": "text-generation",
+      "metric": "859 赞"
     }
   ]
 }

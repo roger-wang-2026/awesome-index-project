@@ -1,109 +1,189 @@
 {
-  "generated_at": "2026-12-09T12:23:08.460447+00:00",
+  "generated_at": "2026-12-10T15:05:10.056701+00:00",
   "items": [
+    {
+      "name": "Show HN: Morrow, a 280 KB sandboxed language with compile-time tool checks",
+      "url": "https://morrow-lang.org",
+      "discussion": "https://news.ycombinator.com/item?id=50838334",
+      "comments": 0,
+      "desc": "nheer",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: The Dulling Index – Live tracker for the public/private AI gap",
+      "url": "https://callmeloui.github.io/dulling-index/",
+      "discussion": "https://news.ycombinator.com/item?id=50838219",
+      "comments": 0,
+      "desc": "callmeloui",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: Ultra-wideband pt. 1 – how it works",
+      "url": "https://awill.co/uwb-pt1",
+      "discussion": "https://news.ycombinator.com/item?id=50833907",
+      "comments": 16,
+      "desc": "aaronw122",
+      "metric": "52 分"
+    },
+    {
+      "name": "Show HN: Gallium – React components drawn as liquid metal by one WebGL2 shader",
+      "url": "https://galliumui.dev/",
+      "discussion": "https://news.ycombinator.com/item?id=50838026",
+      "comments": 0,
+      "desc": "sheikh566",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that work them",
+      "url": "https://muscle.fyi/",
+      "discussion": "https://news.ycombinator.com/item?id=50837739",
+      "comments": 0,
+      "desc": "kontsedal",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Fenshot, a chess PDF reader where every diagram becomes a board",
+      "url": "https://fenshot.com/read/",
+      "discussion": "https://news.ycombinator.com/item?id=50837604",
+      "comments": 0,
+      "desc": "scoriiu",
+      "metric": "5 分"
+    },
+    {
+      "name": "Show HN: Zipper – Rust full-stack framework, Svelte-style views",
+      "url": "https://github.com/harishdeivanayagam/zipper",
+      "discussion": "https://news.ycombinator.com/item?id=50837394",
+      "comments": 0,
+      "desc": "harishd30",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+      "url": "https://canaryfile.com",
+      "discussion": "https://news.ycombinator.com/item?id=50831784",
+      "comments": 10,
+      "desc": "flood1980",
+      "metric": "33 分"
+    },
+    {
+      "name": "Show HN: LiteMatte – Background removal for real-time calls, runs in the browser",
+      "url": "https://github.com/discipulab/LiteMatte",
+      "discussion": "https://news.ycombinator.com/item?id=50835777",
+      "comments": 0,
+      "desc": "yllberisha",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: JiffyLang – Website translation where the LLM never sees your HTML",
+      "url": "https://jiffylang.com",
+      "discussion": "https://news.ycombinator.com/item?id=50835757",
+      "comments": 1,
+      "desc": "zedj",
+      "metric": "3 分"
+    },
     {
       "name": "Show HN: Gaussian Splat of a Blue Morpho Didius",
       "url": "https://superspl.at/scene/5a0f9818",
       "discussion": "https://news.ycombinator.com/item?id=50807506",
-      "comments": 31,
+      "comments": 33,
       "desc": "danybittel",
-      "metric": "182 分"
+      "metric": "195 分"
     },
     {
-      "name": "Show HN: FiiO Snowsky Disc player custom firmware",
-      "url": "https://github.com/olegantonyan/discfw",
-      "discussion": "https://news.ycombinator.com/item?id=50777569",
-      "comments": 26,
-      "desc": "oleg_antonyan",
-      "metric": "52 分"
+      "name": "Show HN: Engram – Agent-maintained Markdown knowledge graph in Git",
+      "url": "https://github.com/kasimlohar/engram",
+      "discussion": "https://news.ycombinator.com/item?id=50834222",
+      "comments": 3,
+      "desc": "kasimlohar",
+      "metric": "6 分"
     },
     {
-      "name": "Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine",
-      "url": "https://twitter.com/redp314/status/2130027338125721705",
-      "discussion": "https://news.ycombinator.com/item?id=50820622",
-      "comments": 0,
-      "desc": "redp314",
-      "metric": "11 分"
-    },
-    {
-      "name": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-      "url": "https://github.com/riseandignite/minimail",
-      "discussion": "https://news.ycombinator.com/item?id=50807502",
-      "comments": 26,
-      "desc": "nick_wolf",
-      "metric": "44 分"
+      "name": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+      "url": "https://commonplace-technologies.github.io/kernel/testbed/",
+      "discussion": "https://news.ycombinator.com/item?id=50822260",
+      "comments": 4,
+      "desc": "johnbacus",
+      "metric": "15 分"
     },
     {
       "name": "Show HN: Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite",
       "url": "https://news.ycombinator.com/item?id=50782864",
       "discussion": "https://news.ycombinator.com/item?id=50782864",
-      "comments": 32,
+      "comments": 33,
       "desc": "_samt_",
-      "metric": "94 分"
+      "metric": "99 分"
     },
     {
-      "name": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
-      "url": "https://shahidhussain.com/projects/platen-reader/",
-      "discussion": "https://news.ycombinator.com/item?id=50729254",
-      "comments": 32,
-      "desc": "shahidhussain",
-      "metric": "49 分"
+      "name": "Show HN: Monochord – Agent-driven Linux DAW and composition",
+      "url": "https://github.com/partially-human/monochord-daw",
+      "discussion": "https://news.ycombinator.com/item?id=50834552",
+      "comments": 1,
+      "desc": "partially-human",
+      "metric": "2 分"
     },
     {
-      "name": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
-      "url": "https://news.ycombinator.com/item?id=50779728",
-      "discussion": "https://news.ycombinator.com/item?id=50779728",
-      "comments": 7,
-      "desc": "bullbash",
-      "metric": "24 分"
+      "name": "Show HN: FiiO Snowsky Disc player custom firmware",
+      "url": "https://github.com/olegantonyan/discfw",
+      "discussion": "https://news.ycombinator.com/item?id=50777569",
+      "comments": 28,
+      "desc": "oleg_antonyan",
+      "metric": "59 分"
     },
     {
-      "name": "Show HN: Formal – Lean 4 proof checking for coding agents, written in Rust",
-      "url": "https://yamafaktory.github.io/formal/",
-      "discussion": "https://news.ycombinator.com/item?id=50819321",
+      "name": "Show HN: Sshca",
+      "url": "https://github.com/meysam81/sshca",
+      "discussion": "https://news.ycombinator.com/item?id=50834381",
       "comments": 0,
-      "desc": "yamafaktory",
+      "desc": "meysamazad",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: Heavy – Local-first CI/CD router and merge manager for your homelab",
+      "url": "https://github.com/pnkfluffy/heavy",
+      "discussion": "https://news.ycombinator.com/item?id=50834218",
+      "comments": 0,
+      "desc": "JFelty",
+      "metric": "4 分"
+    },
+    {
+      "name": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "url": "https://github.com/riseandignite/minimail",
+      "discussion": "https://news.ycombinator.com/item?id=50807502",
+      "comments": 34,
+      "desc": "nick_wolf",
+      "metric": "53 分"
+    },
+    {
+      "name": "Show HN: Embarko – The shared home for work created with AI",
+      "url": "https://embarko.ai",
+      "discussion": "https://news.ycombinator.com/item?id=50833977",
+      "comments": 0,
+      "desc": "ankit100",
       "metric": "2 分"
     },
     {
       "name": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
       "url": "https://defyallchallenges.com/",
       "discussion": "https://news.ycombinator.com/item?id=50799160",
-      "comments": 105,
+      "comments": 110,
       "desc": "blnkhz",
-      "metric": "529 分"
-    },
-    {
-      "name": "Show HN: Hemmingway Cloud – 1,500 tok/s Qwen4 35B API and open-source TTFT bench",
-      "url": "https://cloud.hemmingway.io/",
-      "discussion": "https://news.ycombinator.com/item?id=50816693",
-      "comments": 1,
-      "desc": "Lukack",
-      "metric": "11 分"
+      "metric": "543 分"
     },
     {
       "name": "Show HN: A map of where your savings would last a lifetime",
       "url": "https://wheretoretire.app",
       "discussion": "https://news.ycombinator.com/item?id=50798894",
-      "comments": 97,
+      "comments": 101,
       "desc": "theMamu",
-      "metric": "125 分"
+      "metric": "127 分"
     },
     {
-      "name": "Show HN: Explore your adopted pixel from NASA's new Nancy Grace Roman Telescope",
-      "url": "https://myromanpixel.com/",
-      "discussion": "https://news.ycombinator.com/item?id=50818928",
-      "comments": 1,
-      "desc": "weepinbell",
-      "metric": "5 分"
-    },
-    {
-      "name": "Show HN: CoMemor- Stop coding agents from re-debugging the same repo errors",
-      "url": "https://comemor.tech/",
-      "discussion": "https://news.ycombinator.com/item?id=50818566",
-      "comments": 1,
-      "desc": "PrasannaSaiS",
-      "metric": "3 分"
+      "name": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+      "url": "https://shahidhussain.com/projects/platen-reader/",
+      "discussion": "https://news.ycombinator.com/item?id=50729254",
+      "comments": 35,
+      "desc": "shahidhussain",
+      "metric": "51 分"
     },
     {
       "name": "Show HN: Low-Poly Version of Helsinki",
@@ -111,7 +191,23 @@
       "discussion": "https://news.ycombinator.com/item?id=50792969",
       "comments": 49,
       "desc": "wyozi",
-      "metric": "152 分"
+      "metric": "154 分"
+    },
+    {
+      "name": "Show HN: A daily trivia game where rarer right answers score higher",
+      "url": "https://rarestdaily.com/",
+      "discussion": "https://news.ycombinator.com/item?id=50832583",
+      "comments": 3,
+      "desc": "ludydev",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: OWASP DecodeBox – A Workbench for Decoding and Security Analysis",
+      "url": "https://decodebox.owasp.org/",
+      "discussion": "https://news.ycombinator.com/item?id=50836046",
+      "comments": 1,
+      "desc": "m4sh_wacker",
+      "metric": "3 分"
     },
     {
       "name": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
@@ -119,127 +215,31 @@
       "discussion": "https://news.ycombinator.com/item?id=50774390",
       "comments": 16,
       "desc": "lemonmint",
-      "metric": "73 分"
-    },
-    {
-      "name": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
-      "url": "https://postbirdapp.com/",
-      "discussion": "https://news.ycombinator.com/item?id=50803342",
-      "comments": 20,
-      "desc": "pavelevst",
-      "metric": "80 分"
-    },
-    {
-      "name": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-      "url": "https://getfrostbyte.dev/?via=hn",
-      "discussion": "https://news.ycombinator.com/item?id=50802246",
-      "comments": 36,
-      "desc": "Skyfall106",
-      "metric": "55 分"
-    },
-    {
-      "name": "Show HN: Shiv Proxy-Zero latency rust file, token bloat X-ray and SHA-256 Hash",
-      "url": "https://github.com/Muthu324/shiv-cli",
-      "discussion": "https://news.ycombinator.com/item?id=50818149",
-      "comments": 1,
-      "desc": "Muthu324",
-      "metric": "3 分"
+      "metric": "76 分"
     },
     {
       "name": "Show HN: German Enigma Machine Walkthrough",
       "url": "https://raemond.com/enigma/",
       "discussion": "https://news.ycombinator.com/item?id=50788058",
-      "comments": 19,
+      "comments": 20,
       "desc": "stingrae",
-      "metric": "173 分"
+      "metric": "175 分"
     },
     {
-      "name": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
-      "url": "https://github.com/gitkb/meta",
-      "discussion": "https://news.ycombinator.com/item?id=50746858",
-      "comments": 12,
-      "desc": "mateodelnorte",
-      "metric": "34 分"
+      "name": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+      "url": "https://postbirdapp.com/",
+      "discussion": "https://news.ycombinator.com/item?id=50803342",
+      "comments": 22,
+      "desc": "pavelevst",
+      "metric": "82 分"
     },
     {
-      "name": "Show HN: Open-source macOS app that blocks unknown programs from your SSH keys",
-      "url": "https://yikes.sh",
-      "discussion": "https://news.ycombinator.com/item?id=50812062",
-      "comments": 1,
-      "desc": "signalbright",
-      "metric": "9 分"
-    },
-    {
-      "name": "Show HN: HimitsuShell – Shell Script to Obfuscated Binary",
-      "url": "https://himitsushell.com/",
-      "discussion": "https://news.ycombinator.com/item?id=50816552",
-      "comments": 3,
-      "desc": "mushstory",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: Leveraging the S&P 500",
-      "url": "https://niklasbuschmann.github.io/leverage/",
-      "discussion": "https://news.ycombinator.com/item?id=50816078",
-      "comments": 1,
-      "desc": "niklasbuschmann",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
-      "url": "https://scene.p10node.org/en",
-      "discussion": "https://news.ycombinator.com/item?id=50734761",
-      "comments": 33,
-      "desc": "pierreneter",
-      "metric": "187 分"
-    },
-    {
-      "name": "Show HN: Let Codex or Claude Code help protect your Mac",
-      "url": "https://github.com/jin-su-choi/activity-observer",
-      "discussion": "https://news.ycombinator.com/item?id=50809643",
-      "comments": 4,
-      "desc": "chaechoi",
-      "metric": "7 分"
-    },
-    {
-      "name": "Show HN: MiroTalk LK – Self-hosted video meetings built on LiveKit",
-      "url": "https://github.com/miroslavpejic85/mirotalk-lk",
-      "discussion": "https://news.ycombinator.com/item?id=50814852",
-      "comments": 0,
-      "desc": "mirotalk",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: A mashup between array-oriented lang and Korean Hangul",
-      "url": "https://garo-lang.interjectedfuture.com/",
-      "discussion": "https://news.ycombinator.com/item?id=50809004",
-      "comments": 2,
-      "desc": "iamwil",
-      "metric": "6 分"
-    },
-    {
-      "name": "Show HN: Towards Symbolic Knowledge Representation and Reasoning with LLMs",
-      "url": "https://github.com/SergiuDeveloper/OpenAristotle",
-      "discussion": "https://news.ycombinator.com/item?id=50814396",
-      "comments": 0,
-      "desc": "Kazalu",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: PiChamber, one Pi coding agent session on desktop, browser and phone",
-      "url": "https://github.com/RyderAsKing/PiChamber",
-      "discussion": "https://news.ycombinator.com/item?id=50814377",
-      "comments": 0,
-      "desc": "RyderAsKing",
-      "metric": "4 分"
-    },
-    {
-      "name": "Show HN: Rip Van Wallet – Tracking long slumbering btc wallets that have awaken",
-      "url": "https://ripvanwallet.darsanix.com",
-      "discussion": "https://news.ycombinator.com/item?id=50814249",
-      "comments": 0,
-      "desc": "geeky4qwerty",
-      "metric": "3 分"
+      "name": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "discussion": "https://news.ycombinator.com/item?id=50802246",
+      "comments": 39,
+      "desc": "Skyfall106",
+      "metric": "56 分"
     }
   ]
 }
