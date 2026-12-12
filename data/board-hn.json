@@ -1,245 +1,245 @@
 {
-  "generated_at": "2026-12-11T16:06:24.378200+00:00",
+  "generated_at": "2026-12-12T15:23:14.919848+00:00",
   "items": [
     {
-      "name": "Stop the STOP CSAM Act",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "discussion": "https://news.ycombinator.com/item?id=50854703",
-      "comments": 1,
-      "desc": "matthewdgreen",
+      "name": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "discussion": "https://news.ycombinator.com/item?id=50864336",
+      "comments": 91,
+      "desc": "DeepLogin",
+      "metric": "172 分"
+    },
+    {
+      "name": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "discussion": "https://news.ycombinator.com/item?id=50863065",
+      "comments": 119,
+      "desc": "LatentFox",
+      "metric": "405 分"
+    },
+    {
+      "name": "What the Old Internet Was and Why It Was Better",
+      "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+      "discussion": "https://news.ycombinator.com/item?id=50864711",
+      "comments": 55,
+      "desc": "rapnie",
+      "metric": "68 分"
+    },
+    {
+      "name": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "discussion": "https://news.ycombinator.com/item?id=50857431",
+      "comments": 877,
+      "desc": "sfkgtbor",
+      "metric": "1591 分"
+    },
+    {
+      "name": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+      "discussion": "https://news.ycombinator.com/item?id=50853798",
+      "comments": 5,
+      "desc": "JKCalhoun",
+      "metric": "43 分"
+    },
+    {
+      "name": "Show HN: Building a Peer to Peer \"Internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "discussion": "https://news.ycombinator.com/item?id=50864434",
+      "comments": 40,
+      "desc": "plainprince",
+      "metric": "72 分"
+    },
+    {
+      "name": "Which UK city leaves you with the most money after rent?",
+      "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+      "discussion": "https://news.ycombinator.com/item?id=50865159",
+      "comments": 26,
+      "desc": "ieie3366",
+      "metric": "27 分"
+    },
+    {
+      "name": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "discussion": "https://news.ycombinator.com/item?id=50862859",
+      "comments": 74,
+      "desc": "neil_macintyre",
+      "metric": "209 分"
+    },
+    {
+      "name": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "discussion": "https://news.ycombinator.com/item?id=50861500",
+      "comments": 96,
+      "desc": "jdjxicndkso",
+      "metric": "417 分"
+    },
+    {
+      "name": "Theorems That Scale",
+      "url": "https://theorem.dev/blog/theorems-that-scale/",
+      "discussion": "https://news.ycombinator.com/item?id=50829712",
+      "comments": 4,
+      "desc": "eatitraw",
       "metric": "32 分"
     },
     {
-      "name": "OpenFace – a permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "discussion": "https://news.ycombinator.com/item?id=50850418",
-      "comments": 78,
+      "name": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "url": "https://github.com/dadanobel/ptolemy",
+      "discussion": "https://news.ycombinator.com/item?id=50866006",
+      "comments": 0,
+      "desc": "ranger_danger",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+      "url": "https://github.com/Azzurriii/egron",
+      "discussion": "https://news.ycombinator.com/item?id=50865651",
+      "comments": 5,
+      "desc": "azzurriii",
+      "metric": "10 分"
+    },
+    {
+      "name": "Show HN: I built a retro game console for my kids",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "discussion": "https://news.ycombinator.com/item?id=50838363",
+      "comments": 80,
+      "desc": "simedw",
+      "metric": "323 分"
+    },
+    {
+      "name": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "discussion": "https://news.ycombinator.com/item?id=50860580",
+      "comments": 89,
+      "desc": "rowbin",
+      "metric": "353 分"
+    },
+    {
+      "name": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "discussion": "https://news.ycombinator.com/item?id=50859578",
+      "comments": 224,
+      "desc": "tilt",
+      "metric": "493 分"
+    },
+    {
+      "name": "What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "discussion": "https://news.ycombinator.com/item?id=50865757",
+      "comments": 6,
+      "desc": "Rocka24",
+      "metric": "12 分"
+    },
+    {
+      "name": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "discussion": "https://news.ycombinator.com/item?id=50859662",
+      "comments": 111,
       "desc": "RachelF",
-      "metric": "322 分"
+      "metric": "403 分"
     },
     {
-      "name": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "discussion": "https://news.ycombinator.com/item?id=50848787",
-      "comments": 147,
-      "desc": "lxe",
-      "metric": "845 分"
-    },
-    {
-      "name": "DeepSeek weighs $250B IPO, filing by February",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "discussion": "https://news.ycombinator.com/item?id=50836838",
-      "comments": 379,
-      "desc": "ftchd",
-      "metric": "307 分"
-    },
-    {
-      "name": "Radius",
-      "url": "https://earendil.com/posts/radius/",
-      "discussion": "https://news.ycombinator.com/item?id=50853931",
-      "comments": 57,
-      "desc": "soheilpro",
-      "metric": "82 分"
-    },
-    {
-      "name": "Whoops We All Relied on Microsoft and Got Burned Again",
-      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-      "discussion": "https://news.ycombinator.com/item?id=50851912",
-      "comments": 126,
-      "desc": "notfried",
-      "metric": "305 分"
-    },
-    {
-      "name": "Compromising Global Passport, Visa and Immigration Systems",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "discussion": "https://news.ycombinator.com/item?id=50850084",
-      "comments": 93,
-      "desc": "matteason",
-      "metric": "288 分"
-    },
-    {
-      "name": "I'm Back to Daily-Driving a BlackBerry Kind Of",
-      "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
-      "discussion": "https://news.ycombinator.com/item?id=50799027",
-      "comments": 30,
-      "desc": "evakhoury",
-      "metric": "78 分"
-    },
-    {
-      "name": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "discussion": "https://news.ycombinator.com/item?id=50847550",
-      "comments": 221,
-      "desc": "hackthemack",
-      "metric": "409 分"
-    },
-    {
-      "name": "IPLisp: A Lisp 1.5 written in IPL-V",
-      "url": "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp",
-      "discussion": "https://news.ycombinator.com/item?id=50841857",
-      "comments": 5,
-      "desc": "abrax3141",
-      "metric": "18 分"
-    },
-    {
-      "name": "HashiCorp hasn't updated about the breach since 44 hours",
-      "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
-      "discussion": "https://news.ycombinator.com/item?id=50852885",
-      "comments": 31,
-      "desc": "frostbyte64",
-      "metric": "105 分"
-    },
-    {
-      "name": "Evangelion UI",
-      "url": "https://www.ff.bio/ui/evangelion",
-      "discussion": "https://news.ycombinator.com/item?id=50842081",
-      "comments": 165,
-      "desc": "frownyface",
-      "metric": "954 分"
-    },
-    {
-      "name": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "discussion": "https://news.ycombinator.com/item?id=50852005",
-      "comments": 532,
-      "desc": "theorchid",
-      "metric": "1223 分"
-    },
-    {
-      "name": "GitLab pushes a prompt injection to every instance",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "discussion": "https://news.ycombinator.com/item?id=50843712",
-      "comments": 389,
-      "desc": "gwehrli",
-      "metric": "723 分"
-    },
-    {
-      "name": "Snail Box",
-      "url": "https://aegir.org/words/snail-box",
-      "discussion": "https://news.ycombinator.com/item?id=50828233",
-      "comments": 5,
-      "desc": "NaOH",
+      "name": "The Swamp of Brilliant Ideas",
+      "url": "https://ssg.dev/the-swamp-of-brilliant-ideas/",
+      "discussion": "https://news.ycombinator.com/item?id=50838312",
+      "comments": 7,
+      "desc": "surprisetalk",
       "metric": "37 分"
     },
     {
-      "name": "The First Tandy Business Computer",
-      "url": "https://tandy10.com/",
-      "discussion": "https://news.ycombinator.com/item?id=50838492",
-      "comments": 8,
-      "desc": "pskisf",
-      "metric": "23 分"
+      "name": "A brief story about file formats and shipping containers",
+      "url": "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers",
+      "discussion": "https://news.ycombinator.com/item?id=50811287",
+      "comments": 2,
+      "desc": "amacneil",
+      "metric": "37 分"
     },
     {
-      "name": "Ask HN: Technical Books for Learning AI?",
+      "name": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "discussion": "https://news.ycombinator.com/item?id=50864368",
+      "comments": 11,
+      "desc": "versionninja",
+      "metric": "42 分"
+    },
+    {
+      "name": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+      "discussion": "https://news.ycombinator.com/item?id=50825488",
+      "comments": 165,
+      "desc": "louwrentius",
+      "metric": "177 分"
+    },
+    {
+      "name": "Topology and Homotopy Groups of Spheres",
+      "url": "https://tobilehman.com/math/homotopy/",
+      "discussion": "https://news.ycombinator.com/item?id=50829295",
+      "comments": 1,
+      "desc": "mathgenius",
+      "metric": "6 分"
+    },
+    {
+      "name": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "discussion": "https://news.ycombinator.com/item?id=50857365",
+      "comments": 77,
+      "desc": "sourdecor",
+      "metric": "417 分"
+    },
+    {
+      "name": "Majority of proposed data centres in Texas do not have customers",
+      "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+      "discussion": "https://news.ycombinator.com/item?id=50864702",
+      "comments": 25,
+      "desc": "thm",
+      "metric": "63 分"
+    },
+    {
+      "name": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+      "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
+      "discussion": "https://news.ycombinator.com/item?id=50854813",
+      "comments": 1,
+      "desc": "zdw",
+      "metric": "12 分"
+    },
+    {
+      "name": "What's new in TensorFlow 2.22",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "discussion": "https://news.ycombinator.com/item?id=50860741",
+      "comments": 40,
+      "desc": "bear_with_me",
+      "metric": "157 分"
+    },
+    {
+      "name": "Ask HN: Technical books for learning AI?",
       "url": "https://news.ycombinator.com/item?id=50854831",
       "discussion": "https://news.ycombinator.com/item?id=50854831",
-      "comments": 5,
+      "comments": 122,
       "desc": "Hack3r1729",
-      "metric": "8 分"
+      "metric": "282 分"
     },
     {
-      "name": "Don McLean has died",
-      "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
-      "discussion": "https://news.ycombinator.com/item?id=50850750",
-      "comments": 98,
-      "desc": "Bluestein",
-      "metric": "198 分"
-    },
-    {
-      "name": "QuePaxa: Escaping the Tyranny of Timeouts in Consensus",
-      "url": "https://dl.acm.org/doi/10.1145/3600006.3613150",
-      "discussion": "https://news.ycombinator.com/item?id=50784322",
-      "comments": 3,
-      "desc": "mooreds",
-      "metric": "29 分"
-    },
-    {
-      "name": "Bring back netbooks please",
-      "url": "https://jetgirl.art/bring-back-netbooks-please/",
-      "discussion": "https://news.ycombinator.com/item?id=50844197",
-      "comments": 497,
-      "desc": "speckx",
-      "metric": "532 分"
+      "name": "My bike was stolen. I tracked it down and got it back",
+      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+      "discussion": "https://news.ycombinator.com/item?id=50788801",
+      "comments": 314,
+      "desc": "duggan",
+      "metric": "267 分"
     },
     {
       "name": "A Statement from Cryptography Researchers",
       "url": "https://cryptography-letter.ai",
       "discussion": "https://news.ycombinator.com/item?id=50852427",
-      "comments": 3,
+      "comments": 148,
       "desc": "johnwards",
-      "metric": "28 分"
+      "metric": "487 分"
     },
     {
-      "name": "Show HN: Danish public transport isochrones computed in the browser",
-      "url": "https://www.isochrone.dk/",
-      "discussion": "https://news.ycombinator.com/item?id=50839235",
-      "comments": 4,
-      "desc": "aubryio",
-      "metric": "20 分"
-    },
-    {
-      "name": "Attention really is all you need",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "discussion": "https://news.ycombinator.com/item?id=50843521",
-      "comments": 242,
-      "desc": "nick007",
-      "metric": "727 分"
-    },
-    {
-      "name": "Pretraining data can play a large role in misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "discussion": "https://news.ycombinator.com/item?id=50847451",
-      "comments": 168,
-      "desc": "mlmonkey",
-      "metric": "221 分"
-    },
-    {
-      "name": "Behind the Curtain: Unsafe AI Houses",
-      "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
-      "discussion": "https://news.ycombinator.com/item?id=50842713",
-      "comments": 17,
-      "desc": "biggerspoon",
-      "metric": "23 分"
-    },
-    {
-      "name": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
-      "url": "https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec",
-      "discussion": "https://news.ycombinator.com/item?id=50821328",
-      "comments": 32,
-      "desc": "nextputall",
-      "metric": "90 分"
-    },
-    {
-      "name": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "discussion": "https://news.ycombinator.com/item?id=50841026",
-      "comments": 287,
-      "desc": "acossta",
-      "metric": "561 分"
-    },
-    {
-      "name": "Tensordyne is making AI more efficient using logarithms",
-      "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-      "discussion": "https://news.ycombinator.com/item?id=50819034",
-      "comments": 5,
-      "desc": "JumpCrisscross",
-      "metric": "42 分"
-    },
-    {
-      "name": "Turning gestures into words: Tanzanian youths bridge communication gaps",
-      "url": "https://english.news.cn/africa/20261209/ec8e77ebf7894fa798814eec2fb50335/c.html",
-      "discussion": "https://news.ycombinator.com/item?id=50820306",
-      "comments": 0,
-      "desc": "bryanrasmussen",
-      "metric": "4 分"
-    },
-    {
-      "name": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-      "discussion": "https://news.ycombinator.com/item?id=50846306",
-      "comments": 91,
-      "desc": "piotrgrabowski",
-      "metric": "232 分"
+      "name": "A kind thing more people should do",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "discussion": "https://news.ycombinator.com/item?id=50859459",
+      "comments": 65,
+      "desc": "lioeters",
+      "metric": "230 分"
     }
   ]
 }
