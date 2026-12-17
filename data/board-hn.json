@@ -1,245 +1,245 @@
 {
-  "generated_at": "2026-12-16T12:06:17.731561+00:00",
+  "generated_at": "2026-12-17T06:54:02.872067+00:00",
   "items": [
     {
-      "name": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "discussion": "https://news.ycombinator.com/item?id=50917761",
-      "comments": 82,
-      "desc": "mbekhit",
-      "metric": "145 分"
+      "name": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "discussion": "https://news.ycombinator.com/item?id=50927980",
+      "comments": 449,
+      "desc": "slopinthebag",
+      "metric": "1138 分"
     },
     {
-      "name": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "url": "https://cloud-lab-lovis.vercel.app",
-      "discussion": "https://news.ycombinator.com/item?id=50917360",
-      "comments": 10,
-      "desc": "Ericuka",
-      "metric": "75 分"
+      "name": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "discussion": "https://news.ycombinator.com/item?id=50924202",
+      "comments": 691,
+      "desc": "jarboot",
+      "metric": "2837 分"
     },
     {
-      "name": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "discussion": "https://news.ycombinator.com/item?id=50912948",
-      "comments": 204,
-      "desc": "zdw",
-      "metric": "759 分"
+      "name": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "discussion": "https://news.ycombinator.com/item?id=50930674",
+      "comments": 133,
+      "desc": "sega_sai",
+      "metric": "181 分"
     },
     {
-      "name": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "discussion": "https://news.ycombinator.com/item?id=50906571",
-      "comments": 1128,
-      "desc": "edent",
-      "metric": "2271 分"
+      "name": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "discussion": "https://news.ycombinator.com/item?id=50925154",
+      "comments": 274,
+      "desc": "todsacerdoti",
+      "metric": "987 分"
     },
     {
-      "name": "Pwned Rewind: Your Data Breach History in Review",
-      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-      "discussion": "https://news.ycombinator.com/item?id=50917420",
+      "name": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "discussion": "https://news.ycombinator.com/item?id=50928210",
+      "comments": 109,
+      "desc": "MarcScott",
+      "metric": "303 分"
+    },
+    {
+      "name": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "discussion": "https://news.ycombinator.com/item?id=50926931",
+      "comments": 43,
+      "desc": "sdko",
+      "metric": "311 分"
+    },
+    {
+      "name": "FreeBSD 15.2 Release",
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "discussion": "https://news.ycombinator.com/item?id=50900902",
       "comments": 3,
-      "desc": "meysamazad",
-      "metric": "20 分"
+      "desc": "kev009",
+      "metric": "32 分"
     },
     {
-      "name": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
-      "url": "https://www.ycombinator.com/companies/truevault",
-      "discussion": "https://news.ycombinator.com/item?id=50918333",
-      "comments": 0,
-      "desc": "jason_wang",
-      "metric": "1 分"
+      "name": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "discussion": "https://news.ycombinator.com/item?id=50928992",
+      "comments": 21,
+      "desc": "wondersky",
+      "metric": "130 分"
     },
     {
-      "name": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "discussion": "https://news.ycombinator.com/item?id=50914441",
-      "comments": 182,
-      "desc": "notfried",
-      "metric": "262 分"
+      "name": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "discussion": "https://news.ycombinator.com/item?id=50924548",
+      "comments": 119,
+      "desc": "MrFinch",
+      "metric": "410 分"
     },
     {
-      "name": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "discussion": "https://news.ycombinator.com/item?id=50909348",
-      "comments": 323,
-      "desc": "aghuang",
-      "metric": "923 分"
+      "name": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "discussion": "https://news.ycombinator.com/item?id=50927560",
+      "comments": 51,
+      "desc": "pmandelstein",
+      "metric": "244 分"
     },
     {
-      "name": "Myths of Maths: The Golden Ratio",
-      "url": "https://plus.maths.org/myths-maths-golden-ratio",
-      "discussion": "https://news.ycombinator.com/item?id=50873515",
-      "comments": 15,
-      "desc": "vismit2000",
-      "metric": "53 分"
+      "name": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/archive/2026.php",
+      "discussion": "https://news.ycombinator.com/item?id=50925121",
+      "comments": 126,
+      "desc": "xd",
+      "metric": "212 分"
     },
     {
-      "name": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "discussion": "https://news.ycombinator.com/item?id=50911482",
-      "comments": 138,
-      "desc": "ravenical",
-      "metric": "457 分"
+      "name": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "discussion": "https://news.ycombinator.com/item?id=50925298",
+      "comments": 111,
+      "desc": "acossta",
+      "metric": "284 分"
     },
     {
-      "name": "North Korea behind 83% of global crypto theft in 2026, report says",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-      "discussion": "https://news.ycombinator.com/item?id=50916849",
-      "comments": 45,
-      "desc": "nephihaha",
-      "metric": "93 分"
+      "name": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "discussion": "https://news.ycombinator.com/item?id=50923985",
+      "comments": 85,
+      "desc": "wondersky",
+      "metric": "328 分"
     },
     {
-      "name": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "discussion": "https://news.ycombinator.com/item?id=50910525",
-      "comments": 107,
-      "desc": "sklargh",
-      "metric": "375 分"
-    },
-    {
-      "name": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-      "discussion": "https://news.ycombinator.com/item?id=50914594",
-      "comments": 42,
-      "desc": "vedanshbhartia",
-      "metric": "131 分"
-    },
-    {
-      "name": "I figured out how to handle cell phones in my classroom",
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "discussion": "https://news.ycombinator.com/item?id=50915069",
-      "comments": 318,
-      "desc": "SLHamlet",
-      "metric": "394 分"
-    },
-    {
-      "name": "Want to avoid mosquito bites? Skip the beer and sleep alone",
-      "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-      "discussion": "https://news.ycombinator.com/item?id=50860679",
-      "comments": 7,
-      "desc": "jnord",
-      "metric": "14 分"
-    },
-    {
-      "name": "New Number Theory Results",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
-      "discussion": "https://news.ycombinator.com/item?id=50880194",
-      "comments": 17,
-      "desc": "mathgenius",
-      "metric": "55 分"
-    },
-    {
-      "name": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "discussion": "https://news.ycombinator.com/item?id=50912733",
-      "comments": 90,
-      "desc": "brandonb",
-      "metric": "137 分"
-    },
-    {
-      "name": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
-      "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
-      "discussion": "https://news.ycombinator.com/item?id=50869955",
-      "comments": 17,
-      "desc": "canucker2016",
-      "metric": "83 分"
-    },
-    {
-      "name": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "discussion": "https://news.ycombinator.com/item?id=50913048",
-      "comments": 298,
-      "desc": "blueSky1989",
-      "metric": "874 分"
-    },
-    {
-      "name": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "discussion": "https://news.ycombinator.com/item?id=50913660",
-      "comments": 75,
-      "desc": "fzliu",
-      "metric": "145 分"
-    },
-    {
-      "name": "A one-instruction set computer (OISC)",
-      "url": "https://en.wikipedia.org/wiki/One-instruction_set_computer",
-      "discussion": "https://news.ycombinator.com/item?id=50868316",
-      "comments": 2,
-      "desc": "andrewstuart",
-      "metric": "33 分"
-    },
-    {
-      "name": "The 'magical' Shell history: Atuin",
-      "url": "https://swissmakers.ch/en/shell-history-atuin/",
-      "discussion": "https://news.ycombinator.com/item?id=50900295",
-      "comments": 39,
-      "desc": "ankitg12",
-      "metric": "66 分"
-    },
-    {
-      "name": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-      "url": "https://sparkyniner.github.io/undertone/",
-      "discussion": "https://news.ycombinator.com/item?id=50914988",
-      "comments": 15,
-      "desc": "1sairajbalaji",
-      "metric": "70 分"
-    },
-    {
-      "name": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "discussion": "https://news.ycombinator.com/item?id=50905666",
-      "comments": 164,
-      "desc": "technics256",
+      "name": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "discussion": "https://news.ycombinator.com/item?id=50921804",
+      "comments": 196,
+      "desc": "eigenBasis",
       "metric": "453 分"
     },
     {
-      "name": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-      "discussion": "https://news.ycombinator.com/item?id=50916885",
-      "comments": 13,
-      "desc": "chvid",
-      "metric": "50 分"
+      "name": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "discussion": "https://news.ycombinator.com/item?id=50920167",
+      "comments": 216,
+      "desc": "frizlab",
+      "metric": "461 分"
     },
     {
-      "name": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
-      "url": "https://github.com/yazinsai/localgpt",
-      "discussion": "https://news.ycombinator.com/item?id=50914919",
-      "comments": 7,
-      "desc": "yazinsai",
-      "metric": "22 分"
+      "name": "Pixel Art for an Incompetent Artist",
+      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+      "discussion": "https://news.ycombinator.com/item?id=50890124",
+      "comments": 38,
+      "desc": "lawn",
+      "metric": "76 分"
     },
     {
-      "name": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "discussion": "https://news.ycombinator.com/item?id=50911359",
-      "comments": 314,
-      "desc": "syntheticheart",
-      "metric": "282 分"
+      "name": "A woman buried in France 23k years ago carried Siberian DNA",
+      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "discussion": "https://news.ycombinator.com/item?id=50929378",
+      "comments": 15,
+      "desc": "zeristor",
+      "metric": "59 分"
     },
     {
-      "name": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "discussion": "https://news.ycombinator.com/item?id=50906767",
-      "comments": 119,
-      "desc": "jo3_l",
-      "metric": "229 分"
+      "name": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "discussion": "https://news.ycombinator.com/item?id=50920909",
+      "comments": 121,
+      "desc": "alfanick",
+      "metric": "484 分"
     },
     {
-      "name": "ZRuby: A Ruby Implementation in Zig",
-      "url": "https://github.com/tenderlove/zruby",
-      "discussion": "https://news.ycombinator.com/item?id=50906148",
+      "name": "Typography of Neon Genesis Evangelion (2019)",
+      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+      "discussion": "https://news.ycombinator.com/item?id=50866380",
+      "comments": 0,
+      "desc": "Ariarule",
+      "metric": "8 分"
+    },
+    {
+      "name": "Muse Ember 1.1",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "discussion": "https://news.ycombinator.com/item?id=50925648",
+      "comments": 75,
+      "desc": "nthypes",
+      "metric": "171 分"
+    },
+    {
+      "name": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "discussion": "https://news.ycombinator.com/item?id=50921788",
+      "comments": 357,
+      "desc": "deroe",
+      "metric": "480 分"
+    },
+    {
+      "name": "Xorg-Server 26.1.0",
+      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+      "discussion": "https://news.ycombinator.com/item?id=50925118",
+      "comments": 78,
+      "desc": "marmight",
+      "metric": "162 分"
+    },
+    {
+      "name": "One of the Largest Crab Aggregations Ever Recorded [video]",
+      "url": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
+      "discussion": "https://news.ycombinator.com/item?id=50867238",
+      "comments": 14,
+      "desc": "neom",
+      "metric": "69 分"
+    },
+    {
+      "name": "What's using all my System Data on iOS?",
+      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "discussion": "https://news.ycombinator.com/item?id=50921498",
+      "comments": 60,
+      "desc": "skimberk1",
+      "metric": "175 分"
+    },
+    {
+      "name": "Reflections on Xkcd's \"Internet Friends\"",
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "discussion": "https://news.ycombinator.com/item?id=50931374",
+      "comments": 1,
+      "desc": "standingpad",
+      "metric": "9 分"
+    },
+    {
+      "name": "CU scientists discover first new land mammal from the US in 8 decades",
+      "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "discussion": "https://news.ycombinator.com/item?id=50927987",
+      "comments": 6,
+      "desc": "caminanteblanco",
+      "metric": "67 分"
+    },
+    {
+      "name": "Rilke in Spain and the Spirit World",
+      "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
+      "discussion": "https://news.ycombinator.com/item?id=50885457",
+      "comments": 1,
+      "desc": "Letterui",
+      "metric": "30 分"
+    },
+    {
+      "name": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "discussion": "https://news.ycombinator.com/item?id=50921547",
+      "comments": 312,
+      "desc": "acossta",
+      "metric": "676 分"
+    },
+    {
+      "name": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "discussion": "https://news.ycombinator.com/item?id=50924467",
+      "comments": 105,
+      "desc": "throwway262515",
+      "metric": "148 分"
+    },
+    {
+      "name": "SDR32 – A Modern RTL-SDR Alternative",
+      "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+      "discussion": "https://news.ycombinator.com/item?id=50923155",
       "comments": 44,
-      "desc": "ksec",
-      "metric": "278 分"
-    },
-    {
-      "name": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "url": "https://news.ycombinator.com/item?id=50908326",
-      "discussion": "https://news.ycombinator.com/item?id=50908326",
-      "comments": 292,
-      "desc": "ex-aws-dude",
-      "metric": "366 分"
+      "desc": "zdw",
+      "metric": "159 分"
     }
   ]
 }
