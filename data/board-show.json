@@ -1,69 +1,125 @@
 {
-  "generated_at": "2026-12-18T06:17:01.499253+00:00",
+  "generated_at": "2026-12-19T05:56:29.913471+00:00",
   "items": [
     {
-      "name": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "url": "https://github.com/FedNazar/KittenRed",
-      "discussion": "https://news.ycombinator.com/item?id=50944081",
-      "comments": 17,
-      "desc": "FedNazar",
-      "metric": "65 分"
+      "name": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "discussion": "https://news.ycombinator.com/item?id=50956530",
+      "comments": 85,
+      "desc": "V3sr",
+      "metric": "258 分"
+    },
+    {
+      "name": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+      "url": "https://www.fredrin.com",
+      "discussion": "https://news.ycombinator.com/item?id=50948678",
+      "comments": 35,
+      "desc": "jaequery",
+      "metric": "44 分"
+    },
+    {
+      "name": "Show HN: Femto – Pico CSS rewritten as vanilla CSS",
+      "url": "https://femto.style",
+      "discussion": "https://news.ycombinator.com/item?id=50953660",
+      "comments": 1,
+      "desc": "xd1936",
+      "metric": "15 分"
     },
     {
       "name": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
       "url": "https://whiteboard.build/",
       "discussion": "https://news.ycombinator.com/item?id=50941287",
-      "comments": 19,
+      "comments": 33,
       "desc": "sidharthkmenon",
-      "metric": "47 分"
+      "metric": "62 分"
+    },
+    {
+      "name": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "url": "https://github.com/FedNazar/KittenRed",
+      "discussion": "https://news.ycombinator.com/item?id=50944081",
+      "comments": 32,
+      "desc": "FedNazar",
+      "metric": "77 分"
+    },
+    {
+      "name": "Show HN: Formal Verification for TypeScript",
+      "url": "https://news.ycombinator.com/item?id=50954111",
+      "discussion": "https://news.ycombinator.com/item?id=50954111",
+      "comments": 1,
+      "desc": "aidenyb",
+      "metric": "7 分"
     },
     {
       "name": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
       "url": "https://lukstei.com/dsh-plugins/",
       "discussion": "https://news.ycombinator.com/item?id=50943885",
-      "comments": 7,
+      "comments": 15,
       "desc": "weidlingc",
-      "metric": "57 分"
+      "metric": "80 分"
+    },
+    {
+      "name": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
+      "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
+      "discussion": "https://news.ycombinator.com/item?id=50958671",
+      "comments": 0,
+      "desc": "DmytroPortianka",
+      "metric": "2 分"
     },
     {
       "name": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
       "url": "https://openii.gs/",
       "discussion": "https://news.ycombinator.com/item?id=50936289",
-      "comments": 16,
+      "comments": 19,
       "desc": "justanother",
-      "metric": "54 分"
+      "metric": "64 分"
     },
     {
-      "name": "Show HN: FusionAuth Experimental Agent Sandbox",
-      "url": "https://free-tier-control-plane-production.up.railway.app/",
-      "discussion": "https://news.ycombinator.com/item?id=50946743",
+      "name": "Show HN: Tactwell – Open-source Home Assistant that runs on your Windows PC",
+      "url": "https://github.com/benkilcoyne10-dev/tactwell",
+      "discussion": "https://news.ycombinator.com/item?id=50953475",
       "comments": 0,
-      "desc": "mooreds",
-      "metric": "4 分"
+      "desc": "benkilcoyne10",
+      "metric": "6 分"
     },
     {
-      "name": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
-      "url": "https://sqlite.org/forum/forumpost/3609795cdc8d",
-      "discussion": "https://news.ycombinator.com/item?id=50947108",
+      "name": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "discussion": "https://news.ycombinator.com/item?id=50927560",
+      "comments": 152,
+      "desc": "pmandelstein",
+      "metric": "504 分"
+    },
+    {
+      "name": "Show HN: Assert – A new way to review software",
+      "url": "https://news.ycombinator.com/item?id=50957838",
+      "discussion": "https://news.ycombinator.com/item?id=50957838",
+      "comments": 10,
+      "desc": "devinplumb",
+      "metric": "9 分"
+    },
+    {
+      "name": "Show HN: OCR Arena, the fastest way to benchmark OCR",
+      "url": "https://www.ocrarena.ai",
+      "discussion": "https://news.ycombinator.com/item?id=50955089",
+      "comments": 2,
+      "desc": "vdub",
+      "metric": "7 分"
+    },
+    {
+      "name": "Show HN: Kelvin – PCB design in Rust, opens and saves KiCad 10 files",
+      "url": "https://github.com/hridaya423/kelvin",
+      "discussion": "https://news.ycombinator.com/item?id=50954255",
       "comments": 0,
-      "desc": "sgbeal",
+      "desc": "hridyaagrawal",
+      "metric": "5 分"
+    },
+    {
+      "name": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
+      "url": "https://forkscript.com/",
+      "discussion": "https://news.ycombinator.com/item?id=50956987",
+      "comments": 0,
+      "desc": "sbking",
       "metric": "3 分"
-    },
-    {
-      "name": "Show HN: Clackinator – Mechanical keyboard sounds for Mac",
-      "url": "https://clackinator.explosion.fun/",
-      "discussion": "https://news.ycombinator.com/item?id=50946942",
-      "comments": 0,
-      "desc": "reubenroy",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: Dotplane, SQL editor with built-in data analysis",
-      "url": "https://dotplane.ai/app",
-      "discussion": "https://news.ycombinator.com/item?id=50944071",
-      "comments": 5,
-      "desc": "recp",
-      "metric": "10 分"
     },
     {
       "name": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
@@ -71,71 +127,63 @@
       "discussion": "https://news.ycombinator.com/item?id=50936869",
       "comments": 3,
       "desc": "ecballer17",
-      "metric": "29 分"
+      "metric": "31 分"
     },
     {
-      "name": "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
-      "url": "https://flaremail.app/",
-      "discussion": "https://news.ycombinator.com/item?id=50946815",
-      "comments": 1,
-      "desc": "ftchd",
-      "metric": "6 分"
-    },
-    {
-      "name": "Show HN: No compaction after 397 questions(with 6.3 Astra)",
-      "url": "https://github.com/ringlochid/polyact-cli",
-      "discussion": "https://news.ycombinator.com/item?id=50946369",
-      "comments": 1,
-      "desc": "qr_disguised_12",
+      "name": "Show HN: Single-file offline HTML tool to watermark and redact ID card scans",
+      "url": "https://github.com/Mecsocse/dni-seguro-pdf",
+      "discussion": "https://news.ycombinator.com/item?id=50956973",
+      "comments": 0,
+      "desc": "albertpuigpi",
       "metric": "2 分"
     },
     {
-      "name": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "discussion": "https://news.ycombinator.com/item?id=50927560",
-      "comments": 146,
-      "desc": "pmandelstein",
-      "metric": "487 分"
+      "name": "Show HN: Linux Client for macOS High-Performance Screen Sharing, built in Rust",
+      "url": "https://getpippin.dev",
+      "discussion": "https://news.ycombinator.com/item?id=50956808",
+      "comments": 0,
+      "desc": "jonesy827",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Inscribe – A native macOS app for writing ISOs to USB drives",
+      "url": "https://dbishai.github.io/Inscribe/",
+      "discussion": "https://news.ycombinator.com/item?id=50956678",
+      "comments": 0,
+      "desc": "dbishai",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: WiseTom, a personal tutor that helps you learn and remember anything",
+      "url": "https://wisetom.com/practice/",
+      "discussion": "https://news.ycombinator.com/item?id=50948957",
+      "comments": 6,
+      "desc": "learningcadence",
+      "metric": "13 分"
+    },
+    {
+      "name": "Show HN: QuEdit – A fast, minimal code editor for Linux. Written in Go",
+      "url": "https://github.com/quedit/quedit",
+      "discussion": "https://news.ycombinator.com/item?id=50955826",
+      "comments": 0,
+      "desc": "stagas",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: Dotplane, SQL editor with built-in data analysis",
+      "url": "https://dotplane.ai/app",
+      "discussion": "https://news.ycombinator.com/item?id=50944071",
+      "comments": 12,
+      "desc": "recp",
+      "metric": "14 分"
     },
     {
       "name": "Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV",
       "url": "https://github.com/master4824/gta4-reversed",
       "discussion": "https://news.ycombinator.com/item?id=50939675",
-      "comments": 2,
+      "comments": 8,
       "desc": "master48",
-      "metric": "13 分"
-    },
-    {
-      "name": "Show HN: Duckparq – Datadog at home using single binary and DuckDB and obj store",
-      "url": "https://duckparq.com/",
-      "discussion": "https://news.ycombinator.com/item?id=50945873",
-      "comments": 0,
-      "desc": "championswimmer",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: A relief map you can pour water on",
-      "url": "https://tactile.earth/cloudburst/",
-      "discussion": "https://news.ycombinator.com/item?id=50924255",
-      "comments": 14,
-      "desc": "andyszy",
-      "metric": "95 分"
-    },
-    {
-      "name": "Show HN: A better open-source alternative of Readwise",
-      "url": "https://heycurio.app",
-      "discussion": "https://news.ycombinator.com/item?id=50944265",
-      "comments": 0,
-      "desc": "SouravInsights",
-      "metric": "4 分"
-    },
-    {
-      "name": "Show HN: OrnitoRank – Deterministic GEO/SEO CI gate and 10,344-domain study",
-      "url": "https://github.com/emirflux/ornitorank",
-      "discussion": "https://news.ycombinator.com/item?id=50944101",
-      "comments": 0,
-      "desc": "emirhanarslan",
-      "metric": "2 分"
+      "metric": "18 分"
     },
     {
       "name": "Show HN: Dedalus Machines – Putting the E back in EC2",
@@ -143,15 +191,47 @@
       "discussion": "https://news.ycombinator.com/item?id=50905886",
       "comments": 62,
       "desc": "windsor",
-      "metric": "129 分"
+      "metric": "130 分"
     },
     {
       "name": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
       "url": "https://github.com/cleett/amda",
       "discussion": "https://news.ycombinator.com/item?id=50906026",
-      "comments": 59,
+      "comments": 60,
       "desc": "cleett",
-      "metric": "200 分"
+      "metric": "202 分"
+    },
+    {
+      "name": "Show HN: AeroSearch – Delete half the vector dims, beat Meta FAISS (1M in 61MB)",
+      "url": "https://github.com/ishaanrathodd/aerosearch",
+      "discussion": "https://news.ycombinator.com/item?id=50954736",
+      "comments": 0,
+      "desc": "ishaanrathodd",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: A relief map you can pour water on",
+      "url": "https://tactile.earth/cloudburst/",
+      "discussion": "https://news.ycombinator.com/item?id=50924255",
+      "comments": 17,
+      "desc": "andyszy",
+      "metric": "97 分"
+    },
+    {
+      "name": "Show HN: Quill – drafts the recap, SOW and deck from your client calls",
+      "url": "https://www.quillai.app/",
+      "discussion": "https://news.ycombinator.com/item?id=50954099",
+      "comments": 0,
+      "desc": "skapasi",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
+      "url": "https://sapphire-lang.org/playground/",
+      "discussion": "https://news.ycombinator.com/item?id=50953720",
+      "comments": 1,
+      "desc": "zziccardi",
+      "metric": "5 分"
     },
     {
       "name": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
@@ -159,87 +239,7 @@
       "discussion": "https://news.ycombinator.com/item?id=50914988",
       "comments": 34,
       "desc": "1sairajbalaji",
-      "metric": "123 分"
-    },
-    {
-      "name": "Show HN: Humanoit – Open-source 3D character editor in the browser",
-      "url": "https://github.com/azakhary/humanoit",
-      "discussion": "https://news.ycombinator.com/item?id=50942393",
-      "comments": 0,
-      "desc": "avetiszakharyan",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: Turf – a new OpenTofu-based engine, MCP-native",
-      "url": "https://turf.build/get-started/",
-      "discussion": "https://news.ycombinator.com/item?id=50942296",
-      "comments": 0,
-      "desc": "eronwright",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: Turn your photo into a Lego Minifig parts list you can order",
-      "url": "https://t0mg.github.io/selfig/",
-      "discussion": "https://news.ycombinator.com/item?id=50938160",
-      "comments": 1,
-      "desc": "t0mg",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: We ported our full desktop email client to terminal, because why not?",
-      "url": "https://mattermail.app/terminal",
-      "discussion": "https://news.ycombinator.com/item?id=50941198",
-      "comments": 4,
-      "desc": "leonaves",
-      "metric": "10 分"
-    },
-    {
-      "name": "Show HN: Grad – open-source post-training stack for developers",
-      "url": "https://github.com/gradiated/grad",
-      "discussion": "https://news.ycombinator.com/item?id=50893397",
-      "comments": 28,
-      "desc": "james_impliu",
-      "metric": "231 分"
-    },
-    {
-      "name": "Show HN: Colour Picker for Mac",
-      "url": "https://apps.apple.com/us/app/desktop-colour-picker/id6815316384?mt=12",
-      "discussion": "https://news.ycombinator.com/item?id=50936120",
-      "comments": 2,
-      "desc": "brightertools",
-      "metric": "5 分"
-    },
-    {
-      "name": "Show HN: Free client-side SPF, DMARC, MX, and BIMI deliverability scanner",
-      "url": "https://stacksolutions.dev/deliverability-test",
-      "discussion": "https://news.ycombinator.com/item?id=50940602",
-      "comments": 0,
-      "desc": "StackShortlist",
-      "metric": "4 分"
-    },
-    {
-      "name": "Show HN: Political personality test to show you news in and out of your bubble",
-      "url": "https://pressaudit.org/free-political-personality-test",
-      "discussion": "https://news.ycombinator.com/item?id=50940413",
-      "comments": 0,
-      "desc": "SLHamlet",
-      "metric": "4 分"
-    },
-    {
-      "name": "Show HN: Nutriterm – An offline, open-source nutrition TUI for the terminal",
-      "url": "https://github.com/Nutriterm/nutriterm",
-      "discussion": "https://news.ycombinator.com/item?id=50940307",
-      "comments": 0,
-      "desc": "JeppyG",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: VDWT: a block-free wavelet video codec that is designed for hw accel",
-      "url": "https://github.com/niko3x/vdwt",
-      "discussion": "https://news.ycombinator.com/item?id=50939828",
-      "comments": 0,
-      "desc": "niko3x",
-      "metric": "3 分"
+      "metric": "125 分"
     }
   ]
 }
