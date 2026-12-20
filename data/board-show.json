@@ -1,37 +1,189 @@
 {
-  "generated_at": "2026-12-19T05:56:29.913471+00:00",
+  "generated_at": "2026-12-20T05:55:26.160949+00:00",
   "items": [
+    {
+      "name": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://github.com/gianklug/esp-dect",
+      "discussion": "https://news.ycombinator.com/item?id=50972864",
+      "comments": 2,
+      "desc": "coderion",
+      "metric": "37 分"
+    },
+    {
+      "name": "Show HN: Color Matching Game – How accurately can you mix colors by eye?",
+      "url": "https://colormatchinggame.app/",
+      "discussion": "https://news.ycombinator.com/item?id=50972852",
+      "comments": 2,
+      "desc": "zhifenzhu",
+      "metric": "5 分"
+    },
+    {
+      "name": "Show HN: Harness that makes multi-agent collaboration the default",
+      "url": "https://github.com/ringlochid/polyact-cli",
+      "discussion": "https://news.ycombinator.com/item?id=50973206",
+      "comments": 1,
+      "desc": "qr_disguised",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: AI Singularity Dashboard – A two-track CES bottleneck index",
+      "url": "https://dyz.io/en/singularity/",
+      "discussion": "https://news.ycombinator.com/item?id=50973128",
+      "comments": 0,
+      "desc": "dyzdyz010",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: Infinite Christmas Tree Zoom",
+      "url": "https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ",
+      "discussion": "https://news.ycombinator.com/item?id=50970661",
+      "comments": 8,
+      "desc": "antoineMoPa",
+      "metric": "14 分"
+    },
     {
       "name": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "url": "https://github.com/V3sr/chonk.cpp",
       "discussion": "https://news.ycombinator.com/item?id=50956530",
-      "comments": 85,
+      "comments": 116,
       "desc": "V3sr",
-      "metric": "258 分"
+      "metric": "413 分"
     },
     {
-      "name": "Show HN: Fredrin.com – The Multiplayer Software Factory",
-      "url": "https://www.fredrin.com",
-      "discussion": "https://news.ycombinator.com/item?id=50948678",
-      "comments": 35,
-      "desc": "jaequery",
-      "metric": "44 分"
+      "name": "Show HN: N8n-xray – semantic diffs, linting, and offline replay for n8n",
+      "url": "https://github.com/zzgtylor/n8n-xray",
+      "discussion": "https://news.ycombinator.com/item?id=50972550",
+      "comments": 0,
+      "desc": "zzgtylor",
+      "metric": "4 分"
     },
     {
-      "name": "Show HN: Femto – Pico CSS rewritten as vanilla CSS",
-      "url": "https://femto.style",
-      "discussion": "https://news.ycombinator.com/item?id=50953660",
+      "name": "Show HN: Assert – A new way to review software",
+      "url": "https://news.ycombinator.com/item?id=50957838",
+      "discussion": "https://news.ycombinator.com/item?id=50957838",
+      "comments": 21,
+      "desc": "devinplumb",
+      "metric": "30 分"
+    },
+    {
+      "name": "Show HN: Rattle-Mac – Run Anthropic's Rattle on macOS Apple Silicon in 1.1s",
+      "url": "https://github.com/saadfikri/rattle-mac",
+      "discussion": "https://news.ycombinator.com/item?id=50972067",
+      "comments": 0,
+      "desc": "saadfikri",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: A live map of what your agents are doing",
+      "url": "https://github.com/ktataa/patchbay",
+      "discussion": "https://news.ycombinator.com/item?id=50964416",
+      "comments": 7,
+      "desc": "bazzouka",
+      "metric": "24 分"
+    },
+    {
+      "name": "Show HN: Hyper-Palace 4D – Real-time 4D walkthrough in one HTML file",
+      "url": "https://github.com/jeboldman-rgb/hyper-palace-4d",
+      "discussion": "https://news.ycombinator.com/item?id=50970312",
+      "comments": 0,
+      "desc": "Jeboldman",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Addrbench, a Geocoder Benchmark",
+      "url": "https://github.com/andyfowler/addrbench",
+      "discussion": "https://news.ycombinator.com/item?id=50970307",
+      "comments": 0,
+      "desc": "andyfowler",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Cargo-Antt – Verify Safe Rust with Aeneas and Anthropic's AnTT",
+      "url": "https://github.com/GavinRay97/cargo-antt",
+      "discussion": "https://news.ycombinator.com/item?id=50971567",
+      "comments": 0,
+      "desc": "gavinray",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Fursoy – 64-Bit OoO RISC-V CPU Booting Alpine Linux on AWS F2 FPGA",
+      "url": "https://fursoy.com/",
+      "discussion": "https://news.ycombinator.com/item?id=50969692",
+      "comments": 0,
+      "desc": "fursoy",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Ghostless – Direct ATS job index with listing-age heuristics and MCP",
+      "url": "https://ghostless.whitebeach-f6053e4d.centralindia.azurecontainerapps.io/",
+      "discussion": "https://news.ycombinator.com/item?id=50971152",
+      "comments": 0,
+      "desc": "hkedia08",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: Lambda VPN – A Mac VPN Using AWS Lambda or Google Runner",
+      "url": "https://github.com/jonclegg/lambda-vpn",
+      "discussion": "https://news.ycombinator.com/item?id=50970920",
+      "comments": 4,
+      "desc": "thefourthchime",
+      "metric": "6 分"
+    },
+    {
+      "name": "Show HN: ML News – Hacker News for machine learning related content",
+      "url": "https://mlnews.fyi/",
+      "discussion": "https://news.ycombinator.com/item?id=50962553",
+      "comments": 26,
+      "desc": "FailMore",
+      "metric": "33 分"
+    },
+    {
+      "name": "Show HN: I gave 9 AI models the same prompts to compose with my synth engine",
+      "url": "https://jwaschkau.github.io/music-demo/",
+      "discussion": "https://news.ycombinator.com/item?id=50970451",
       "comments": 1,
-      "desc": "xd1936",
-      "metric": "15 分"
+      "desc": "jeilers",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: Voxel Car Game (WebGL)",
+      "url": "https://nergal.se",
+      "discussion": "https://news.ycombinator.com/item?id=50963595",
+      "comments": 11,
+      "desc": "nergal",
+      "metric": "11 分"
     },
     {
       "name": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
       "url": "https://whiteboard.build/",
       "discussion": "https://news.ycombinator.com/item?id=50941287",
-      "comments": 33,
+      "comments": 36,
       "desc": "sidharthkmenon",
-      "metric": "62 分"
+      "metric": "65 分"
+    },
+    {
+      "name": "Show HN: Leaked tech emails, audio, and video recordings",
+      "url": "https://theleakarchive.vercel.app/",
+      "discussion": "https://news.ycombinator.com/item?id=50969584",
+      "comments": 0,
+      "desc": "ahmetd",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: Jazz Report – Live jazz listings across 100 NYC venues",
+      "url": "https://jazz.report/",
+      "discussion": "https://news.ycombinator.com/item?id=50969201",
+      "comments": 1,
+      "desc": "wilsonhobbs",
+      "metric": "4 分"
+    },
+    {
+      "name": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+      "url": "https://www.fredrin.com",
+      "discussion": "https://news.ycombinator.com/item?id=50948678",
+      "comments": 37,
+      "desc": "jaequery",
+      "metric": "50 分"
     },
     {
       "name": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
@@ -39,15 +191,47 @@
       "discussion": "https://news.ycombinator.com/item?id=50944081",
       "comments": 32,
       "desc": "FedNazar",
-      "metric": "77 分"
+      "metric": "81 分"
     },
     {
-      "name": "Show HN: Formal Verification for TypeScript",
-      "url": "https://news.ycombinator.com/item?id=50954111",
-      "discussion": "https://news.ycombinator.com/item?id=50954111",
+      "name": "Show HN: Generate clip-art word posters from 2005",
+      "url": "https://postermaker2000.com/",
+      "discussion": "https://news.ycombinator.com/item?id=50968596",
+      "comments": 0,
+      "desc": "Jean-Philipe",
+      "metric": "5 分"
+    },
+    {
+      "name": "Show HN: Pkgpls–coding agents fix missing Linux packages without guessing names",
+      "url": "https://github.com/lucas-gonzales-dev/pkgpls",
+      "discussion": "https://news.ycombinator.com/item?id=50967659",
+      "comments": 0,
+      "desc": "lucasgonzalesde",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "discussion": "https://news.ycombinator.com/item?id=50927560",
+      "comments": 153,
+      "desc": "pmandelstein",
+      "metric": "509 分"
+    },
+    {
+      "name": "Show HN: Clumsy's Tensor, A hackable vendor-neutral heterogeneous tensor library",
+      "url": "https://github.com/Wireless4024/clumsy-tensor",
+      "discussion": "https://news.ycombinator.com/item?id=50967440",
+      "comments": 0,
+      "desc": "wireless4024",
+      "metric": "2 分"
+    },
+    {
+      "name": "Show HN: ResearchBook – Local, open-source NotebookLM alternative with MCP",
+      "url": "https://github.com/researchbook-team/ResearchBook",
+      "discussion": "https://news.ycombinator.com/item?id=50967297",
       "comments": 1,
-      "desc": "aidenyb",
-      "metric": "7 分"
+      "desc": "tamdt131005",
+      "metric": "3 分"
     },
     {
       "name": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
@@ -55,191 +239,7 @@
       "discussion": "https://news.ycombinator.com/item?id=50943885",
       "comments": 15,
       "desc": "weidlingc",
-      "metric": "80 分"
-    },
-    {
-      "name": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
-      "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
-      "discussion": "https://news.ycombinator.com/item?id=50958671",
-      "comments": 0,
-      "desc": "DmytroPortianka",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-      "url": "https://openii.gs/",
-      "discussion": "https://news.ycombinator.com/item?id=50936289",
-      "comments": 19,
-      "desc": "justanother",
-      "metric": "64 分"
-    },
-    {
-      "name": "Show HN: Tactwell – Open-source Home Assistant that runs on your Windows PC",
-      "url": "https://github.com/benkilcoyne10-dev/tactwell",
-      "discussion": "https://news.ycombinator.com/item?id=50953475",
-      "comments": 0,
-      "desc": "benkilcoyne10",
-      "metric": "6 分"
-    },
-    {
-      "name": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "discussion": "https://news.ycombinator.com/item?id=50927560",
-      "comments": 152,
-      "desc": "pmandelstein",
-      "metric": "504 分"
-    },
-    {
-      "name": "Show HN: Assert – A new way to review software",
-      "url": "https://news.ycombinator.com/item?id=50957838",
-      "discussion": "https://news.ycombinator.com/item?id=50957838",
-      "comments": 10,
-      "desc": "devinplumb",
-      "metric": "9 分"
-    },
-    {
-      "name": "Show HN: OCR Arena, the fastest way to benchmark OCR",
-      "url": "https://www.ocrarena.ai",
-      "discussion": "https://news.ycombinator.com/item?id=50955089",
-      "comments": 2,
-      "desc": "vdub",
-      "metric": "7 分"
-    },
-    {
-      "name": "Show HN: Kelvin – PCB design in Rust, opens and saves KiCad 10 files",
-      "url": "https://github.com/hridaya423/kelvin",
-      "discussion": "https://news.ycombinator.com/item?id=50954255",
-      "comments": 0,
-      "desc": "hridyaagrawal",
-      "metric": "5 分"
-    },
-    {
-      "name": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
-      "url": "https://forkscript.com/",
-      "discussion": "https://news.ycombinator.com/item?id=50956987",
-      "comments": 0,
-      "desc": "sbking",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-      "url": "https://www.impulselabs.ai/",
-      "discussion": "https://news.ycombinator.com/item?id=50936869",
-      "comments": 3,
-      "desc": "ecballer17",
-      "metric": "31 分"
-    },
-    {
-      "name": "Show HN: Single-file offline HTML tool to watermark and redact ID card scans",
-      "url": "https://github.com/Mecsocse/dni-seguro-pdf",
-      "discussion": "https://news.ycombinator.com/item?id=50956973",
-      "comments": 0,
-      "desc": "albertpuigpi",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: Linux Client for macOS High-Performance Screen Sharing, built in Rust",
-      "url": "https://getpippin.dev",
-      "discussion": "https://news.ycombinator.com/item?id=50956808",
-      "comments": 0,
-      "desc": "jonesy827",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: Inscribe – A native macOS app for writing ISOs to USB drives",
-      "url": "https://dbishai.github.io/Inscribe/",
-      "discussion": "https://news.ycombinator.com/item?id=50956678",
-      "comments": 0,
-      "desc": "dbishai",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: WiseTom, a personal tutor that helps you learn and remember anything",
-      "url": "https://wisetom.com/practice/",
-      "discussion": "https://news.ycombinator.com/item?id=50948957",
-      "comments": 6,
-      "desc": "learningcadence",
-      "metric": "13 分"
-    },
-    {
-      "name": "Show HN: QuEdit – A fast, minimal code editor for Linux. Written in Go",
-      "url": "https://github.com/quedit/quedit",
-      "discussion": "https://news.ycombinator.com/item?id=50955826",
-      "comments": 0,
-      "desc": "stagas",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: Dotplane, SQL editor with built-in data analysis",
-      "url": "https://dotplane.ai/app",
-      "discussion": "https://news.ycombinator.com/item?id=50944071",
-      "comments": 12,
-      "desc": "recp",
-      "metric": "14 分"
-    },
-    {
-      "name": "Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV",
-      "url": "https://github.com/master4824/gta4-reversed",
-      "discussion": "https://news.ycombinator.com/item?id=50939675",
-      "comments": 8,
-      "desc": "master48",
-      "metric": "18 分"
-    },
-    {
-      "name": "Show HN: Dedalus Machines – Putting the E back in EC2",
-      "url": "https://news.ycombinator.com/item?id=50905886",
-      "discussion": "https://news.ycombinator.com/item?id=50905886",
-      "comments": 62,
-      "desc": "windsor",
-      "metric": "130 分"
-    },
-    {
-      "name": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "url": "https://github.com/cleett/amda",
-      "discussion": "https://news.ycombinator.com/item?id=50906026",
-      "comments": 60,
-      "desc": "cleett",
-      "metric": "202 分"
-    },
-    {
-      "name": "Show HN: AeroSearch – Delete half the vector dims, beat Meta FAISS (1M in 61MB)",
-      "url": "https://github.com/ishaanrathodd/aerosearch",
-      "discussion": "https://news.ycombinator.com/item?id=50954736",
-      "comments": 0,
-      "desc": "ishaanrathodd",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: A relief map you can pour water on",
-      "url": "https://tactile.earth/cloudburst/",
-      "discussion": "https://news.ycombinator.com/item?id=50924255",
-      "comments": 17,
-      "desc": "andyszy",
-      "metric": "97 分"
-    },
-    {
-      "name": "Show HN: Quill – drafts the recap, SOW and deck from your client calls",
-      "url": "https://www.quillai.app/",
-      "discussion": "https://news.ycombinator.com/item?id=50954099",
-      "comments": 0,
-      "desc": "skapasi",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
-      "url": "https://sapphire-lang.org/playground/",
-      "discussion": "https://news.ycombinator.com/item?id=50953720",
-      "comments": 1,
-      "desc": "zziccardi",
-      "metric": "5 分"
-    },
-    {
-      "name": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-      "url": "https://sparkyniner.github.io/undertone/",
-      "discussion": "https://news.ycombinator.com/item?id=50914988",
-      "comments": 34,
-      "desc": "1sairajbalaji",
-      "metric": "125 分"
+      "metric": "84 分"
     }
   ]
 }
