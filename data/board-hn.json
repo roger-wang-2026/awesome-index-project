@@ -1,245 +1,245 @@
 {
-  "generated_at": "2026-12-20T05:55:26.160712+00:00",
+  "generated_at": "2026-12-21T06:55:47.207855+00:00",
   "items": [
     {
-      "name": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "discussion": "https://news.ycombinator.com/item?id=50972876",
-      "comments": 68,
-      "desc": "ethicsNotFound",
-      "metric": "167 分"
+      "name": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "discussion": "https://news.ycombinator.com/item?id=50983207",
+      "comments": 518,
+      "desc": "v_e_r_n_e",
+      "metric": "1081 分"
     },
     {
-      "name": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "discussion": "https://news.ycombinator.com/item?id=50968353",
-      "comments": 415,
-      "desc": "f6v",
-      "metric": "1296 分"
+      "name": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "discussion": "https://news.ycombinator.com/item?id=50983657",
+      "comments": 174,
+      "desc": "zanek",
+      "metric": "509 分"
     },
     {
-      "name": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "discussion": "https://news.ycombinator.com/item?id=50972208",
-      "comments": 145,
-      "desc": "aghuang",
-      "metric": "178 分"
+      "name": "7,500 GitHub repos adopted MITNC in 48 hours",
+      "url": "https://mitncpulse.dev/",
+      "discussion": "https://news.ycombinator.com/item?id=50986383",
+      "comments": 11,
+      "desc": "nagi_builds",
+      "metric": "33 分"
     },
     {
-      "name": "AMD's Venice SoC: Navigating the Data Canals",
-      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "discussion": "https://news.ycombinator.com/item?id=50973175",
+      "name": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "discussion": "https://news.ycombinator.com/item?id=50984235",
+      "comments": 95,
+      "desc": "nreece",
+      "metric": "207 分"
+    },
+    {
+      "name": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "discussion": "https://news.ycombinator.com/item?id=50980867",
+      "comments": 174,
+      "desc": "sdko",
+      "metric": "638 分"
+    },
+    {
+      "name": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "discussion": "https://news.ycombinator.com/item?id=50983461",
+      "comments": 54,
+      "desc": "tomclancy",
+      "metric": "135 分"
+    },
+    {
+      "name": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "discussion": "https://news.ycombinator.com/item?id=50984048",
+      "comments": 75,
+      "desc": "pcvarmint",
+      "metric": "391 分"
+    },
+    {
+      "name": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "discussion": "https://news.ycombinator.com/item?id=50977627",
+      "comments": 1072,
+      "desc": "csomar",
+      "metric": "493 分"
+    },
+    {
+      "name": "The rise and fall of hallucinated citations",
+      "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
+      "discussion": "https://news.ycombinator.com/item?id=50951571",
       "comments": 0,
-      "desc": "zdw",
-      "metric": "30 分"
+      "desc": "gjuggler",
+      "metric": "47 分"
     },
     {
-      "name": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "discussion": "https://news.ycombinator.com/item?id=50971112",
-      "comments": 286,
-      "desc": "lukasschwab",
-      "metric": "623 分"
+      "name": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "discussion": "https://news.ycombinator.com/item?id=50952276",
+      "comments": 49,
+      "desc": "ModelForge",
+      "metric": "413 分"
     },
     {
-      "name": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "url": "https://github.com/gianklug/esp-dect",
-      "discussion": "https://news.ycombinator.com/item?id=50972864",
-      "comments": 2,
-      "desc": "coderion",
-      "metric": "37 分"
+      "name": "It took me 13 years to build a successor to Excel VBA",
+      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+      "discussion": "https://news.ycombinator.com/item?id=50950956",
+      "comments": 13,
+      "desc": "fzumstein",
+      "metric": "52 分"
     },
     {
-      "name": "What code looks like when you're blind",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "discussion": "https://news.ycombinator.com/item?id=50965110",
-      "comments": 38,
-      "desc": "mwcampbell",
-      "metric": "290 分"
+      "name": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "discussion": "https://news.ycombinator.com/item?id=50982847",
+      "comments": 171,
+      "desc": "hatgfx",
+      "metric": "199 分"
     },
     {
-      "name": "City Wikis could make the internet kinda fun again",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "discussion": "https://news.ycombinator.com/item?id=50955613",
-      "comments": 68,
-      "desc": "cookmeplox",
-      "metric": "234 分"
-    },
-    {
-      "name": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "discussion": "https://news.ycombinator.com/item?id=50961166",
-      "comments": 132,
-      "desc": "thunderbong",
-      "metric": "264 分"
-    },
-    {
-      "name": "Notes from atop the A.I. summit",
-      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-      "discussion": "https://news.ycombinator.com/item?id=50951469",
-      "comments": 125,
-      "desc": "jashkenas",
-      "metric": "225 分"
-    },
-    {
-      "name": "5k chariots: the largest chariot battle ever fought",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
-      "discussion": "https://news.ycombinator.com/item?id=50934922",
-      "comments": 0,
-      "desc": "redwood",
-      "metric": "11 分"
-    },
-    {
-      "name": "Claudnt: A chatbot that refuses every request",
-      "url": "https://www.daniellitt.com/research-preview/",
-      "discussion": "https://news.ycombinator.com/item?id=50972693",
-      "comments": 41,
-      "desc": "brian-bfz",
-      "metric": "215 分"
-    },
-    {
-      "name": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "discussion": "https://news.ycombinator.com/item?id=50965083",
-      "comments": 762,
-      "desc": "fauigerzigerk",
-      "metric": "2234 分"
-    },
-    {
-      "name": "FLAME: Modified LAME MP3 encoder",
-      "url": "https://github.com/marcoarment/flame",
-      "discussion": "https://news.ycombinator.com/item?id=50945868",
-      "comments": 65,
-      "desc": "josephduffy",
-      "metric": "163 分"
-    },
-    {
-      "name": "1Password to stop using Linux devices after fake job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "discussion": "https://news.ycombinator.com/item?id=50965782",
-      "comments": 297,
-      "desc": "taubek",
-      "metric": "328 分"
-    },
-    {
-      "name": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "discussion": "https://news.ycombinator.com/item?id=50969462",
-      "comments": 7,
-      "desc": "embedding-shape",
-      "metric": "91 分"
-    },
-    {
-      "name": "Evan Czaplicki: Dragging SQL into the '90s [video]",
-      "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
-      "discussion": "https://news.ycombinator.com/item?id=50918742",
-      "comments": 0,
-      "desc": "surprisetalk",
-      "metric": "14 分"
-    },
-    {
-      "name": "Brilliant computer chip Diné weaving",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "discussion": "https://news.ycombinator.com/item?id=50967977",
-      "comments": 19,
-      "desc": "todsacerdoti",
-      "metric": "159 分"
-    },
-    {
-      "name": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
-      "discussion": "https://news.ycombinator.com/item?id=50966598",
-      "comments": 427,
-      "desc": "grej",
-      "metric": "1794 分"
-    },
-    {
-      "name": "The idea was so cool I just had to try it",
-      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
-      "discussion": "https://news.ycombinator.com/item?id=50935372",
-      "comments": 7,
-      "desc": "surprisetalk",
-      "metric": "60 分"
-    },
-    {
-      "name": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
-      "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
-      "discussion": "https://news.ycombinator.com/item?id=50958100",
-      "comments": 16,
-      "desc": "bookofjoe",
-      "metric": "30 分"
-    },
-    {
-      "name": "Signal Desktop Retains Contact Info After You Delete a Chat",
-      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-      "discussion": "https://news.ycombinator.com/item?id=50969998",
-      "comments": 25,
-      "desc": "dantyti",
-      "metric": "67 分"
-    },
-    {
-      "name": "ADHD Simulator",
-      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
-      "discussion": "https://news.ycombinator.com/item?id=50918178",
-      "comments": 133,
-      "desc": "chakintosh",
-      "metric": "229 分"
-    },
-    {
-      "name": "What Were the Squinkies?",
-      "url": "https://bckomix.substack.com/p/what-were-the-squinkies",
-      "discussion": "https://news.ycombinator.com/item?id=50955693",
-      "comments": 2,
-      "desc": "NaOH",
-      "metric": "11 分"
-    },
-    {
-      "name": "I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
-      "url": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
-      "discussion": "https://news.ycombinator.com/item?id=50932803",
+      "name": "MIT IAP 2027",
+      "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+      "discussion": "https://news.ycombinator.com/item?id=50984568",
       "comments": 4,
-      "desc": "skiwithuge",
-      "metric": "35 分"
+      "desc": "vismit2000",
+      "metric": "32 分"
     },
     {
-      "name": "Fast Software Rendered 3D Graphics in an Interpreted Language",
-      "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
-      "discussion": "https://news.ycombinator.com/item?id=50923027",
-      "comments": 3,
-      "desc": "matheusmoreira",
-      "metric": "39 分"
+      "name": "Rocq4All: A certified kernel for Lean and Rocq",
+      "url": "https://galilei.com/research/who-specs-the-provers/",
+      "discussion": "https://news.ycombinator.com/item?id=50950316",
+      "comments": 4,
+      "desc": "Luc",
+      "metric": "9 分"
     },
     {
-      "name": "SSHush – a policy-aware SSH agent",
-      "url": "https://sshu.sh/",
-      "discussion": "https://news.ycombinator.com/item?id=50970919",
-      "comments": 17,
-      "desc": "bpierre",
-      "metric": "54 分"
+      "name": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "discussion": "https://news.ycombinator.com/item?id=50982646",
+      "comments": 4,
+      "desc": "frozenseven",
+      "metric": "84 分"
     },
     {
-      "name": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "discussion": "https://news.ycombinator.com/item?id=50968901",
-      "comments": 104,
-      "desc": "neya",
-      "metric": "559 分"
+      "name": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "discussion": "https://news.ycombinator.com/item?id=50984921",
+      "comments": 64,
+      "desc": "emrah",
+      "metric": "193 分"
     },
     {
-      "name": "Precision Clock XL",
-      "url": "https://mitxela.com/projects/precision_clock_xl",
-      "discussion": "https://news.ycombinator.com/item?id=50967415",
-      "comments": 7,
-      "desc": "Brajeshwar",
+      "name": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "discussion": "https://news.ycombinator.com/item?id=50984976",
+      "comments": 53,
+      "desc": "el_io",
+      "metric": "71 分"
+    },
+    {
+      "name": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "discussion": "https://news.ycombinator.com/item?id=50979750",
+      "comments": 23,
+      "desc": "todsacerdoti",
+      "metric": "196 分"
+    },
+    {
+      "name": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "discussion": "https://news.ycombinator.com/item?id=50935846",
+      "comments": 68,
+      "desc": "surprisetalk",
+      "metric": "177 分"
+    },
+    {
+      "name": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "discussion": "https://news.ycombinator.com/item?id=50984249",
+      "comments": 1,
+      "desc": "todsacerdoti",
+      "metric": "27 分"
+    },
+    {
+      "name": "Iskierka – programming language for synthetic data generation",
+      "url": "https://github.com/wojfil/iskierka",
+      "discussion": "https://news.ycombinator.com/item?id=50981562",
+      "comments": 5,
+      "desc": "wojfilgames",
+      "metric": "73 分"
+    },
+    {
+      "name": "Old Man River's City Project",
+      "url": "https://en.wikipedia.org/wiki/Old_Man_River%27s_City_project",
+      "discussion": "https://news.ycombinator.com/item?id=50951981",
+      "comments": 0,
+      "desc": "hyperific",
+      "metric": "4 分"
+    },
+    {
+      "name": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "discussion": "https://news.ycombinator.com/item?id=50984133",
+      "comments": 89,
+      "desc": "myth_drannon",
+      "metric": "157 分"
+    },
+    {
+      "name": "Speculative Design in Unreasonable Times",
+      "url": "https://maggieappleton.com/unreasonable-times",
+      "discussion": "https://news.ycombinator.com/item?id=50949073",
+      "comments": 2,
+      "desc": "azhenley",
+      "metric": "13 分"
+    },
+    {
+      "name": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "url": "https://news.ycombinator.com/item?id=50983558",
+      "discussion": "https://news.ycombinator.com/item?id=50983558",
+      "comments": 26,
+      "desc": "bienestre",
       "metric": "78 分"
     },
     {
-      "name": "Digital Watercolors Postcards",
-      "url": "https://postcards.olup.me/windward-point",
-      "discussion": "https://news.ycombinator.com/item?id=50958165",
-      "comments": 10,
-      "desc": "olup",
-      "metric": "95 分"
+      "name": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "discussion": "https://news.ycombinator.com/item?id=50982994",
+      "comments": 94,
+      "desc": "p-s-v",
+      "metric": "168 分"
+    },
+    {
+      "name": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "discussion": "https://news.ycombinator.com/item?id=50975293",
+      "comments": 44,
+      "desc": "qwertox",
+      "metric": "238 分"
+    },
+    {
+      "name": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "discussion": "https://news.ycombinator.com/item?id=50983734",
+      "comments": 198,
+      "desc": "g42gregory",
+      "metric": "436 分"
+    },
+    {
+      "name": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "discussion": "https://news.ycombinator.com/item?id=50976255",
+      "comments": 615,
+      "desc": "ashbreaker",
+      "metric": "1514 分"
+    },
+    {
+      "name": "It's already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "discussion": "https://news.ycombinator.com/item?id=50978627",
+      "comments": 693,
+      "desc": "aghuang",
+      "metric": "713 分"
     }
   ]
 }
