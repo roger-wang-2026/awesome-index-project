@@ -1,125 +1,143 @@
 {
-  "generated_at": "2026-12-23T06:54:43.467160+00:00",
+  "generated_at": "2026-12-24T07:04:50.713368+00:00",
   "items": [
     {
-      "name": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "metric": "+2,518 ★"
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "metric": "+14 ★"
     },
     {
-      "name": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "metric": "+2,312 ★"
+      "name": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "desc": "Data validation using Python type hints",
+      "metric": "+34 ★"
     },
     {
-      "name": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "metric": "+568 ★"
+      "name": "apache/kafka",
+      "url": "https://github.com/apache/kafka",
+      "desc": "Apache Kafka - A distributed event streaming platform",
+      "metric": "+17 ★"
     },
     {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "desc": "Agent Skills for Google products and technologies",
-      "metric": "+117 ★"
+      "name": "solidjs/solid",
+      "url": "https://github.com/solidjs/solid",
+      "desc": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "metric": "+1 ★"
     },
     {
-      "name": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "desc": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "metric": "+828 ★"
+      "name": "sveltejs/svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "desc": "web development for the rest of us",
+      "metric": "+24 ★"
     },
     {
-      "name": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "metric": "+838 ★"
+      "name": "golang/go",
+      "url": "https://github.com/golang/go",
+      "desc": "The Go programming language",
+      "metric": "+45 ★"
     },
     {
-      "name": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "desc": "the LLM vulnerability scanner",
-      "metric": "+1,025 ★"
+      "name": "dmlc/xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "desc": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "metric": "+5 ★"
     },
     {
-      "name": "google-research/harness2",
-      "url": "https://github.com/google-research/harness2",
-      "desc": "",
-      "metric": "+510 ★"
+      "name": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "metric": "+55 ★"
     },
     {
-      "name": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "metric": "+63 ★"
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "metric": "+139 ★"
     },
     {
-      "name": "openhackai/OpenHack",
-      "url": "https://github.com/openhackai/OpenHack",
-      "desc": "The #1 Open Source Pentest Harness",
-      "metric": "+1,089 ★"
+      "name": "electron/electron",
+      "url": "https://github.com/electron/electron",
+      "desc": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "metric": "+17 ★"
     },
     {
-      "name": "MengTo/Skills",
-      "url": "https://github.com/MengTo/Skills",
-      "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "metric": "+920 ★"
+      "name": "eslint/eslint",
+      "url": "https://github.com/eslint/eslint",
+      "desc": "Find and fix problems in your JavaScript code.",
+      "metric": "+4 ★"
     },
     {
-      "name": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "metric": "+338 ★"
+      "name": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "metric": "+649 ★"
     },
     {
-      "name": "twbs/bootstrap",
-      "url": "https://github.com/twbs/bootstrap",
-      "desc": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-      "metric": "+22 ★"
+      "name": "gohugoio/hugo",
+      "url": "https://github.com/gohugoio/hugo",
+      "desc": "The world’s fastest framework for building websites.",
+      "metric": "+14 ★"
     },
     {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "metric": "+432 ★"
+      "metric": "+1,249 ★"
     },
     {
-      "name": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "metric": "+802 ★"
+      "name": "mongodb/mongo",
+      "url": "https://github.com/mongodb/mongo",
+      "desc": "The MongoDB Database",
+      "metric": "+7 ★"
+    },
+    {
+      "name": "keycloak/keycloak",
+      "url": "https://github.com/keycloak/keycloak",
+      "desc": "Open Source Identity and Access Management For Modern Applications and Services",
+      "metric": "+23 ★"
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "metric": "+851 ★"
+    },
+    {
+      "name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "metric": "+2,957 ★"
     },
     {
       "name": "earendil-works/pi",
       "url": "https://github.com/earendil-works/pi",
       "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "metric": "+321 ★"
+      "metric": "+526 ★"
     },
     {
-      "name": "Jakubantalik/transitions.dev",
-      "url": "https://github.com/Jakubantalik/transitions.dev",
-      "desc": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-      "metric": "+127 ★"
+      "name": "appwrite/appwrite",
+      "url": "https://github.com/appwrite/appwrite",
+      "desc": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "metric": "+34 ★"
     },
     {
-      "name": "vitejs/vite",
-      "url": "https://github.com/vitejs/vite",
-      "desc": "Next generation frontend tooling. It's fast!",
-      "metric": "+42 ★"
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "metric": "+414 ★"
     },
     {
-      "name": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "metric": "+1,949 ★"
+      "name": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "desc": "JavaScript 3D Library.",
+      "metric": "+150 ★"
     },
     {
-      "name": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "desc": "real time face swap and one-click video deepfake with only a single image",
-      "metric": "+417 ★"
+      "name": "evanw/esbuild",
+      "url": "https://github.com/evanw/esbuild",
+      "desc": "An extremely fast bundler for the web",
+      "metric": "+4 ★"
     }
   ]
 }
