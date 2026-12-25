@@ -1,143 +1,113 @@
 {
-  "generated_at": "2026-12-24T07:04:50.713368+00:00",
+  "generated_at": "2026-12-25T07:26:32.895674+00:00",
   "items": [
-    {
-      "name": "mlflow/mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "metric": "+14 ★"
-    },
-    {
-      "name": "pydantic/pydantic",
-      "url": "https://github.com/pydantic/pydantic",
-      "desc": "Data validation using Python type hints",
-      "metric": "+34 ★"
-    },
-    {
-      "name": "apache/kafka",
-      "url": "https://github.com/apache/kafka",
-      "desc": "Apache Kafka - A distributed event streaming platform",
-      "metric": "+17 ★"
-    },
-    {
-      "name": "solidjs/solid",
-      "url": "https://github.com/solidjs/solid",
-      "desc": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
-      "metric": "+1 ★"
-    },
-    {
-      "name": "sveltejs/svelte",
-      "url": "https://github.com/sveltejs/svelte",
-      "desc": "web development for the rest of us",
-      "metric": "+24 ★"
-    },
-    {
-      "name": "golang/go",
-      "url": "https://github.com/golang/go",
-      "desc": "The Go programming language",
-      "metric": "+45 ★"
-    },
-    {
-      "name": "dmlc/xgboost",
-      "url": "https://github.com/dmlc/xgboost",
-      "desc": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
-      "metric": "+5 ★"
-    },
-    {
-      "name": "vllm-project/vllm",
-      "url": "https://github.com/vllm-project/vllm",
-      "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "metric": "+55 ★"
-    },
-    {
-      "name": "n8n-io/n8n",
-      "url": "https://github.com/n8n-io/n8n",
-      "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "metric": "+139 ★"
-    },
-    {
-      "name": "electron/electron",
-      "url": "https://github.com/electron/electron",
-      "desc": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
-      "metric": "+17 ★"
-    },
-    {
-      "name": "eslint/eslint",
-      "url": "https://github.com/eslint/eslint",
-      "desc": "Find and fix problems in your JavaScript code.",
-      "metric": "+4 ★"
-    },
-    {
-      "name": "ruvnet/RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "metric": "+649 ★"
-    },
-    {
-      "name": "gohugoio/hugo",
-      "url": "https://github.com/gohugoio/hugo",
-      "desc": "The world’s fastest framework for building websites.",
-      "metric": "+14 ★"
-    },
     {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "metric": "+1,249 ★"
+      "metric": "+1,251 ★"
     },
     {
-      "name": "mongodb/mongo",
-      "url": "https://github.com/mongodb/mongo",
-      "desc": "The MongoDB Database",
-      "metric": "+7 ★"
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "metric": "+560 ★"
     },
     {
-      "name": "keycloak/keycloak",
-      "url": "https://github.com/keycloak/keycloak",
-      "desc": "Open Source Identity and Access Management For Modern Applications and Services",
-      "metric": "+23 ★"
-    },
-    {
-      "name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "metric": "+851 ★"
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "desc": "Agent Skills for Google products and technologies",
+      "metric": "+267 ★"
     },
     {
       "name": "NVIDIA/NOCA",
       "url": "https://github.com/NVIDIA/NOCA",
       "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "metric": "+2,957 ★"
+      "metric": "+1,669 ★"
     },
     {
       "name": "earendil-works/pi",
       "url": "https://github.com/earendil-works/pi",
       "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "metric": "+526 ★"
+      "metric": "+422 ★"
     },
     {
-      "name": "appwrite/appwrite",
-      "url": "https://github.com/appwrite/appwrite",
-      "desc": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-      "metric": "+34 ★"
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "metric": "+3,035 ★"
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "metric": "+986 ★"
+    },
+    {
+      "name": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "metric": "+127 ★"
+    },
+    {
+      "name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "desc": "real time face swap and one-click video deepfake with only a single image",
+      "metric": "+450 ★"
     },
     {
       "name": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
       "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "metric": "+444 ★"
+    },
+    {
+      "name": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "metric": "+75 ★"
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "metric": "+373 ★"
+    },
+    {
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "desc": "Public repository for Agent Skills",
       "metric": "+414 ★"
     },
     {
-      "name": "mrdoob/three.js",
-      "url": "https://github.com/mrdoob/three.js",
-      "desc": "JavaScript 3D Library.",
-      "metric": "+150 ★"
+      "name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "metric": "+1,051 ★"
     },
     {
-      "name": "evanw/esbuild",
-      "url": "https://github.com/evanw/esbuild",
-      "desc": "An extremely fast bundler for the web",
-      "metric": "+4 ★"
+      "name": "anthropics/sandbox-runtime",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "metric": "+435 ★"
+    },
+    {
+      "name": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "metric": "+118 ★"
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "metric": "+361 ★"
+    },
+    {
+      "name": "x119/OpenIHU",
+      "url": "https://github.com/x119/OpenIHU",
+      "desc": "Take control of your Volvo.",
+      "metric": "+37 ★"
     }
   ]
 }
