@@ -1,95 +1,95 @@
 {
-  "generated_at": "2026-12-26T06:59:41.664788+00:00",
+  "generated_at": "2026-12-27T06:52:57.407076+00:00",
   "items": [
+    {
+      "name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "metric": "+7,764 ★"
+    },
     {
       "name": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "metric": "+9,306 ★"
-    },
-    {
-      "name": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "metric": "+2,137 ★"
+      "metric": "+8,807 ★"
     },
     {
       "name": "kalil0321/reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "metric": "+4,978 ★"
+      "metric": "+6,164 ★"
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "metric": "+2,021 ★"
     },
     {
       "name": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "metric": "+4,169 ★"
-    },
-    {
-      "name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "metric": "+2,788 ★"
+      "metric": "+3,827 ★"
     },
     {
       "name": "NVIDIA/garak",
       "url": "https://github.com/NVIDIA/garak",
       "desc": "the LLM vulnerability scanner",
-      "metric": "+2,675 ★"
+      "metric": "+2,811 ★"
     },
     {
       "name": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "metric": "+3,482 ★"
+      "metric": "+3,586 ★"
     },
     {
       "name": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "desc": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "metric": "+3,351 ★"
+      "desc": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "metric": "+3,392 ★"
     },
     {
-      "name": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "metric": "+11,506 ★"
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "metric": "+2,691 ★"
     },
     {
       "name": "immich-app/immich",
       "url": "https://github.com/immich-app/immich",
       "desc": "High performance self-hosted photo and video management solution.",
-      "metric": "+2,295 ★"
+      "metric": "+2,331 ★"
     },
     {
-      "name": "anomalyco/rune",
-      "url": "https://github.com/anomalyco/rune",
-      "desc": "Rune: Native UI framework",
-      "metric": "+2,885 ★"
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "metric": "+2,180 ★"
     },
     {
-      "name": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-      "metric": "+1,810 ★"
+      "name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "metric": "+11,333 ★"
     },
     {
-      "name": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "metric": "+1,435 ★"
+      "name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "desc": "real time face swap and one-click video deepfake with only a single image",
+      "metric": "+2,782 ★"
     },
     {
-      "name": "0x4m4/hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "metric": "+1,690 ★"
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "metric": "+1,207 ★"
     },
     {
       "name": "Jakubantalik/transitions.dev",
       "url": "https://github.com/Jakubantalik/transitions.dev",
       "desc": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
-      "metric": "+1,047 ★"
+      "metric": "+1,165 ★"
     }
   ]
 }
