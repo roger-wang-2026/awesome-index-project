@@ -1,95 +1,95 @@
 {
-  "generated_at": "2026-12-27T06:52:57.407076+00:00",
+  "generated_at": "2026-12-28T07:46:33.686511+00:00",
   "items": [
     {
       "name": "google/GNM",
       "url": "https://github.com/google/GNM",
       "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "metric": "+7,764 ★"
+      "metric": "+6,797 ★"
+    },
+    {
+      "name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "desc": "The #1 Open Source Pentest Harness",
+      "metric": "+3,707 ★"
     },
     {
       "name": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "metric": "+8,807 ★"
+      "metric": "+8,024 ★"
     },
     {
-      "name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "metric": "+6,164 ★"
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "metric": "+4,365 ★"
     },
     {
       "name": "deepseek-ai/3FS",
       "url": "https://github.com/deepseek-ai/3FS",
       "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "metric": "+2,021 ★"
+      "metric": "+2,004 ★"
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "metric": "+7,331 ★"
     },
     {
       "name": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "metric": "+3,827 ★"
+      "metric": "+3,474 ★"
     },
     {
-      "name": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "desc": "the LLM vulnerability scanner",
-      "metric": "+2,811 ★"
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "desc": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "metric": "+2,930 ★"
     },
     {
       "name": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "metric": "+3,586 ★"
-    },
-    {
-      "name": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "desc": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "metric": "+3,392 ★"
-    },
-    {
-      "name": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "metric": "+2,691 ★"
-    },
-    {
-      "name": "immich-app/immich",
-      "url": "https://github.com/immich-app/immich",
-      "desc": "High performance self-hosted photo and video management solution.",
-      "metric": "+2,331 ★"
-    },
-    {
-      "name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "metric": "+2,180 ★"
-    },
-    {
-      "name": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "metric": "+11,333 ★"
-    },
-    {
-      "name": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "desc": "real time face swap and one-click video deepfake with only a single image",
-      "metric": "+2,782 ★"
+      "metric": "+3,217 ★"
     },
     {
       "name": "mlflow/mlflow",
       "url": "https://github.com/mlflow/mlflow",
       "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "metric": "+1,207 ★"
+      "metric": "+1,320 ★"
+    },
+    {
+      "name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "desc": "real time face swap and one-click video deepfake with only a single image",
+      "metric": "+2,940 ★"
+    },
+    {
+      "name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "desc": "the LLM vulnerability scanner",
+      "metric": "+2,921 ★"
+    },
+    {
+      "name": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "desc": "High performance self-hosted photo and video management solution.",
+      "metric": "+1,863 ★"
+    },
+    {
+      "name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "metric": "+11,111 ★"
     },
     {
       "name": "Jakubantalik/transitions.dev",
       "url": "https://github.com/Jakubantalik/transitions.dev",
-      "desc": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
-      "metric": "+1,165 ★"
+      "desc": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+      "metric": "+1,326 ★"
     }
   ]
 }

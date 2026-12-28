@@ -1,53 +1,205 @@
 {
-  "generated_at": "2026-12-27T06:52:57.407867+00:00",
+  "generated_at": "2026-12-28T07:46:34.385496+00:00",
   "items": [
     {
-      "name": "Show HN: An ESP32 Car Gauge",
-      "url": "https://github.com/zhengnanli/round-gauge",
-      "discussion": "https://news.ycombinator.com/item?id=51069573",
-      "comments": 19,
-      "desc": "subtlemuffins",
-      "metric": "47 分"
+      "name": "Show HN: Multiplayer ADE for Teams Alignment",
+      "url": "https://chord.xerus.ai",
+      "discussion": "https://news.ycombinator.com/item?id=51081274",
+      "comments": 2,
+      "desc": "raghav0610",
+      "metric": "13 分"
     },
     {
-      "name": "Show HN: LabStock – a marketplace for used and surplus lab equipment",
-      "url": "https://www.labstock.shop/",
-      "discussion": "https://news.ycombinator.com/item?id=51070096",
+      "name": "Show HN: Build Full-Stack Web Apps with a Systems Language – Ziex v0.2.0",
+      "url": "https://github.com/ziex-dev/ziex/releases/tag/v0.2.0",
+      "discussion": "https://news.ycombinator.com/item?id=51081954",
       "comments": 0,
-      "desc": "jaskirat16",
-      "metric": "5 分"
-    },
-    {
-      "name": "Show HN: Thava, a compiler that emits Windows and Linux executables directly",
-      "url": "https://github.com/v2pro1990-proto/Thava-Complier",
-      "discussion": "https://news.ycombinator.com/item?id=51070499",
-      "comments": 0,
-      "desc": "v2pro1990",
+      "desc": "nurulhudaapon",
       "metric": "2 分"
     },
     {
-      "name": "Show HN: Reverhost, mini hosting platform your coding agent can deploy to",
-      "url": "https://reverhost.com/",
-      "discussion": "https://news.ycombinator.com/item?id=51070414",
+      "name": "Show HN: YearBingo – Time-locked 2027 bingo with server midnight reveal",
+      "url": "https://yearbingo.app/",
+      "discussion": "https://news.ycombinator.com/item?id=51081372",
       "comments": 0,
-      "desc": "afsarzahin",
+      "desc": "wanyao0128",
       "metric": "3 分"
     },
     {
-      "name": "Show HN: Nery – A Windows Recall Alternative",
-      "url": "https://github.com/juralle/nery",
-      "discussion": "https://news.ycombinator.com/item?id=51070250",
+      "name": "Show HN: Snowmoon – A machine learning framework in LuaJIT",
+      "url": "https://github.com/snowmoonml/snowmoonml",
+      "discussion": "https://news.ycombinator.com/item?id=51081279",
       "comments": 0,
-      "desc": "juriste8",
+      "desc": "cnmon",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Edgar-xray – Zero-dep Python SEC EDGAR XBRL and 10-K audit CLI",
+      "url": "https://github.com/aw3703/edgar-xray",
+      "discussion": "https://news.ycombinator.com/item?id=51081239",
+      "comments": 0,
+      "desc": "EricW888",
       "metric": "2 分"
     },
     {
-      "name": "Show HN: UnitySvc – A marketplace for services too small for a subscription",
-      "url": "https://unitysvc.com/",
-      "discussion": "https://news.ycombinator.com/item?id=51070240",
+      "name": "Show HN: Broland – Planetary simulation engine in the browser",
+      "url": "https://github.com/adamveld12/broland",
+      "discussion": "https://news.ycombinator.com/item?id=51081184",
+      "comments": 3,
+      "desc": "adamveld12",
+      "metric": "7 分"
+    },
+    {
+      "name": "Show HN: Obscreen, self-hosted digital signage in a single rust binary",
+      "url": "https://github.com/obscreen/obscreen",
+      "discussion": "https://news.ycombinator.com/item?id=51080730",
+      "comments": 0,
+      "desc": "jierka",
+      "metric": "5 分"
+    },
+    {
+      "name": "Show HN: CaseGrid – timed practice games for McKinsey Solve-style assessments",
+      "url": "https://trycasegrid.com/",
+      "discussion": "https://news.ycombinator.com/item?id=51080528",
+      "comments": 0,
+      "desc": "YuwooCaseGrid",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Console RDP Web – Your Linux desktop in a browser. Four words away",
+      "url": "https://alfanick.github.io/FreeRDP/Web/",
+      "discussion": "https://news.ycombinator.com/item?id=51079157",
+      "comments": 0,
+      "desc": "alfanick",
+      "metric": "5 分"
+    },
+    {
+      "name": "Show HN: TranscribePod – Editable podcast transcripts from links or MP3s",
+      "url": "https://transcribepod.app/",
+      "discussion": "https://news.ycombinator.com/item?id=51080451",
+      "comments": 0,
+      "desc": "guaguaguaxia",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Dory 2-4B 10k tok/s on RTX 5090",
+      "url": "https://ologan.com/blog/dory2-4b-blackwell-sleek/",
+      "discussion": "https://news.ycombinator.com/item?id=51080338",
       "comments": 1,
-      "desc": "bpeng2000",
+      "desc": "ologan",
+      "metric": "5 分"
+    },
+    {
+      "name": "Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)",
+      "url": "https://study1central.pages.dev/",
+      "discussion": "https://news.ycombinator.com/item?id=51080183",
+      "comments": 0,
+      "desc": "christsaved",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: SalaryData – US wages adjusted for BEA cost-of-living and H-1B filings",
+      "url": "https://salarydata.info",
+      "discussion": "https://news.ycombinator.com/item?id=51080117",
+      "comments": 0,
+      "desc": "lysanhu",
+      "metric": "4 分"
+    },
+    {
+      "name": "Show HN: VersyxDesk – Remote desktop, built for humans and AI",
+      "url": "https://versyx.digital/versyxdesk/",
+      "discussion": "https://news.ycombinator.com/item?id=51079527",
+      "comments": 0,
+      "desc": "sentrychris",
+      "metric": "3 分"
+    },
+    {
+      "name": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "discussion": "https://news.ycombinator.com/item?id=51059526",
+      "comments": 67,
+      "desc": "tuct",
+      "metric": "254 分"
+    },
+    {
+      "name": "Show HN: YOLO Programming Language",
+      "url": "https://ziolko.github.io/yolo/",
+      "discussion": "https://news.ycombinator.com/item?id=51078993",
+      "comments": 0,
+      "desc": "ziolko",
       "metric": "2 分"
+    },
+    {
+      "name": "Show HN: An open 3D model of London you can walk, drive and fly around",
+      "url": "https://open-3d-london.maxharrison.me",
+      "discussion": "https://news.ycombinator.com/item?id=51073855",
+      "comments": 0,
+      "desc": "maxharrison",
+      "metric": "9 分"
+    },
+    {
+      "name": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "discussion": "https://news.ycombinator.com/item?id=51051890",
+      "comments": 16,
+      "desc": "johnnysilicio",
+      "metric": "97 分"
+    },
+    {
+      "name": "Show HN:Turn your Claude Code and Codex logs into a 3D planet, in the browser",
+      "url": "https://onemilliontoken.com",
+      "discussion": "https://news.ycombinator.com/item?id=51077548",
+      "comments": 0,
+      "desc": "apherio",
+      "metric": "6 分"
+    },
+    {
+      "name": "Show HN: A font that styles Markdown as you type",
+      "url": "https://krzyzanowskim.com/notosans-markdown/",
+      "discussion": "https://news.ycombinator.com/item?id=51077485",
+      "comments": 0,
+      "desc": "krzyzanowskim",
+      "metric": "6 分"
+    },
+    {
+      "name": "Show HN: Hourglass – Step into 60 living historical eras",
+      "url": "https://enterhourglass.com/",
+      "discussion": "https://news.ycombinator.com/item?id=51074360",
+      "comments": 2,
+      "desc": "jfletcher64",
+      "metric": "5 分"
+    },
+    {
+      "name": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "url": "https://rejigged.app/",
+      "discussion": "https://news.ycombinator.com/item?id=51051252",
+      "comments": 26,
+      "desc": "watersb1323",
+      "metric": "92 分"
+    },
+    {
+      "name": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
+      "url": "https://nycoverworld.volkopat.me",
+      "discussion": "https://news.ycombinator.com/item?id=51065080",
+      "comments": 11,
+      "desc": "volkopat2",
+      "metric": "23 分"
+    },
+    {
+      "name": "Show HN: IconModel – Programmable vector icons (11.5k concepts, 25 operators)",
+      "url": "https://icon.cooking/demo",
+      "discussion": "https://news.ycombinator.com/item?id=51073744",
+      "comments": 1,
+      "desc": "alxzw",
+      "metric": "6 分"
+    },
+    {
+      "name": "Show HN: A fun chess game I made for my kid",
+      "url": "https://chess-in-the-park.crisp-rain-5916.chatgpt.site",
+      "discussion": "https://news.ycombinator.com/item?id=51073713",
+      "comments": 3,
+      "desc": "coziestSoup",
+      "metric": "5 分"
     },
     {
       "name": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
@@ -55,46 +207,30 @@
       "discussion": "https://news.ycombinator.com/item?id=51066633",
       "comments": 5,
       "desc": "barnabycarter",
-      "metric": "19 分"
+      "metric": "23 分"
     },
     {
-      "name": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "discussion": "https://news.ycombinator.com/item?id=51059526",
-      "comments": 64,
-      "desc": "tuct",
-      "metric": "238 分"
-    },
-    {
-      "name": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
-      "url": "https://nycoverworld.volkopat.me",
-      "discussion": "https://news.ycombinator.com/item?id=51065080",
-      "comments": 7,
-      "desc": "volkopat2",
-      "metric": "16 分"
-    },
-    {
-      "name": "Show HN: ScriptPorter Unilang – A Symbolic Language, Windows IDE, and CLI",
-      "url": "https://scriptporter.com/unilang.html",
-      "discussion": "https://news.ycombinator.com/item?id=51069483",
-      "comments": 0,
-      "desc": "atkALEX",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: Strip MP4/MOV video metadata in browser RAM (0.25ms, no ffmpeg.wasm)",
-      "url": "https://localmetaclean.com/remove-metadata-from-video/",
-      "discussion": "https://news.ycombinator.com/item?id=51069311",
-      "comments": 0,
-      "desc": "bohua",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: I built the backup tool I've been needing",
-      "url": "https://github.com/orgfrost/frost",
-      "discussion": "https://news.ycombinator.com/item?id=51069302",
+      "name": "Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC",
+      "url": "https://a.rno.tt/",
+      "discussion": "https://news.ycombinator.com/item?id=51076409",
       "comments": 1,
-      "desc": "jestermaking",
+      "desc": "acorn221",
+      "metric": "4 分"
+    },
+    {
+      "name": "Show HN: Rarewords – How rare is your voacbulary?",
+      "url": "https://pzlgames.com/games/rarewords/",
+      "discussion": "https://news.ycombinator.com/item?id=51020168",
+      "comments": 77,
+      "desc": "pompomsheep",
+      "metric": "100 分"
+    },
+    {
+      "name": "Show HN: Look up automaker warranty extensions buried in NHTSA filings",
+      "url": "https://crewchief.cc/tools/warranty-extensions",
+      "discussion": "https://news.ycombinator.com/item?id=51075992",
+      "comments": 0,
+      "desc": "meandave",
       "metric": "3 分"
     },
     {
@@ -103,143 +239,7 @@
       "discussion": "https://news.ycombinator.com/item?id=51061284",
       "comments": 20,
       "desc": "Obi-",
-      "metric": "31 分"
-    },
-    {
-      "name": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "discussion": "https://news.ycombinator.com/item?id=51051890",
-      "comments": 14,
-      "desc": "johnnysilicio",
-      "metric": "92 分"
-    },
-    {
-      "name": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "url": "https://rejigged.app/",
-      "discussion": "https://news.ycombinator.com/item?id=51051252",
-      "comments": 26,
-      "desc": "watersb1323",
-      "metric": "89 分"
-    },
-    {
-      "name": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
-      "url": "https://github.com/boristsr/buncha.ai",
-      "discussion": "https://news.ycombinator.com/item?id=51068182",
-      "comments": 0,
-      "desc": "boristsr",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: Snoqualmie Pass Simulator 2027",
-      "url": "https://thinkeng.netlify.app/games/countersteer",
-      "discussion": "https://news.ycombinator.com/item?id=51067778",
-      "comments": 1,
-      "desc": "_caw",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: Inside 1900 Chips",
-      "url": "https://chipsimulator.vercel.app/#/archive",
-      "discussion": "https://news.ycombinator.com/item?id=51070195",
-      "comments": 0,
-      "desc": "robertwt7",
-      "metric": "4 分"
-    },
-    {
-      "name": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
-      "url": "https://github.com/addisonhuddy/kite",
-      "discussion": "https://news.ycombinator.com/item?id=51067065",
-      "comments": 0,
-      "desc": "addisonhuddy",
-      "metric": "5 分"
-    },
-    {
-      "name": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
-      "url": "https://github.com/cr0sh/leo-public",
-      "discussion": "https://news.ycombinator.com/item?id=51050915",
-      "comments": 8,
-      "desc": "namjh",
-      "metric": "44 分"
-    },
-    {
-      "name": "Show HN: Aetheria – Wrapping QUIC in RFC 7983 WebRTC (Stun/DTLS/SRTP)",
-      "url": "https://github.com/nxvr443/Aetheria",
-      "discussion": "https://news.ycombinator.com/item?id=51066875",
-      "comments": 2,
-      "desc": "nxvr443",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: LocalNPC – 11M PyTorch Transformer in 13MB ONNX Running in WASM",
-      "url": "https://localnpc-demo.dvnsh-work.workers.dev",
-      "discussion": "https://news.ycombinator.com/item?id=51066792",
-      "comments": 0,
-      "desc": "devkvt",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: Open-source Pixel Art games harness",
-      "url": "https://pixelart.studio/",
-      "discussion": "https://news.ycombinator.com/item?id=51048456",
-      "comments": 58,
-      "desc": "legocoder",
-      "metric": "97 分"
-    },
-    {
-      "name": "Show HN: Rarewords – How rare is your voacbulary?",
-      "url": "https://pzlgames.com/games/rarewords/",
-      "discussion": "https://news.ycombinator.com/item?id=51020168",
-      "comments": 73,
-      "desc": "pompomsheep",
-      "metric": "97 分"
-    },
-    {
-      "name": "Show HN: DotnetProve verifies 75 LeetCode problems in C# & F#",
-      "url": "https://onurgumus.github.io/DotNetProve/leetcode/index.html",
-      "discussion": "https://news.ycombinator.com/item?id=51066347",
-      "comments": 0,
-      "desc": "reverseblade2",
-      "metric": "2 分"
-    },
-    {
-      "name": "Show HN: Monitoring My Happiness",
-      "url": "https://vanhunteradams.com/Math/Journal/Journal.html",
-      "discussion": "https://news.ycombinator.com/item?id=51065996",
-      "comments": 1,
-      "desc": "vha3",
-      "metric": "7 分"
-    },
-    {
-      "name": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
-      "url": "https://github.com/frizzoot/Scuro",
-      "discussion": "https://news.ycombinator.com/item?id=51057430",
-      "comments": 2,
-      "desc": "frizzx",
-      "metric": "10 分"
-    },
-    {
-      "name": "Show HN: Argus Guard 4B – open guard model for prompt injection and jailbreaks",
-      "url": "https://github.com/Jalendar10/argus-guard",
-      "discussion": "https://news.ycombinator.com/item?id=51065798",
-      "comments": 0,
-      "desc": "jalendarreddy97",
-      "metric": "3 分"
-    },
-    {
-      "name": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-      "url": "https://wikimile.com/",
-      "discussion": "https://news.ycombinator.com/item?id=51034656",
-      "comments": 28,
-      "desc": "eric_khun",
-      "metric": "102 分"
-    },
-    {
-      "name": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "discussion": "https://news.ycombinator.com/item?id=51026332",
-      "comments": 246,
-      "desc": "hubraumhugo",
-      "metric": "494 分"
+      "metric": "39 分"
     }
   ]
 }
