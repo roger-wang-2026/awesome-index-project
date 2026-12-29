@@ -1,245 +1,245 @@
 {
-  "generated_at": "2026-12-28T07:46:34.385096+00:00",
+  "generated_at": "2026-12-29T07:54:25.498167+00:00",
   "items": [
     {
-      "name": "Writing Leads to Thinking",
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "discussion": "https://news.ycombinator.com/item?id=51081074",
-      "comments": 66,
-      "desc": "pavel_lishin",
-      "metric": "251 分"
+      "name": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "discussion": "https://news.ycombinator.com/item?id=51097445",
+      "comments": 306,
+      "desc": "matthieu_bl",
+      "metric": "444 分"
     },
     {
-      "name": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "discussion": "https://news.ycombinator.com/item?id=51080048",
-      "comments": 224,
-      "desc": "cwaffles",
-      "metric": "413 分"
+      "name": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "discussion": "https://news.ycombinator.com/item?id=51097527",
+      "comments": 77,
+      "desc": "mmh0000",
+      "metric": "171 分"
     },
     {
-      "name": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "discussion": "https://news.ycombinator.com/item?id=51074546",
-      "comments": 597,
-      "desc": "joshstrange",
-      "metric": "1379 分"
+      "name": "rm -rf /usr (2011)",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "discussion": "https://news.ycombinator.com/item?id=51099356",
+      "comments": 10,
+      "desc": "frostbyte64",
+      "metric": "53 分"
     },
     {
-      "name": "University of Arizona Systems Down After Cybersecurity Incident",
-      "url": "https://it.arizona.edu/incident",
-      "discussion": "https://news.ycombinator.com/item?id=51081476",
-      "comments": 7,
-      "desc": "ircompute",
-      "metric": "70 分"
+      "name": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "discussion": "https://news.ycombinator.com/item?id=51090336",
+      "comments": 136,
+      "desc": "_doctor_love",
+      "metric": "791 分"
     },
     {
-      "name": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "discussion": "https://news.ycombinator.com/item?id=51080837",
-      "comments": 298,
-      "desc": "stefan_",
-      "metric": "1047 分"
+      "name": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "discussion": "https://news.ycombinator.com/item?id=51097400",
+      "comments": 71,
+      "desc": "jxmorris12",
+      "metric": "181 分"
     },
     {
-      "name": "FM Radio Cartridge for Game Boy",
-      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-      "discussion": "https://news.ycombinator.com/item?id=51081936",
-      "comments": 1,
-      "desc": "mindracer",
-      "metric": "58 分"
-    },
-    {
-      "name": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "url": "https://status.ansible.community",
-      "discussion": "https://news.ycombinator.com/item?id=51079983",
-      "comments": 49,
-      "desc": "geerlingguy",
-      "metric": "130 分"
-    },
-    {
-      "name": "Ask HN: What are you building in your Christmas holidays?",
-      "url": "https://news.ycombinator.com/item?id=51080177",
-      "discussion": "https://news.ycombinator.com/item?id=51080177",
-      "comments": 229,
-      "desc": "cookiengineer",
-      "metric": "96 分"
-    },
-    {
-      "name": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "discussion": "https://news.ycombinator.com/item?id=51079804",
-      "comments": 63,
-      "desc": "andsoitis",
-      "metric": "113 分"
-    },
-    {
-      "name": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
-      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-      "discussion": "https://news.ycombinator.com/item?id=51027024",
-      "comments": 0,
-      "desc": "jethronethro",
-      "metric": "18 分"
-    },
-    {
-      "name": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "discussion": "https://news.ycombinator.com/item?id=51075712",
-      "comments": 98,
-      "desc": "matthewmatthew",
-      "metric": "548 分"
-    },
-    {
-      "name": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-      "url": "https://arxiv.org/abs/2612.32252",
-      "discussion": "https://news.ycombinator.com/item?id=51080492",
-      "comments": 42,
-      "desc": "kakedadaba",
-      "metric": "83 分"
-    },
-    {
-      "name": "My Little Software Factory",
-      "url": "https://obryant.dev/p/little-software-factory/",
-      "discussion": "https://news.ycombinator.com/item?id=51080911",
-      "comments": 24,
-      "desc": "jacobobryant",
-      "metric": "57 分"
-    },
-    {
-      "name": "New Collision Attacks on SHA-512",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "discussion": "https://news.ycombinator.com/item?id=51072633",
-      "comments": 177,
-      "desc": "quantumauditlab",
-      "metric": "596 分"
-    },
-    {
-      "name": "Why people don't use RSS readers",
-      "url": "https://dynomight.net/feed-readers/",
-      "discussion": "https://news.ycombinator.com/item?id=51080118",
-      "comments": 54,
-      "desc": "Curiositry",
-      "metric": "120 分"
-    },
-    {
-      "name": "Time for Anthropic to Build the Tower",
-      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
-      "discussion": "https://news.ycombinator.com/item?id=51081568",
-      "comments": 7,
-      "desc": "kevinburke",
-      "metric": "25 分"
-    },
-    {
-      "name": "Do we need a cloud for small software?",
-      "url": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
-      "discussion": "https://news.ycombinator.com/item?id=51082059",
-      "comments": 20,
-      "desc": "naf150",
-      "metric": "23 分"
-    },
-    {
-      "name": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "url": "https://echo.ls/smb1-ace/",
-      "discussion": "https://news.ycombinator.com/item?id=51079811",
-      "comments": 21,
-      "desc": "maplet",
-      "metric": "74 分"
-    },
-    {
-      "name": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "discussion": "https://news.ycombinator.com/item?id=51073598",
-      "comments": 308,
-      "desc": "acossta",
-      "metric": "400 分"
-    },
-    {
-      "name": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "url": "https://tinyapps.org/",
-      "discussion": "https://news.ycombinator.com/item?id=51073734",
-      "comments": 79,
-      "desc": "_mpn_",
-      "metric": "372 分"
-    },
-    {
-      "name": "Everything I know about arithmetic tensor geometry",
-      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "discussion": "https://news.ycombinator.com/item?id=51045308",
-      "comments": 42,
-      "desc": "u1hcw9nx",
-      "metric": "157 分"
-    },
-    {
-      "name": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "discussion": "https://news.ycombinator.com/item?id=51074580",
+      "name": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "discussion": "https://news.ycombinator.com/item?id=51092981",
       "comments": 122,
-      "desc": "sebastian_z",
+      "desc": "ChrisArchitect",
+      "metric": "426 分"
+    },
+    {
+      "name": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "discussion": "https://news.ycombinator.com/item?id=51093131",
+      "comments": 261,
+      "desc": "airhangerf15",
+      "metric": "512 分"
+    },
+    {
+      "name": "NetBSD: The operating system that refuses to retire",
+      "url": "https://yespress.io/netbsd",
+      "discussion": "https://news.ycombinator.com/item?id=51071582",
+      "comments": 27,
+      "desc": "jaypatelani",
+      "metric": "62 分"
+    },
+    {
+      "name": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "discussion": "https://news.ycombinator.com/item?id=51090466",
+      "comments": 139,
+      "desc": "geerlingguy",
+      "metric": "541 分"
+    },
+    {
+      "name": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "discussion": "https://news.ycombinator.com/item?id=51095312",
+      "comments": 39,
+      "desc": "WaluigiBSOD",
+      "metric": "192 分"
+    },
+    {
+      "name": "Building a joyful and extensive font-testing machine",
+      "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+      "discussion": "https://news.ycombinator.com/item?id=51100388",
+      "comments": 0,
+      "desc": "chantepierre",
+      "metric": "3 分"
+    },
+    {
+      "name": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "discussion": "https://news.ycombinator.com/item?id=51093837",
+      "comments": 362,
+      "desc": "hdjY28",
+      "metric": "1605 分"
+    },
+    {
+      "name": "Show HN: gpucc – A C compiler that runs on the GPU",
+      "url": "https://github.com/kklemon/gpucc",
+      "discussion": "https://news.ycombinator.com/item?id=51079151",
+      "comments": 5,
+      "desc": "kklemon",
+      "metric": "21 分"
+    },
+    {
+      "name": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "discussion": "https://news.ycombinator.com/item?id=51093851",
+      "comments": 317,
+      "desc": "prototo3",
+      "metric": "910 分"
+    },
+    {
+      "name": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "url": "https://facebookresearch.github.io/DeFormer/",
+      "discussion": "https://news.ycombinator.com/item?id=51098063",
+      "comments": 11,
+      "desc": "ChrisArchitect",
+      "metric": "35 分"
+    },
+    {
+      "name": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "discussion": "https://news.ycombinator.com/item?id=51093501",
+      "comments": 359,
+      "desc": "LawnGnome",
+      "metric": "757 分"
+    },
+    {
+      "name": "Gratitude in the Time of Private Equity",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "discussion": "https://news.ycombinator.com/item?id=51098599",
+      "comments": 9,
+      "desc": "zdw",
+      "metric": "47 分"
+    },
+    {
+      "name": "Mosquito biting preferences at a large music festival",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "discussion": "https://news.ycombinator.com/item?id=51092939",
+      "comments": 99,
+      "desc": "bookofjoe",
+      "metric": "177 分"
+    },
+    {
+      "name": "Milk and Cookies: An Abstract Algebra",
+      "url": "https://xorvoid.com/milk_and_cookies.html",
+      "discussion": "https://news.ycombinator.com/item?id=51084377",
+      "comments": 0,
+      "desc": "oersted",
+      "metric": "17 分"
+    },
+    {
+      "name": "Inference Cooperative",
+      "url": "https://inference.coop/",
+      "discussion": "https://news.ycombinator.com/item?id=51096845",
+      "comments": 11,
+      "desc": "jruohonen",
+      "metric": "75 分"
+    },
+    {
+      "name": "Lockfree Programming: A Mental Model",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "discussion": "https://news.ycombinator.com/item?id=51069475",
+      "comments": 22,
+      "desc": "ibobev",
+      "metric": "121 分"
+    },
+    {
+      "name": "DOS64SMP – x86-64 DOS Extender",
+      "url": "https://github.com/TheWhiteAmbit/dos64smp",
+      "discussion": "https://news.ycombinator.com/item?id=51078317",
+      "comments": 1,
+      "desc": "userbinator",
+      "metric": "56 分"
+    },
+    {
+      "name": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "url": "https://github.com/JacksonDam/32Silicon",
+      "discussion": "https://news.ycombinator.com/item?id=51099304",
+      "comments": 0,
+      "desc": "Diraan",
+      "metric": "6 分"
+    },
+    {
+      "name": "QBasically",
+      "url": "https://www.qbasically.com/",
+      "discussion": "https://news.ycombinator.com/item?id=51089265",
+      "comments": 99,
+      "desc": "mysterydip",
       "metric": "255 分"
     },
     {
-      "name": "China's lab-grown diamond boom, fading demand squeeze global industry",
-      "url": "https://www.reuters.com/business/retail-consumer/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2026-12-26/",
-      "discussion": "https://news.ycombinator.com/item?id=51060602",
-      "comments": 1,
-      "desc": "arealaccount",
-      "metric": "13 分"
+      "name": "Progress in the slow removal of high memory",
+      "url": "https://lwn.net/Articles/1111617/",
+      "discussion": "https://news.ycombinator.com/item?id=51096046",
+      "comments": 9,
+      "desc": "Jimmc414",
+      "metric": "60 分"
     },
     {
-      "name": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "discussion": "https://news.ycombinator.com/item?id=51079241",
-      "comments": 252,
-      "desc": "rot33",
-      "metric": "289 分"
+      "name": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "discussion": "https://news.ycombinator.com/item?id=51098769",
+      "comments": 139,
+      "desc": "razorbeamz",
+      "metric": "275 分"
     },
     {
-      "name": "Asahi Linux Progress Linux 7.4",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "discussion": "https://news.ycombinator.com/item?id=51072336",
-      "comments": 197,
-      "desc": "hjun1052",
-      "metric": "499 分"
+      "name": "Old cRPGs on a Cheap Plastic Handheld",
+      "url": "https://max.engineer/miyoo-flip-crpgs",
+      "discussion": "https://news.ycombinator.com/item?id=51093092",
+      "comments": 38,
+      "desc": "hakunin",
+      "metric": "121 分"
     },
     {
-      "name": "The Fate of Classics",
-      "url": "https://acoup.blog/2026/12/04/collections-the-fate-of-classics/",
-      "discussion": "https://news.ycombinator.com/item?id=51058395",
-      "comments": 8,
-      "desc": "jdjxicndkso",
-      "metric": "23 分"
+      "name": "Swipterm: Boot unmodified ARM64 Linux kernels on iOS",
+      "url": "https://github.com/swipt-automation/Swipterm",
+      "discussion": "https://news.ycombinator.com/item?id=51067945",
+      "comments": 5,
+      "desc": "polyrand",
+      "metric": "18 分"
     },
     {
-      "name": "Show HN: Multiplayer ADE for Teams Alignment",
-      "url": "https://chord.xerus.ai",
-      "discussion": "https://news.ycombinator.com/item?id=51081274",
-      "comments": 2,
-      "desc": "raghav0610",
-      "metric": "13 分"
+      "name": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "discussion": "https://news.ycombinator.com/item?id=51094636",
+      "comments": 31,
+      "desc": "Reubend",
+      "metric": "105 分"
     },
     {
-      "name": "DotMatrix: A coding font struck dot by dot",
-      "url": "https://gissio.github.io/font_DotMatrix/",
-      "discussion": "https://news.ycombinator.com/item?id=51036952",
-      "comments": 2,
-      "desc": "g0xA52A2A",
-      "metric": "11 分"
-    },
-    {
-      "name": "US Launches Strike on Cuba",
-      "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+      "name": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
       "discussion": "https://news.ycombinator.com/item?id=51083354",
-      "comments": 0,
+      "comments": 2155,
       "desc": "flexie",
-      "metric": "7 分"
-    },
-    {
-      "name": "How to make atomically precise materials",
-      "url": "https://playground.thrice.me/mbe/",
-      "discussion": "https://news.ycombinator.com/item?id=51080516",
-      "comments": 4,
-      "desc": "groznyj",
-      "metric": "23 分"
+      "metric": "1024 分"
     }
   ]
 }
