@@ -1,185 +1,185 @@
 {
-  "generated_at": "2026-12-30T07:39:12.829268+00:00",
+  "generated_at": "2026-12-31T07:43:41.482691+00:00",
   "items": [
     {
       "name": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "desc": "automatic-speech-recognition",
-      "metric": "2,220 赞"
-    },
-    {
-      "name": "zai-org/GLM-5.4",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "desc": "text-generation",
-      "metric": "1,360 赞"
+      "metric": "3,316 赞"
     },
     {
       "name": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "desc": "text-generation",
-      "metric": "1,041 赞"
-    },
-    {
-      "name": "meta-models/Muse-Glimmer-1.5-30B",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "desc": "image-text-to-text",
-      "metric": "2,431 赞"
-    },
-    {
-      "name": "Qwen/Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "desc": "image-text-to-text",
-      "metric": "12,357 赞"
-    },
-    {
-      "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "desc": "image-text-to-text",
-      "metric": "3,192 赞"
-    },
-    {
-      "name": "neuphonic/neutts-mini-1",
-      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-      "desc": "text-to-speech",
-      "metric": "822 赞"
-    },
-    {
-      "name": "sand-ai/MAGI-2",
-      "url": "https://huggingface.co/sand-ai/MAGI-2",
-      "desc": "text-to-video",
-      "metric": "547 赞"
-    },
-    {
-      "name": "tencent/Hy4.1-flash",
-      "url": "https://huggingface.co/tencent/Hy4.1-flash",
-      "desc": "image-text-to-text",
-      "metric": "697 赞"
-    },
-    {
-      "name": "inclusionAI/Ling-3.3-flash",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "desc": "image-text-to-text",
-      "metric": "601 赞"
-    },
-    {
-      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "desc": "image-text-to-text",
-      "metric": "5,584 赞"
+      "metric": "1,198 赞"
     },
     {
       "name": "openbmb/MiniCPM-o-5_5",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "desc": "any-to-any",
-      "metric": "441 赞"
+      "metric": "813 赞"
     },
     {
-      "name": "Lightricks/LTX-2.5",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "desc": "image-to-video",
-      "metric": "18,034 赞"
+      "name": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "desc": "image-text-to-text",
+      "metric": "12,558 赞"
     },
     {
-      "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-      "desc": "text-generation",
-      "metric": "643 赞"
+      "name": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "desc": "image-text-to-text",
+      "metric": "2,567 赞"
+    },
+    {
+      "name": "sand-ai/MAGI-2",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "desc": "text-to-video",
+      "metric": "650 赞"
+    },
+    {
+      "name": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "desc": "image-text-to-text",
+      "metric": "1,441 赞"
+    },
+    {
+      "name": "neuphonic/neutts-mini-1",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "desc": "text-to-speech",
+      "metric": "949 赞"
+    },
+    {
+      "name": "inclusionAI/Ling-3.3-flash",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "desc": "image-text-to-text",
+      "metric": "652 赞"
+    },
+    {
+      "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "desc": "image-text-to-text",
+      "metric": "3,273 赞"
     },
     {
       "name": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "desc": "image-text-to-text",
-      "metric": "5,266 赞"
+      "metric": "5,409 赞"
+    },
+    {
+      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "desc": "image-text-to-text",
+      "metric": "5,689 赞"
+    },
+    {
+      "name": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "desc": "image-to-video",
+      "metric": "18,209 赞"
+    },
+    {
+      "name": "tencent/Hy4.1-flash",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "desc": "image-text-to-text",
+      "metric": "752 赞"
     },
     {
       "name": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "desc": "image-text-to-text",
-      "metric": "440 赞"
+      "metric": "505 赞"
+    },
+    {
+      "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "desc": "text-generation",
+      "metric": "713 赞"
     },
     {
       "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "desc": "text-generation",
-      "metric": "1,347 赞"
+      "metric": "1,433 赞"
     },
     {
-      "name": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "desc": "image-text-to-text",
-      "metric": "717 赞"
-    },
-    {
-      "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "desc": "image-text-to-text",
-      "metric": "1,403 赞"
-    },
-    {
-      "name": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "desc": "image-text-to-text",
-      "metric": "1,210 赞"
+      "name": "facebook/stem-fission",
+      "url": "https://huggingface.co/facebook/stem-fission",
+      "desc": "audio-to-audio",
+      "metric": "317 赞"
     },
     {
       "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "desc": "image-text-to-text",
-      "metric": "5,355 赞"
+      "metric": "5,481 赞"
     },
     {
       "name": "black-forest-labs/flux-3-image-klein-comfy",
       "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
       "desc": "image-to-image",
-      "metric": "6,289 赞"
+      "metric": "6,402 赞"
+    },
+    {
+      "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "desc": "image-text-to-text",
+      "metric": "1,473 赞"
+    },
+    {
+      "name": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "desc": "image-text-to-text",
+      "metric": "766 赞"
     },
     {
       "name": "LoyalAI/loyal-6gb",
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "desc": "text-generation",
-      "metric": "1,257 赞"
-    },
-    {
-      "name": "Sauers/daughter-eim1",
-      "url": "https://huggingface.co/Sauers/daughter-eim1",
-      "desc": "text-generation",
-      "metric": "374 赞"
-    },
-    {
-      "name": "inclusionAI/Agent-Venus-35BA3B",
-      "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
-      "desc": "image-text-to-text",
-      "metric": "348 赞"
-    },
-    {
-      "name": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
-      "desc": "image-text-to-text",
-      "metric": "499 赞"
+      "metric": "1,307 赞"
     },
     {
       "name": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
       "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
       "desc": "image-text-to-text",
-      "metric": "301 赞"
+      "metric": "355 赞"
     },
     {
-      "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-      "desc": "text-generation",
-      "metric": "427 赞"
+      "name": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "desc": "image-text-to-text",
+      "metric": "1,270 赞"
+    },
+    {
+      "name": "inclusionAI/Agent-Venus-35BA3B",
+      "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+      "desc": "image-text-to-text",
+      "metric": "415 赞"
     },
     {
       "name": "meta-llama/Meta-Llama-3-8B-Instruct",
       "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
       "desc": "text-generation",
-      "metric": "8,472 赞"
+      "metric": "8,574 赞"
     },
     {
       "name": "facebook/sam-3d-body-dinov3",
       "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
       "desc": "",
-      "metric": "4,271 赞"
+      "metric": "4,363 赞"
+    },
+    {
+      "name": "Sauers/daughter-eim1",
+      "url": "https://huggingface.co/Sauers/daughter-eim1",
+      "desc": "text-generation",
+      "metric": "412 赞"
+    },
+    {
+      "name": "vllm-sr/mobius-1-flash",
+      "url": "https://huggingface.co/vllm-sr/mobius-1-flash",
+      "desc": "zero-shot-classification",
+      "metric": "248 赞"
     }
   ]
 }
