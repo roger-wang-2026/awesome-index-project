@@ -1,101 +1,71 @@
 {
-  "generated_at": "2026-12-31T07:43:40.495393+00:00",
+  "generated_at": "2027-01-01T07:53:13.925615+00:00",
   "items": [
-    {
-      "name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "desc": "Cursor plugin specification and official plugins",
-      "metric": "+2,574 ★"
-    },
     {
       "name": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "metric": "+2,326 ★"
+      "metric": "+1,260 ★"
     },
     {
       "name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-      "metric": "+1,689 ★"
+      "metric": "+1,489 ★"
     },
     {
-      "name": "OpenBMB/VoxCPM",
-      "url": "https://github.com/OpenBMB/VoxCPM",
-      "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-      "metric": "+495 ★"
-    },
-    {
-      "name": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "metric": "+1,065 ★"
-    },
-    {
-      "name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "desc": "Autonomous Hacking Agent for Red Team",
-      "metric": "+2,052 ★"
-    },
-    {
-      "name": "infiniflow/ragflow",
-      "url": "https://github.com/infiniflow/ragflow",
-      "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "metric": "+635 ★"
-    },
-    {
-      "name": "thisnick/agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "desc": "Paused. Updates: thisnick.me/updates",
-      "metric": "+1,024 ★"
-    },
-    {
-      "name": "coreyhaines31/marketingskills",
-      "url": "https://github.com/coreyhaines31/marketingskills",
-      "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "metric": "+313 ★"
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "metric": "+207 ★"
     },
     {
       "name": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
       "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "metric": "+403 ★"
+      "metric": "+968 ★"
+    },
+    {
+      "name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "metric": "+152 ★"
     },
     {
       "name": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "metric": "+515 ★"
+      "metric": "+1,189 ★"
     },
     {
-      "name": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "desc": "An agentic skills framework & software development methodology that works.",
-      "metric": "+541 ★"
+      "name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "metric": "+318 ★"
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "metric": "+35 ★"
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "metric": "+376 ★"
     },
     {
       "name": "physicsdolphin/nv-uefi-unlocker",
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "metric": "+1,170 ★"
+      "metric": "+1,774 ★"
     },
     {
-      "name": "yushui2022/Moltskin-Browser",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "metric": "+520 ★"
-    },
-    {
-      "name": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "desc": "The agent that grows with you",
-      "metric": "+776 ★"
-    },
-    {
-      "name": "togg53192-cmd/jailbreaks",
-      "url": "https://github.com/togg53192-cmd/jailbreaks",
-      "desc": "LIST OF ALL MY JAILBREAKS",
-      "metric": "+1,164 ★"
+      "name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "desc": "See, listen, and speak while thinking and acting.",
+      "metric": "+213 ★"
     }
   ]
 }
