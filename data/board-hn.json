@@ -1,189 +1,157 @@
 {
-  "generated_at": "2027-01-01T07:53:14.022880+00:00",
+  "generated_at": "2027-01-02T07:32:33.362005+00:00",
   "items": [
     {
-      "name": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/",
-      "discussion": "https://news.ycombinator.com/item?id=51137492",
-      "comments": 68,
-      "desc": "rzk",
-      "metric": "336 分"
+      "name": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "discussion": "https://news.ycombinator.com/item?id=51155532",
+      "comments": 62,
+      "desc": "loganfrederick",
+      "metric": "399 分"
+    },
+    {
+      "name": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "discussion": "https://news.ycombinator.com/item?id=51156201",
+      "comments": 34,
+      "desc": "virgilvox",
+      "metric": "112 分"
+    },
+    {
+      "name": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "discussion": "https://news.ycombinator.com/item?id=51147014",
+      "comments": 432,
+      "desc": "newswangerd",
+      "metric": "477 分"
+    },
+    {
+      "name": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "discussion": "https://news.ycombinator.com/item?id=51154827",
+      "comments": 88,
+      "desc": "simonw",
+      "metric": "188 分"
+    },
+    {
+      "name": "3D printing: How we print our own server parts",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "discussion": "https://news.ycombinator.com/item?id=51122560",
+      "comments": 20,
+      "desc": "_____k",
+      "metric": "52 分"
+    },
+    {
+      "name": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "discussion": "https://news.ycombinator.com/item?id=51148915",
+      "comments": 248,
+      "desc": "lasajar",
+      "metric": "777 分"
+    },
+    {
+      "name": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "discussion": "https://news.ycombinator.com/item?id=51156787",
+      "comments": 11,
+      "desc": "ai_critic",
+      "metric": "23 分"
+    },
+    {
+      "name": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "discussion": "https://news.ycombinator.com/item?id=51092557",
+      "comments": 62,
+      "desc": "wondersky",
+      "metric": "219 分"
+    },
+    {
+      "name": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "discussion": "https://news.ycombinator.com/item?id=51146566",
+      "comments": 101,
+      "desc": "mattgodbolt",
+      "metric": "222 分"
+    },
+    {
+      "name": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "discussion": "https://news.ycombinator.com/item?id=51156396",
+      "comments": 19,
+      "desc": "Jimmc414",
+      "metric": "30 分"
+    },
+    {
+      "name": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "discussion": "https://news.ycombinator.com/item?id=51147917",
+      "comments": 498,
+      "desc": "lokicik",
+      "metric": "569 分"
+    },
+    {
+      "name": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "discussion": "https://news.ycombinator.com/item?id=51151577",
+      "comments": 70,
+      "desc": "ChrisArchitect",
+      "metric": "215 分"
+    },
+    {
+      "name": "Turn your Mermaid architecture into claymotion",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "discussion": "https://news.ycombinator.com/item?id=51130128",
+      "comments": 9,
+      "desc": "suvirb",
+      "metric": "87 分"
+    },
+    {
+      "name": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "discussion": "https://news.ycombinator.com/item?id=51152038",
+      "comments": 32,
+      "desc": "freelaptops",
+      "metric": "207 分"
+    },
+    {
+      "name": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "discussion": "https://news.ycombinator.com/item?id=51146328",
+      "comments": 1019,
+      "desc": "DGAP",
+      "metric": "514 分"
+    },
+    {
+      "name": "Ask HN: What hidden gems did you ship in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51144935",
+      "discussion": "https://news.ycombinator.com/item?id=51144935",
+      "comments": 335,
+      "desc": "philbo",
+      "metric": "153 分"
+    },
+    {
+      "name": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "discussion": "https://news.ycombinator.com/item?id=51155182",
+      "comments": 135,
+      "desc": "p-s-v",
+      "metric": "239 分"
     },
     {
       "name": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
       "discussion": "https://news.ycombinator.com/item?id=51136885",
-      "comments": 193,
+      "comments": 267,
       "desc": "jasondavies",
-      "metric": "795 分"
+      "metric": "1107 分"
     },
     {
-      "name": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "discussion": "https://news.ycombinator.com/item?id=51143406",
-      "comments": 6,
-      "desc": "Jimmc414",
-      "metric": "51 分"
-    },
-    {
-      "name": "Squid reveal a different evolutionary route to complex nervous systems",
-      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-      "discussion": "https://news.ycombinator.com/item?id=51139122",
-      "comments": 5,
-      "desc": "momentmaker",
-      "metric": "73 分"
-    },
-    {
-      "name": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-      "discussion": "https://news.ycombinator.com/item?id=51114427",
-      "comments": 7,
-      "desc": "1659447091",
-      "metric": "38 分"
-    },
-    {
-      "name": "Bliss lies on the other side of boredom",
-      "url": "https://www.henrikkarlsson.xyz/p/boredom",
-      "discussion": "https://news.ycombinator.com/item?id=51136895",
-      "comments": 6,
-      "desc": "saikatsg",
-      "metric": "83 分"
-    },
-    {
-      "name": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "discussion": "https://news.ycombinator.com/item?id=51134890",
-      "comments": 603,
-      "desc": "saaaaaam",
-      "metric": "855 分"
-    },
-    {
-      "name": "\"Read Kierkegaard. and Flush.\"",
-      "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
-      "discussion": "https://news.ycombinator.com/item?id=51108697",
-      "comments": 0,
-      "desc": "NaOH",
-      "metric": "9 分"
-    },
-    {
-      "name": "Optimus Gen 3 plays soccer [video]",
-      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-      "discussion": "https://news.ycombinator.com/item?id=51137210",
-      "comments": 71,
-      "desc": "holler",
-      "metric": "92 分"
-    },
-    {
-      "name": "The Joy of Kintsugi",
-      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-      "discussion": "https://news.ycombinator.com/item?id=51142878",
-      "comments": 8,
-      "desc": "Curiositry",
-      "metric": "50 分"
-    },
-    {
-      "name": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
-      "url": "https://henrygetz.github.io/PhotoBomb3D/",
-      "discussion": "https://news.ycombinator.com/item?id=51143447",
-      "comments": 1,
-      "desc": "photofold3d",
-      "metric": "19 分"
-    },
-    {
-      "name": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "discussion": "https://news.ycombinator.com/item?id=51139671",
-      "comments": 369,
-      "desc": "matt3210",
-      "metric": "504 分"
-    },
-    {
-      "name": "TinyGo on a Macintosh Plus",
-      "url": "https://dave.cheney.net/tinygo-m68k/",
-      "discussion": "https://news.ycombinator.com/item?id=51124141",
-      "comments": 5,
-      "desc": "davecheney",
-      "metric": "30 分"
-    },
-    {
-      "name": "Open Problems in History",
-      "url": "https://historyproblems.com/about",
-      "discussion": "https://news.ycombinator.com/item?id=51139625",
-      "comments": 45,
-      "desc": "whythismatters",
-      "metric": "152 分"
-    },
-    {
-      "name": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
-      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
-      "discussion": "https://news.ycombinator.com/item?id=51133319",
-      "comments": 29,
-      "desc": "downbad_",
-      "metric": "74 分"
-    },
-    {
-      "name": "Grok 5",
-      "url": "https://spacexsi.com/news/grok-5",
-      "discussion": "https://news.ycombinator.com/item?id=51138528",
-      "comments": 651,
-      "desc": "jdoliner",
-      "metric": "924 分"
-    },
-    {
-      "name": "Keeping SSH keys off my laptop",
-      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-      "discussion": "https://news.ycombinator.com/item?id=51141224",
-      "comments": 23,
-      "desc": "taubek",
-      "metric": "81 分"
-    },
-    {
-      "name": "When Dennis Hopper learned his father faked his death to spy in WWII",
-      "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
-      "discussion": "https://news.ycombinator.com/item?id=51130173",
-      "comments": 0,
-      "desc": "thunderbong",
-      "metric": "35 分"
-    },
-    {
-      "name": "FreeBSD Is Ready for 2038",
-      "url": "https://vivianvoss.net/blog/freebsd-2038",
-      "discussion": "https://news.ycombinator.com/item?id=51132961",
-      "comments": 30,
-      "desc": "Brajeshwar",
-      "metric": "39 分"
-    },
-    {
-      "name": "Espix: A small Unix-like operating system for the ESP32",
-      "url": "https://github.com/RoanBrand/espix",
-      "discussion": "https://news.ycombinator.com/item?id=51128948",
-      "comments": 7,
-      "desc": "sohkamyung",
-      "metric": "39 分"
-    },
-    {
-      "name": "Nice Plaintext Formats",
-      "url": "https://aartaka.me/plaintext-formats.html",
-      "discussion": "https://news.ycombinator.com/item?id=51104900",
-      "comments": 61,
-      "desc": "zdw",
-      "metric": "115 分"
-    },
-    {
-      "name": "The $25B Eigenvector (2006) [pdf]",
-      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-      "discussion": "https://news.ycombinator.com/item?id=51140829",
-      "comments": 31,
-      "desc": "jxmorris12",
-      "metric": "87 分"
-    },
-    {
-      "name": "Humans will walk on the moon again before HS2 is finished",
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "discussion": "https://news.ycombinator.com/item?id=51137603",
-      "comments": 103,
-      "desc": "speckx",
-      "metric": "84 分"
+      "name": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "discussion": "https://news.ycombinator.com/item?id=51147905",
+      "comments": 220,
+      "desc": "tjansen",
+      "metric": "357 分"
     },
     {
       "name": "The Art of Spying",
@@ -191,55 +159,87 @@
       "discussion": "https://news.ycombinator.com/item?id=51130998",
       "comments": 0,
       "desc": "jger15",
-      "metric": "25 分"
+      "metric": "44 分"
     },
     {
-      "name": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "discussion": "https://news.ycombinator.com/item?id=51139415",
-      "comments": 128,
-      "desc": "EA-3167",
-      "metric": "183 分"
+      "name": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "discussion": "https://news.ycombinator.com/item?id=51153027",
+      "comments": 140,
+      "desc": "bcaulfield",
+      "metric": "88 分"
     },
     {
-      "name": "Ask HN: Good alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "discussion": "https://news.ycombinator.com/item?id=51139409",
-      "comments": 179,
-      "desc": "Michelangelo11",
-      "metric": "303 分"
+      "name": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "discussion": "https://news.ycombinator.com/item?id=51150413",
+      "comments": 99,
+      "desc": "smsm42",
+      "metric": "379 分"
     },
     {
-      "name": "Home Assistant, beyond the light switch",
-      "url": "https://dr-knz.net/ha/",
-      "discussion": "https://news.ycombinator.com/item?id=51133521",
-      "comments": 83,
-      "desc": "knz42",
-      "metric": "157 分"
+      "name": "Ask HN: Print magazines worth supporting?",
+      "url": "https://news.ycombinator.com/item?id=51149801",
+      "discussion": "https://news.ycombinator.com/item?id=51149801",
+      "comments": 164,
+      "desc": "hentrep",
+      "metric": "114 分"
     },
     {
-      "name": "A new generation of futexes",
-      "url": "https://lwn.net/Articles/1102988/",
-      "discussion": "https://news.ycombinator.com/item?id=51129161",
+      "name": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "discussion": "https://news.ycombinator.com/item?id=51148557",
+      "comments": 106,
+      "desc": "ModelForge",
+      "metric": "293 分"
+    },
+    {
+      "name": "OpenAudible has been discontinued",
+      "url": "https://openaudible.org/",
+      "discussion": "https://news.ycombinator.com/item?id=51154626",
+      "comments": 35,
+      "desc": "lousando",
+      "metric": "71 分"
+    },
+    {
+      "name": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "discussion": "https://news.ycombinator.com/item?id=51153896",
+      "comments": 29,
+      "desc": "fredric-cover",
+      "metric": "63 分"
+    },
+    {
+      "name": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "url": "https://www.heliosinc.ai/engineer",
+      "discussion": "https://news.ycombinator.com/item?id=51152127",
       "comments": 0,
-      "desc": "Georgelemental",
-      "metric": "30 分"
+      "desc": "oabudayyeh",
+      "metric": "1 分"
     },
     {
-      "name": "The Rest Is Noise",
-      "url": "https://blog.coredump.cx/p/the-rest-is-noise",
-      "discussion": "https://news.ycombinator.com/item?id=51141353",
-      "comments": 3,
-      "desc": "todsacerdoti",
-      "metric": "25 分"
+      "name": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "discussion": "https://news.ycombinator.com/item?id=51148809",
+      "comments": 8,
+      "desc": "titusblair",
+      "metric": "82 分"
     },
     {
-      "name": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "discussion": "https://news.ycombinator.com/item?id=51139410",
-      "comments": 12,
-      "desc": "gregsadetsky",
-      "metric": "51 分"
+      "name": "Weirdstuff Warehouse Reopens",
+      "url": "https://weirdstuff.com/",
+      "discussion": "https://news.ycombinator.com/item?id=51152947",
+      "comments": 24,
+      "desc": "bananaboy",
+      "metric": "74 分"
+    },
+    {
+      "name": "6K Monitors",
+      "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+      "discussion": "https://news.ycombinator.com/item?id=51148415",
+      "comments": 129,
+      "desc": "edward",
+      "metric": "97 分"
     }
   ]
 }
